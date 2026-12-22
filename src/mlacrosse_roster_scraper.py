@@ -574,70 +574,65 @@ class TeamConfig:
     TEAM_CONFIGS = {
         14: {'url_format': 'default', 'requires_js': False, 'notes': 'Albany - Standard Sidearm'},
         72: {'url_format': 'default', 'requires_js': True, 'notes': 'Bradley - Vue.js rendered roster'},
-        74: {'url_format': 'wlax_season_range', 'requires_js': False, 'notes': 'Bridgeport - /sports/wlax/YYYY-YY/roster format with data-field attributes'},
-        593881: {'url_format': 'asu_season_table', 'requires_js': True, 'notes': 'Arizona State - /roster/season/YYYY?view=table format (uses next year, e.g., 2026 for 2025-26 season)'},
-        593893: {'url_format': 'wlax_season_range', 'requires_js': False, 'notes': 'Central Connecticut State - /sports/wlax/YYYY-YY/roster format'},
-        593895: {'url_format': 'cincinnati_season_table', 'requires_js': True, 'notes': 'Cincinnati - /roster/season/YYYY-YY?view=table format'},
+        74: {'url_format': 'mlax_season_range', 'requires_js': False, 'notes': 'Bridgeport - /sports/mlax/YYYY-YY/roster format with data-field attributes'},
+        28: {'url_format': 'asu_season_table', 'requires_js': True, 'notes': 'Arizona State - /roster/season/YYYY?view=table format (uses next year, e.g., 2026 for 2025-26 season)'},
+        127: {'url_format': 'mlax_season_range', 'requires_js': False, 'notes': 'Central Connecticut State - /sports/mlax/YYYY-YY/roster format'},
+        140: {'url_format': 'cincinnati_season_table', 'requires_js': True, 'notes': 'Cincinnati - /roster/season/YYYY-YY?view=table format'},
         128: {'url_format': 'ucf_table', 'requires_js': True, 'notes': 'UCF - Custom URL + JS rendering'},
         147: {'url_format': 'clemson_roster', 'requires_js': False, 'notes': 'Clemson - Custom WordPress roster with person__item structure'},
-        216: {'url_format': 'wlax_season_range', 'requires_js': False, 'notes': 'Emory & Henry - /sports/wlax/YYYY-YY/roster format'},
+        216: {'url_format': 'mlax_season_range', 'requires_js': False, 'notes': 'Emory & Henry - /sports/mlax/YYYY-YY/roster format'},
         248: {'url_format': 'default', 'requires_js': True, 'notes': 'George Mason - Standard Sidearm /roster/YYYY format but requires JS (li.sidearm-roster-list-item elements are JS-rendered)'},
-        593916: {'url_format': 'default', 'requires_js': True, 'notes': 'George Mason - Standard Sidearm /roster/YYYY format but requires JS (li.sidearm-roster-list-item elements are JS-rendered)'},
         334: {'url_format': 'kentucky_season', 'requires_js': True, 'notes': 'Kentucky - WMT Digital /roster/season/YYYY/ format (use JS-rendered List view / table)'},
         513: {'url_format': 'virginia_season', 'requires_js': True, 'notes': 'Notre Dame - WMT Digital /roster/season/YYYY-YY/ format (JS-rendered List view)'},
         648: {'url_format': 'kentucky_season', 'requires_js': True, 'notes': 'South Carolina - WMT Digital /roster/season/YYYY/ (use JS-rendered List/table view)'},
-        1023: {'url_format': 'wlax_season_range', 'requires_js': False, 'notes': 'Coker - /sports/wlax/YYYY-YY/roster format'},
+        1023: {'url_format': 'mlax_season_range', 'requires_js': False, 'notes': 'Coker - /sports/mlax/YYYY-YY/roster format'},
         457: {'url_format': 'default', 'requires_js': False, 'notes': 'UNC - Standard Sidearm'},
         523: {'url_format': 'cincinnati_season_table', 'requires_js': True, 'notes': 'Old Dominion - /roster/season/YYYY-YY?view=table format'},
-        593975: {'url_format': 'cincinnati_season_table', 'requires_js': True, 'notes': 'Old Dominion - /roster/season/YYYY-YY?view=table format'},
         539: {'url_format': 'ucf_table', 'requires_js': True, 'notes': 'Penn State - /roster/season/YYYY?view=table format'},
-        593978: {'url_format': 'ucf_table', 'requires_js': True, 'notes': 'Penn State - /roster/season/YYYY?view=table format'},
-        593995: {'url_format': 'asu_season_table', 'requires_js': True, 'notes': 'San Diego State - /roster/season/YYYY?view=table format (uses next year, e.g., 2026 for 2025-26 season)'},
-        594019: {'url_format': 'cincinnati_season_table', 'requires_js': True, 'notes': 'Virginia Tech - /roster/season/YYYY-YY?view=table format'},
-        594082: {'url_format': 'asu_season_table', 'requires_js': True, 'notes': 'Stanford - /roster/season/YYYY?view=table format (uses next year, e.g., 2026 for 2025-26 season)'},
-        630: {'url_format': 'ucf_table', 'requires_js': True, 'notes': 'San Jose State - Custom URL + JS rendering'},
-        674: {'url_format': 'asu_season_table', 'requires_js': True, 'notes': 'Stanford - /roster/season/YYYY?view=table format (uses next year, e.g., 2026 for 2025-26 season)'},
+        626: {'url_format': 'asu_season_table', 'requires_js': True, 'notes': 'San Diego State - /roster/season/YYYY?view=table format (uses next year, e.g., 2026 for 2025-26 season)'},
         742: {'url_format': 'cincinnati_season_table', 'requires_js': True, 'notes': 'Virginia Tech - /roster/season/YYYY-YY?view=table format'},
+        674: {'url_format': 'asu_season_table', 'requires_js': True, 'notes': 'Stanford - /roster/season/YYYY?view=table format (uses next year, e.g., 2026 for 2025-26 season)'},
+        630: {'url_format': 'ucf_table', 'requires_js': True, 'notes': 'San Jose State - Custom URL + JS rendering'},
         746: {'url_format': 'virginia_season', 'requires_js': False, 'notes': 'Virginia - WMT Digital /roster/season/YYYY-YY/ format'},
         813: {'url_format': 'default', 'requires_js': False, 'notes': 'Yale - Standard Sidearm'},
-        1000: {'url_format': 'wlax_season_range', 'requires_js': False, 'notes': 'Carson-Newman - /sports/wlax/YYYY-YY/roster format'},
+        1000: {'url_format': 'mlax_season_range', 'requires_js': False, 'notes': 'Carson-Newman - /sports/mlax/YYYY-YY/roster format'},
         1356: {'url_format': 'ucf_table', 'requires_js': True, 'notes': 'Seattle - Custom URL + JS rendering'},
-        186: {'url_format': 'wlax_season_range', 'requires_js': True, 'notes': 'Dist. Columbia - /sports/wlax/YYYY-YY/roster format with JS-rendered player names'},
-        8956: {'url_format': 'wlax_season_range', 'requires_js': False, 'notes': 'Dominican (NY) - /sports/wlax/YYYY-YY/roster format'},
+        186: {'url_format': 'mlax_season_range', 'requires_js': True, 'notes': 'Dist. Columbia - /sports/mlax/YYYY-YY/roster format with JS-rendered player names'},
+        8956: {'url_format': 'mlax_season_range', 'requires_js': False, 'notes': 'Dominican (NY) - /sports/mlax/YYYY-YY/roster format'},
     }
 
     @classmethod
-    def requires_javascript(cls, team_id: int) -> bool:
+    def requires_javascript(cls, school_id: int) -> bool:
         """
         Check if a team requires JavaScript rendering
 
         Args:
-            team_id: NCAA team ID
+            school_id: NCAA school ID
 
         Returns:
             True if team requires JSScraper
         """
-        if team_id in cls.TEAM_CONFIGS:
-            return cls.TEAM_CONFIGS[team_id].get('requires_js', False)
+        if school_id in cls.TEAM_CONFIGS:
+            return cls.TEAM_CONFIGS[school_id].get('requires_js', False)
         return False
 
     @classmethod
-    def get_url_format(cls, team_id: int, team_url: str = '') -> str:
+    def get_url_format(cls, school_id: int, team_url: str = '') -> str:
         """
         Get URL format for a team
 
         Can auto-detect from URL pattern if team_url is provided
 
         Args:
-            team_id: NCAA team ID
+            school_id: NCAA school ID
             team_url: Optional team URL for auto-detection
 
         Returns:
             URL format string ('default', 'wlax_index', etc.)
         """
         # Check if explicitly configured
-        if team_id in cls.TEAM_CONFIGS:
-            return cls.TEAM_CONFIGS[team_id].get('url_format', 'default')
+        if school_id in cls.TEAM_CONFIGS:
+            return cls.TEAM_CONFIGS[school_id].get('url_format', 'default')
 
         # Auto-detect from URL if provided
         if team_url:
@@ -653,7 +648,7 @@ class TeamConfig:
         return 'default'
 
     @classmethod
-    def get_scraper_type(cls, team_id: int) -> str:
+    def get_scraper_type(cls, school_id: int) -> str:
         """
         Determine which scraper to use for a team
 
@@ -661,9 +656,9 @@ class TeamConfig:
             'standard' - StandardScraper (Sidearm sites)
             'table' - TableScraper (wsoc and data-label sites)
         """
-        if team_id in cls.STANDARD_TEAMS:
+        if school_id in cls.STANDARD_TEAMS:
             return 'standard'
-        elif team_id in cls.MSOC_TEAMS or team_id in cls.TABLE_TEAMS:
+        elif school_id in cls.MSOC_TEAMS or school_id in cls.TABLE_TEAMS:
             return 'table'
         else:
             # Default to standard
@@ -689,12 +684,14 @@ class StandardScraper:
             'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:106.0) Gecko/20100101 Firefox/106.0'
         }
 
-    def scrape_team(self, team_id: int, team_name: str, base_url: str, season: str, division: str = "") -> List[Player]:
+    def scrape_team(self, team_id: int, team_name: str, base_url: str, season: str, division: str = "",
+                    school_id: int = 0) -> List[Player]:
         """
         Scrape roster for a single team
 
         Args:
             team_id: NCAA team ID
+            school_id: NCAA school ID, used to look up TeamConfig overrides
             team_name: Team name
             base_url: Base URL for team site
             season: Season string (e.g., '2024-25')
@@ -705,7 +702,7 @@ class StandardScraper:
         """
         try:
             # Build roster URL (auto-detect format from base_url)
-            url_format = TeamConfig.get_url_format(team_id, base_url)
+            url_format = TeamConfig.get_url_format(school_id, base_url)
             roster_url = URLBuilder.build_roster_url(base_url, season, url_format)
 
             logger.info(f"Scraping {team_name} - {roster_url}")
@@ -758,7 +755,7 @@ class StandardScraper:
                         roster_url = no_season_url  # Update for logging
 
             # Enhance Kentucky players with bio page data (hometown, high school, class, url)
-            if team_id == 334:  # Kentucky
+            if school_id == 334:  # Kentucky
                 logger.info(f"Enhancing Kentucky players with bio page data...")
                 players = self._enhance_kentucky_player_data(players)
 
@@ -3118,12 +3115,14 @@ class JSScraper(StandardScraper):
             logger.warning(f"Could not parse season '{season}' for range URL")
             return f"{base_url}/{season}/roster"
 
-    def scrape_team(self, team_id: int, team_name: str, base_url: str, season: str, division: str = "") -> List[Player]:
+    def scrape_team(self, team_id: int, team_name: str, base_url: str, season: str, division: str = "",
+                    school_id: int = 0) -> List[Player]:
         """
         Scrape roster for a single team using shot-scraper for JavaScript rendering
 
         Args:
             team_id: NCAA team ID
+            school_id: NCAA school ID, used to look up TeamConfig overrides
             team_name: Team name
             base_url: Base URL for team site
             season: Season string (e.g., '2025')
@@ -3134,7 +3133,7 @@ class JSScraper(StandardScraper):
         """
         try:
             # Build roster URL
-            url_format = TeamConfig.get_url_format(team_id, base_url)
+            url_format = TeamConfig.get_url_format(school_id, base_url)
             roster_url = URLBuilder.build_roster_url(base_url, season, url_format)
 
             logger.info(f"Scraping {team_name} (JS) - {roster_url}")
@@ -3258,6 +3257,7 @@ class RosterManager:
         for i, team in enumerate(teams_to_scrape, 1):
             # Handle both 'team_id' and 'ncaa_id' column names
             team_id = int(team.get('ncaa_id') or team.get('team_id'))
+            school_id = int(team.get('school_id') or 0)
             team_name = team.get('team', team.get('school_name', ''))
             team_url = team['url']
             # Handle different division column formats
@@ -3267,7 +3267,7 @@ class RosterManager:
 
             try:
                 # Choose scraper based on team requirements
-                if TeamConfig.requires_javascript(team_id):
+                if TeamConfig.requires_javascript(school_id):
                     scraper = JSScraper()
                     logger.info(f"  Using JSScraper (JavaScript rendering)")
                 else:
@@ -3278,7 +3278,8 @@ class RosterManager:
                     team_name=team_name,
                     base_url=team_url,
                     season=self.season,
-                    division=division
+                    division=division,
+                    school_id=school_id
                 )
 
                 if len(players) == 0:

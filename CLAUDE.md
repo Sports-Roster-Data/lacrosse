@@ -33,7 +33,7 @@ The two scripts in `src/` are self-contained, roughly 3,500-line near-copies wit
 
 Flow for each team row:
 
-1. `RosterManager` picks `JSScraper` if `TeamConfig.requires_javascript(id)`, otherwise `StandardScraper`.
+1. `RosterManager` picks `JSScraper` if `TeamConfig.requires_javascript(school_id)`, otherwise `StandardScraper`.
 2. `TeamConfig.get_url_format` (explicit config entry, else guessed from the CSV `url`) feeds `URLBuilder.build_roster_url`. The scraper then tries fallback URL patterns.
 3. `StandardScraper._extract_players` detects the site layout from the HTML (Sidearm list, cards and tables, PrestoSports, WMT Digital, WordPress, etc.) and dispatches to one of the `_extract_players_from_*` methods. Support for a new layout means a new method plus a detection branch there; the order of the checks matters.
 4. `FieldExtractors` normalizes values, and `Player.to_dict` renames `year` to `class` and `team_id` to `ncaa_id` in output.
@@ -43,7 +43,7 @@ Behavior that is easy to miss:
 - `JSScraper` returns **no players at all** if name or jersey coverage is under 80%, or position or class coverage is under 70%. `StandardScraper` has no such check.
 - Both `scrape_team` methods catch their own exceptions and return `[]`, so errors show up in the `_zero_players.csv` report and rarely in `_failed.csv`. Check the log for the cause. Old reports are not deleted when a later run has none.
 - A season mismatch on the page only logs a warning, so rosters from another season can be saved.
-- `TeamConfig.TEAM_CONFIGS` is keyed by the integer compared against the CSV `team_id`, but many entries use what is the `school_id` in the CSVs (e.g. 457 North Carolina, 746 Virginia), so they never match. The same applies to the `team_id == 334` Kentucky special case. Check which ID you are using when adding an override. The men's dictionary was copied from the women's and has no entry matching a men's `team_id`.
+- `TeamConfig.TEAM_CONFIGS` and the Kentucky special case are keyed by the CSV `school_id` (stable across seasons), not `team_id`. A school's entry is per script, so check both the men's and women's dictionaries, whose `url_format` names differ (`wlax_*` / `mlax_*`).
 - `TeamConfig.get_scraper_type` is dead code that references undefined attributes.
 
 ## Data
