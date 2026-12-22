@@ -66,7 +66,7 @@ def cache(tmp_path, team_row, players, status="ok", season="2025", sport="wlax")
     (raw_dir / "teams").mkdir(parents=True, exist_ok=True)
     path = (raw_dir / "teams" / f"{sport}_{team_row['ncaa_id']}_{season}.json")
     payload = {
-        "schema_version": 2, "sport": sport, "season": season,
+        "schema_version": publication.SCHEMA_VERSION, "sport": sport, "season": season,
         "division": team_row["division"],
         "fetched_at": "2025-08-01T00:00:00+00:00",
         "requested_url": team_row["url"], "source_url": team_row["url"],

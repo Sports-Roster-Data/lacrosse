@@ -5,6 +5,7 @@ import json
 import pytest
 
 import lacrosse_scraper as ls
+import roster_publication as publication
 
 
 class FakeScraper:
@@ -59,7 +60,7 @@ def test_cache_roundtrip_and_resume(tmp_path, monkeypatch):
     assert len(all_players) == 2
     cache_file = tmp_path / 'teams' / 'wlax_1001_2025.json'
     payload = json.loads(cache_file.read_text())
-    assert payload['schema_version'] == 2
+    assert payload['schema_version'] == publication.SCHEMA_VERSION
     assert payload['sport'] == 'wlax'
     assert payload['school_id'] == 1301
     assert payload['status'] == 'ok'

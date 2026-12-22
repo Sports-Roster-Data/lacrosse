@@ -3,6 +3,8 @@
 import json
 from pathlib import Path
 
+import roster_publication as PUBLICATION
+
 import pytest
 
 
@@ -26,7 +28,7 @@ def build_editor_repo(tmp_path: Path) -> Path:
         "team_id,school_name,sport_id,school_id,url\n"
         "2025,1,I,T,1001,Test U,WLA,300,https://t.edu/x\n")
     cache = {
-        "schema_version": 2, "sport": "wlax", "season": "2025", "division": "I",
+        "schema_version": PUBLICATION.SCHEMA_VERSION, "sport": "wlax", "season": "2025", "division": "I",
         "fetched_at": "2025-08-01T00:00:00+00:00", "requested_url": "https://t.edu/x",
         "source_url": "https://t.edu/x", "roster_url": "", "fetcher": "BrowserFetcher",
         "season_verification": "matched", "platform": "sidearm", "team": "Test U",

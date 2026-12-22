@@ -27,6 +27,7 @@ from urllib.parse import urlsplit, urlunsplit
 import roster_corrections
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
+SCHEMA_VERSION = 3
 VALID_DIVISIONS = {"I", "II", "III"}
 PLAYER_FIELDS = [
     "team", "season", "division", "name", "jersey", "position", "height",
@@ -395,7 +396,7 @@ def load_snapshot(
         if cache.get("player_count") != len(cache_players):
             problems.append(f"{path}: player_count does not match players")
         if not historical:
-            if cache.get("schema_version") != 2:
+            if cache.get("schema_version") != SCHEMA_VERSION:
                 problems.append(f"{path}: unsupported or missing cache schema_version")
             if str(cache.get("season")) != season:
                 problems.append(f"{path}: cache season is missing or incorrect")

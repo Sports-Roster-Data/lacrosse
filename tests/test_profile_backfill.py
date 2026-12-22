@@ -6,6 +6,7 @@ from pathlib import Path
 import pytest
 
 import lacrosse_scraper as ls
+import roster_publication as PUBLICATION
 import backfill_profile_details as backfill
 from backfill_profile_details import ProfileBackfiller, field_counts
 
@@ -44,7 +45,7 @@ def build_dataset(tmp_path, players):
     (raw_dir / "teams").mkdir(parents=True, exist_ok=True)
     (raw_dir / "reports").mkdir(parents=True, exist_ok=True)
     payload = {
-        "schema_version": 2, "sport": "wlax", "season": "2025", "division": "I",
+        "schema_version": PUBLICATION.SCHEMA_VERSION, "sport": "wlax", "season": "2025", "division": "I",
         "fetched_at": "2025-08-01T00:00:00+00:00", "requested_url": "https://t.edu/x",
         "source_url": "https://t.edu/x", "roster_url": "", "fetcher": "BrowserFetcher",
         "season_verification": "matched", "platform": "sidearm", "team": "Test U",

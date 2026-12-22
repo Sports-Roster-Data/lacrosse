@@ -68,13 +68,14 @@ def test_candidates_are_season_qualified():
 
 
 def test_past_season_urls():
-    urls = URLBuilder.past_season_urls('https://example.com/sports/wlax', '2023')
+    urls = URLBuilder.past_season_urls('https://example.com/sports/wlax', '2025')
+    # Spring sport: season 2025 lives in academic 2024-25
     assert urls == [
-        'https://example.com/sports/wlax/roster/2023',
-        'https://example.com/sports/wlax/roster/2023-24',
-        'https://example.com/sports/wlax/roster/season/2023',
-        'https://example.com/sports/wlax/roster/season/2023-24',
-        'https://example.com/sports/wlax/2023-24/roster',
+        'https://example.com/sports/wlax/roster/2025',
+        'https://example.com/sports/wlax/roster/2024-25',
+        'https://example.com/sports/wlax/roster/season/2025',
+        'https://example.com/sports/wlax/roster/season/2024-25',
+        'https://example.com/sports/wlax/2024-25/roster',
     ]
     # The bare current roster is never a past-season candidate
     assert 'https://example.com/sports/wlax/roster' not in urls
@@ -82,7 +83,7 @@ def test_past_season_urls():
 
 def test_past_season_urls_rewrite_season_range_path():
     urls = URLBuilder.past_season_urls('https://gowasps.com/sports/wlax/2021-22/roster', '2023')
-    assert urls == ['https://gowasps.com/sports/wlax/2023-24/roster']
+    assert urls == ['https://gowasps.com/sports/wlax/2022-23/roster']
 
 
 def test_default_teams_csv_rules():

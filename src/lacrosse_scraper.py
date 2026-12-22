@@ -27,6 +27,7 @@ import json
 import time
 import random
 import asyncio
+import datetime
 import threading
 import argparse
 import logging
@@ -40,10 +41,11 @@ from bs4 import BeautifulSoup
 import tldextract
 
 from roster_publication import (
+    SCHEMA_VERSION as CACHE_SCHEMA_VERSION,
     PublicationError,
     atomic_json_dump,
-    load_snapshot,
     load_exceptions,
+    load_snapshot,
     load_team_manifest,
     normalize_season,
     publication_stem,
@@ -65,8 +67,10 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
 logger = logging.getLogger(__name__)
 
-DEFAULT_SEASON = "2025"
-CACHE_SCHEMA_VERSION = 2
+# Lacrosse is a spring sport: season year N is played in the academic year
+# (N-1)/N, e.g. season 2025 = "2024-25". The default season is the calendar
+# year we are running in (the upcoming spring season).
+DEFAULT_SEASON = str(datetime.date.today().year)
 
 DEFAULT_USER_AGENT = (
     'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
@@ -615,6 +619,27 @@ class FieldExtractors:
 
         return result
 
+    # Full academic-year forms, used to classify unlabeled roster values.
+    _YEAR_FORMS = {
+        'freshman', 'sophomore', 'junior', 'senior', 'graduate',
+        'redshirt freshman', 'redshirt sophomore', 'redshirt junior',
+        'redshirt senior',
+    }
+
+    @staticmethod
+    def looks_like_year(text: str) -> bool:
+        """True if the text is (or abbreviates to) an academic year.
+
+        Used for card layouts that render height and class as unlabeled,
+        order-dependent values.
+        """
+        if not text:
+            return False
+        cleaned = FieldExtractors.clean_text(text)
+        if cleaned.lower() in FieldExtractors._YEAR_FORMS:
+            return True
+        return FieldExtractors.normalize_academic_year(cleaned) != cleaned
+
     @staticmethod
     def extract_hometown_parts(hometown_text: str) -> Tuple[str, str]:
         """
@@ -868,10 +893,15 @@ def _parse_profile_fields(html, store, audit: Optional[Dict[str, Any]] = None) -
 # ============================================================================
 
 class SeasonVerifier:
-    """Classify the season identified by roster-relevant page headings."""
+    """Classify the season identified by roster-relevant page headings.
+
+    ``spring=True`` (lacrosse is a spring sport) reads academic-year ranges by
+    their END year: season 2025 lives in "2024-25", and a page titled "2025-26"
+    belongs to season 2026.
+    """
 
     @staticmethod
-    def classify(html, season: str) -> str:
+    def classify(html, season: str, spring=True) -> str:
         candidates = []
         if html.title and html.title.get_text():
             candidates.append(('title', html.title.get_text()))
@@ -884,9 +914,24 @@ class SeasonVerifier:
         except ValueError:
             return 'unknown'
 
+        def end_year(match):
+            raw = match.group(2)
+            return int(raw) if len(raw) == 4 else int(f"20{raw}")
+
         def year_evidence(raw_text):
             text = re.sub(r'[–—]', '-', FieldExtractors.clean_text(raw_text))
             ranges = list(re.finditer(r'\b(20\d{2})\s*-\s*(20\d{2}|\d{2})\b', text))
+            if spring:
+                # Spring-sport season year is the END year of the academic
+                # range, so a bare range cannot mask the request season.
+                if any(end_year(match) == expected for match in ranges):
+                    return 'matched'
+                without_ranges = re.sub(r'\b20\d{2}\s*-\s*(?:20\d{2}|\d{2})\b', ' ', text)
+                if re.search(rf'(?<!\d){expected}(?!\d)', without_ranges):
+                    return 'matched'
+                if ranges or re.search(r'\b20\d{2}\b', without_ranges):
+                    return 'mismatch'
+                return 'unknown'
             if any(int(match.group(1)) == expected for match in ranges):
                 return 'matched'
             # Remove academic-year ranges before looking for a standalone year,
@@ -1100,10 +1145,13 @@ class URLBuilder:
     def past_season_urls(url: str, season: str) -> List[str]:
         """Season-specific roster URLs for a completed season, likeliest first.
 
-        ``url`` is a team's base or current roster URL. The bare current-season
-        roster is deliberately excluded: it can never be a past season.
+        ``url`` is a team's base or current roster URL. Lacrosse is a spring
+        sport, so season N maps to the academic range (N-1)/N. The bare
+        current-season roster is deliberately excluded: it can never be a past
+        season.
         """
-        academic = f'{season}-{(int(season) + 1) % 100:02d}'
+        season_year = int(season)
+        academic = f'{season_year - 1}-{season_year % 100:02d}'
         url = url.split('?')[0].rstrip('/')
         if re.search(r'/20\d{2}-\d{2}(?=/|$)', url):  # season-range path
             return [re.sub(r'/20\d{2}-\d{2}(?=/|$)', f'/{academic}', url)]
@@ -1585,11 +1633,22 @@ class StandardScraper:
             format_url = URLBuilder.build_roster_url(team['url'], season, fmt)
             base = URLBuilder._strip_index(team['url'])
             resolved_url = team.get('roster_url', '')
-            if int(season) < int(DEFAULT_SEASON):
-                # Past seasons must come from season-specific URLs only.
-                candidates = URLBuilder.past_season_urls(resolved_url or base, season)
-                if format_url not in candidates:
-                    candidates.append(format_url)
+            season_year = int(season)
+            academic_prev = f'{season_year - 1}-{season_year % 100:02d}'
+            if season_year < datetime.date.today().year:
+                # Completed season: only season-specific URL forms, any site's
+                # configured (current-season-oriented) shape goes last so the
+                # verified page can never shadow the historical roster.
+                candidates = [
+                    base + f'/roster/{season}',
+                    base + f'/roster/{academic_prev}',
+                    base + f'/roster/season/{season}',
+                    base + f'/roster/season/{academic_prev}',
+                    base + f'/{academic_prev}/roster',
+                ]
+                if resolved_url and resolved_url not in candidates:
+                    candidates.append(resolved_url)
+                candidates.append(format_url)
             elif resolved_url:
                 candidates = [resolved_url]
             else:
@@ -1679,15 +1738,16 @@ class StandardScraper:
             )
 
         soup = BeautifulSoup(html, 'html.parser')
-        verification = SeasonVerifier.classify(soup, season)
+        verification = SeasonVerifier.classify(soup, season, spring=True)
         path = urlparse(source_url).path.rstrip('/')
-        next_year = str(int(season) + 1)
+        season_year = int(season)
+        academic_prev = f'{season_year - 1}-{season_year % 100:02d}'
+        # Spring sports qualify a URL by the season year or the prior academic
+        # range (:2024-25" for season 2025); a ":2025-26" path is season 2026.
         season_qualified = (
             path.endswith(f'/roster/{season}')
             or path.endswith(f'/roster/season/{season}')
-            or path.endswith(f'/{season}-{next_year[-2:]}')
-            or f'/{season}-{next_year}/' in path
-            or f'/{season}-{next_year[-2:]}/' in path
+            or f'/{academic_prev}/' in path
             or bool(re.search(rf'[?&](?:season|year)={season}(?:&|$)', source_url))
         )
         provenance['season_verification'] = verification
@@ -1871,6 +1931,16 @@ class StandardScraper:
             if wordpress_items:
                 logger.info(f"Detected custom WordPress roster format for {team_name}, using person__item parser")
                 return self._extract_players_from_wordpress_roster(html, team_id, team_name, season, division, base_url)
+
+            # Modern Sidearm list/card layouts (ported from the field-hockey
+            # scraper): the newer templates that ship bare roster-card markup,
+            # e.g. Virginia's archive pages.
+            for extractor in (self._extract_card_items, self._extract_list_items,
+                              self._extract_player_list_items, self._extract_list_card_items,
+                              self._extract_person_cards):
+                players = extractor(html, team_id, team_name, season, division, base_url)
+                if players:
+                    return players
 
             # Check for table--roster class (UCF and similar)
             roster_table = html.find('table', class_='table--roster')
@@ -3958,6 +4028,329 @@ class StandardScraper:
                 continue
 
         return players
+
+
+    # Classic Sidearm templates name each bio field in its CSS class. Values are
+    # often repeated for mobile/desktop, so only the first nonblank one is used.
+    _CLASSIC_FIELDS = (
+        ('sidearm-roster-player-academic-year', 'Class'),
+        ('sidearm-roster-player-height', 'Height'),
+        ('sidearm-roster-player-hometown', 'Hometown'),
+        ('sidearm-roster-player-highschool', 'High School'),
+        ('sidearm-roster-player-previous-school', 'Previous School'),
+        ('sidearm-roster-player-major', 'Major'),
+        ('sidearm-roster-player-player-major', 'Major'),
+    )
+
+    @classmethod
+    def _apply_classic_fields(cls, player: Player, item) -> None:
+        """Fill still-empty fields from class-named classic Sidearm elements."""
+        for css_class, label in cls._CLASSIC_FIELDS:
+            for element in item.find_all(class_=css_class):
+                value = FieldExtractors.clean_text(element.get_text())
+                if value:
+                    FieldExtractors.apply_bio_field(player, label, value)
+                    break
+        if not player.position:
+            wrapper = item.find(class_='sidearm-roster-player-position')
+            element = item.find(class_='sidearm-roster-player-position-short') or wrapper and (
+                wrapper.find(class_='sidearm-roster-player-position-long-short')
+                or wrapper.find(class_='text-bold')
+            )
+            if element:
+                parts = [FieldExtractors.extract_position(part)
+                         for part in FieldExtractors.clean_text(element.get_text()).split('/')]
+                player.position = '/'.join(dict.fromkeys(part for part in parts if part))
+
+    @staticmethod
+    def _absolute_url(base_url: str, href: str) -> str:
+        """Resolve a possibly-relative href against the roster page URL.
+
+        Uses urljoin so the scheme/host/port are preserved correctly (more
+        robust than reconstructing the host by hand).
+        """
+        if not href:
+            return ''
+        return urljoin(base_url if base_url.endswith('/') else base_url + '/', href)
+
+    def _extract_list_items(self, html, team_id, team_name, season, division, base_url):
+        """Extract players from the modern Sidearm list layout.
+
+        Player is ``li.roster-list-item``; the name/profile link is
+        ``a.roster-list-item__title`` and each bio field is a
+        ``roster-player-list-profile-field`` element whose ``--modifier`` class
+        (e.g. ``--class-level``, ``--position``, ``--hometown``) names the field.
+        """
+        players = []
+        for item in html.find_all('li', class_='roster-list-item'):
+            try:
+                jersey_elem = item.find(class_='roster-list-item__jersey-number')
+                jersey = FieldExtractors.extract_jersey_number(
+                    FieldExtractors.clean_text(jersey_elem.get_text())) if jersey_elem else ''
+                # Coaches/staff share this markup but carry no jersey number.
+                if not jersey:
+                    continue
+
+                name_link = item.find('a', class_='roster-list-item__title', href=True)
+                if not name_link:
+                    continue
+                name = FieldExtractors.clean_text(name_link.get_text())
+                profile_url = self._absolute_url(base_url, name_link['href'])
+
+                player = Player(team_id=team_id, team=team_name, season=season,
+                                division=division, name=name, jersey=jersey, url=profile_url)
+
+                for fld in item.find_all(class_='roster-player-list-profile-field'):
+                    modifier = next((c.split('--', 1)[1] for c in (fld.get('class') or [])
+                                     if '--' in c), '')
+                    if modifier:
+                        FieldExtractors.apply_bio_field(player, modifier.replace('-', ' '),
+                                                        fld.get_text())
+                players.append(player)
+            except Exception as e:
+                logger.warning(f"Error parsing list item in {team_name}: {e}")
+        return players
+
+    def _extract_list_card_items(self, html, team_id, team_name, season, division, base_url):
+        """Extract players from Sidearm's ``li.sidearm-list-card-item`` template."""
+        players = []
+        for item in html.find_all('li', class_='sidearm-list-card-item'):
+            link = item.find('a', class_='sidearm-roster-player-name', href=True)
+            jersey_elem = item.find(class_='sidearm-roster-player-jersey')
+            jersey = FieldExtractors.extract_jersey_number(
+                FieldExtractors.clean_text(jersey_elem.get_text())) if jersey_elem else ''
+            # Coaches/staff share this markup but carry no jersey number.
+            if not link or not jersey:
+                continue
+            player = Player(
+                team_id=team_id, team=team_name, season=season, division=division,
+                name=FieldExtractors.clean_text(link.get_text(' ')), jersey=jersey,
+                url=self._absolute_url(base_url, link['href']),
+            )
+            self._apply_classic_fields(player, item)
+            players.append(player)
+        return players
+
+    def _extract_player_list_items(self, html, team_id, team_name, season, division, base_url):
+        """Extract players from the newest Sidearm list layout.
+
+        Player is ``li.player-list-item``; name/profile link is
+        ``a.player-list-item__title-link``, jersey is
+        ``.player-list-item__jersey-number``, position is
+        ``.player-list-item__position``, and each remaining bio field is a
+        ``span.profile-field-content`` (title/value) pair. Seen on gopsusports
+        and other sites' season rosters (``/roster/season/<year>``).
+        """
+        players = []
+        for item in html.find_all('li', class_='player-list-item'):
+            try:
+                jersey_elem = item.find(class_='player-list-item__jersey-number')
+                jersey = FieldExtractors.extract_jersey_number(
+                    FieldExtractors.clean_text(jersey_elem.get_text())) if jersey_elem else ''
+                # Coaches/staff share this markup but carry no jersey number.
+                if not jersey:
+                    continue
+
+                name_link = (item.find('a', class_='player-list-item__title-link', href=True)
+                             or item.find('a', class_='player-list-item__title', href=True))
+                if not name_link:
+                    continue
+                name = FieldExtractors.clean_text(name_link.get_text())
+                profile_url = self._absolute_url(base_url, name_link['href'])
+
+                player = Player(team_id=team_id, team=team_name, season=season,
+                                division=division, name=name, jersey=jersey, url=profile_url)
+
+                pos_elem = item.find(class_='player-list-item__position')
+                if pos_elem:
+                    raw_pos = FieldExtractors.clean_text(pos_elem.get_text())
+                    player.position = raw_pos if '/' in raw_pos else \
+                        (FieldExtractors.extract_position(raw_pos) or raw_pos)
+
+                for field_el in item.find_all(class_='profile-field-content'):
+                    label_el = field_el.find(class_='profile-field-content__title')
+                    value_el = field_el.find(class_='profile-field-content__value')
+                    if label_el and value_el:
+                        FieldExtractors.apply_bio_field(player, label_el.get_text(),
+                                                        value_el.get_text())
+                players.append(player)
+            except Exception as e:
+                logger.warning(f"Error parsing player list item in {team_name}: {e}")
+        return players
+
+    def _extract_card_items(self, html, team_id, team_name, season, division, base_url):
+        """Extract players from the modern Sidearm card layout.
+
+        Player is ``.roster-card-item``; name is ``a.roster-card-item__title-link``,
+        position (which may be multi-position, e.g. ``M/F``) is
+        ``.roster-card-item__position``, and remaining bio fields are
+        ``span.profile-field-content`` (title/value) pairs.
+        """
+        players = []
+        for item in html.find_all(class_='roster-card-item'):
+            try:
+                # Name/profile link: sites use either __title-link or the
+                # __title--link modifier on the title anchor.
+                name_link = (item.find('a', class_='roster-card-item__title-link', href=True)
+                             or item.find('a', class_='roster-card-item__title--link', href=True)
+                             or item.find('a', class_='roster-card-item__title', href=True))
+                if not name_link:
+                    continue
+                name = FieldExtractors.clean_text(name_link.get_text())
+                profile_url = self._absolute_url(base_url, name_link['href'])
+
+                # Jersey lives under one of several class names across variants.
+                jersey_elem = item.find(class_=['roster-card-item__jersey-number',
+                                                'roster-card-jersey-number',
+                                                'roster-card-item__number'])
+                jersey = FieldExtractors.extract_jersey_number(
+                    FieldExtractors.clean_text(jersey_elem.get_text())) if jersey_elem else ''
+                # Coaches/staff share this markup but carry no jersey number.
+                if not jersey:
+                    continue
+
+                player = Player(team_id=team_id, team=team_name, season=season,
+                                division=division, name=name, jersey=jersey, url=profile_url)
+
+                pos_elem = item.find(class_='roster-card-item__position')
+                if pos_elem:
+                    raw_pos = FieldExtractors.clean_text(pos_elem.get_text())
+                    # Preserve multi-position codes (e.g. "D/M"); normalize a
+                    # single full-word/abbrev position (e.g. "Back" -> "D").
+                    player.position = raw_pos if '/' in raw_pos else \
+                        (FieldExtractors.extract_position(raw_pos) or raw_pos)
+
+                # Field markup A: span.profile-field-content (title/value pairs).
+                for field_el in item.find_all(class_='profile-field-content'):
+                    label_el = field_el.find(class_='profile-field-content__title')
+                    value_el = field_el.find(class_='profile-field-content__value')
+                    if label_el and value_el:
+                        FieldExtractors.apply_bio_field(player, label_el.get_text(),
+                                                        value_el.get_text())
+
+                # Field markup B: div.roster-player-card-profile-field, where a
+                # field is either labeled (__label + __value) or a run of
+                # unlabeled, order-independent __value spans (height, class).
+                for field_el in item.find_all(class_='roster-player-card-profile-field'):
+                    label_el = field_el.find(class_='roster-player-card-profile-field__label')
+                    values = field_el.find_all(class_='roster-player-card-profile-field__value')
+                    if label_el:
+                        for v in values:
+                            FieldExtractors.apply_bio_field(player, label_el.get_text(), v.get_text())
+                    else:
+                        for v in values:
+                            self._apply_unlabeled_value(player, v.get_text())
+
+                # Field markup C: div.roster-card-component__profile-box holding
+                # bare, unlabeled <strong>/<span> values (position, class, then
+                # hometown, high school) in document order.
+                for box in item.find_all(class_='roster-card-component__profile-box'):
+                    for v in box.find_all(['strong', 'span']):
+                        self._apply_unlabeled_value(player, v.get_text())
+                players.append(player)
+            except Exception as e:
+                logger.warning(f"Error parsing card item in {team_name}: {e}")
+        return players
+
+    @staticmethod
+    def _apply_unlabeled_value(player: Player, value: str) -> None:
+        """Classify an unlabeled, order-dependent roster value by its content.
+
+        Card layouts that omit field labels render values (height, class,
+        position, hometown, high school) as bare spans. Each is classified by
+        shape and written only to a still-empty field.
+        """
+        value = FieldExtractors.clean_text(value)
+        if not value:
+            return
+        # Height, e.g. 5'5" / 1.72m
+        if not player.height and FieldExtractors.extract_height(value):
+            player.height = FieldExtractors.extract_height(value)
+            return
+        # Academic year, e.g. "Junior", "4th Year"
+        if not player.year and FieldExtractors.looks_like_year(value):
+            player.year = FieldExtractors.normalize_academic_year(value)
+            return
+        # Position: a short, comma-free code/word (e.g. "Defender", "D/M")
+        if not player.position and ',' not in value and len(value) <= 20:
+            pos = FieldExtractors.extract_position(value)
+            if pos:
+                player.position = value if '/' in value else pos
+                return
+        # Hometown: "City, State" style (contains a comma)
+        if not player.hometown and ',' in value:
+            hometown, hs = FieldExtractors.extract_hometown_parts(value)
+            if hometown:
+                player.hometown = hometown
+            if hs and not player.high_school:
+                player.high_school = hs
+            return
+        # High school: a leftover value that follows a hometown in the same group
+        if not player.high_school and player.hometown:
+            player.high_school = value
+
+    def _extract_person_cards(self, html, team_id, team_name, season, division, base_url):
+        """Extract players from the Sidearm ``s-person-card`` design-system layout.
+
+        Only cards inside ``.c-rosterpage__players`` are players (coaches and
+        support staff use the same card elsewhere on the page). Each bio field is
+        an element with an inner ``.sr-only`` label followed by the value text.
+        """
+        container = html.find(class_='c-rosterpage__players') or html
+        players = []
+        seen = set()
+        for item in container.find_all(class_='s-person-card'):
+            try:
+                name_link = item.find('a', href=True)
+                heading = item.find('h3')
+                if not (name_link and heading):
+                    continue
+                name = FieldExtractors.clean_text(heading.get_text())
+                profile_url = self._absolute_url(base_url, name_link['href'])
+                if profile_url in seen:
+                    continue
+                seen.add(profile_url)
+
+                # This card design is shared by players and staff (coaches,
+                # support). Players carry a jersey-number stamp; staff do not, so
+                # a missing jersey number is the signal to skip a non-player card.
+                stamp = item.find(class_='s-stamp__text')
+                jersey = FieldExtractors.extract_jersey_number(
+                    FieldExtractors.clean_text(self._text_without_sr_only(stamp))) if stamp else ''
+                if not jersey:
+                    continue
+
+                player = Player(team_id=team_id, team=team_name, season=season,
+                                division=division, name=name, jersey=jersey, url=profile_url)
+
+                # Each bio field is a leaf element carrying its own .sr-only
+                # label; several such leaves may share a container (hometown,
+                # last school, major), so read the label from each leaf. Labels
+                # apply_bio_field does not recognize (jersey, social links) are
+                # ignored, so a blanket sweep of sr-only labels is safe.
+                for label_el in item.find_all(class_='sr-only'):
+                    leaf = label_el.parent
+                    if leaf is None:
+                        continue
+                    value = self._text_without_sr_only(leaf)
+                    FieldExtractors.apply_bio_field(player, label_el.get_text(), value)
+                players.append(player)
+            except Exception as e:
+                logger.warning(f"Error parsing person card in {team_name}: {e}")
+        return players
+
+    @staticmethod
+    def _text_without_sr_only(element) -> str:
+        """Return an element's text with any nested ``.sr-only`` labels removed."""
+        clone = BeautifulSoup(str(element), 'html.parser')
+        for sr in clone.find_all(class_='sr-only'):
+            sr.decompose()
+        return FieldExtractors.clean_text(clone.get_text())
+
+    @staticmethod
+    def _row_is_header(row) -> bool:
+        """A row is a header if it has <th> cells and no <td> cells."""
+        return bool(row.find('th')) and not row.find('td')
 
 
 # ============================================================================
