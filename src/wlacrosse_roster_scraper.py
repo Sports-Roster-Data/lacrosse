@@ -3293,16 +3293,19 @@ class RosterManager:
 
         return all_players
 
-    def save_results(self, players: List[Player], division: Optional[str] = None):
+    def save_results(self, players: List[Player], division: Optional[str] = None,
+                     run_label: str = ""):
         """
         Save results to JSON and CSV, plus error reports
 
         Args:
             players: List of Player objects
             division: Optional division for filename
+            run_label: Optional filename tag that keeps partial runs separate
         """
         # Determine filenames
         div_suffix = f"_{division}" if division else ""
+        div_suffix += f"_{run_label}" if run_label else ""
         json_file = self.output_dir / 'json' / f'rosters_wlax_{self.season}{div_suffix}.json'
         csv_file = self.output_dir / 'csv' / f'rosters_wlax_{self.season}{div_suffix}.csv'
 
@@ -3326,11 +3329,12 @@ class RosterManager:
             logger.info(f"✓ Saved CSV: {csv_file}")
 
         # Save error reports
-        self._save_error_reports(division)
+        self._save_error_reports(division, run_label)
 
-    def _save_error_reports(self, division: Optional[str] = None):
+    def _save_error_reports(self, division: Optional[str] = None, run_label: str = ""):
         """Save error reports for zero player and failed teams"""
         div_suffix = f"_{division}" if division else ""
+        div_suffix += f"_{run_label}" if run_label else ""
 
         # Zero player teams
         if self.zero_player_teams:
@@ -3455,7 +3459,13 @@ Examples:
 
     # Save results
     if players:
-        manager.save_results(players, division=args.division)
+        # A partial run must not overwrite the files from a full run
+        run_label = ''
+        if args.team:
+            run_label = f'team{args.team}'
+        elif args.limit and args.limit < len(teams):
+            run_label = f'limit{args.limit}'
+        manager.save_results(players, division=args.division, run_label=run_label)
     else:
         logger.warning("No players scraped - no output files generated")
 

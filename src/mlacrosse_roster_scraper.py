@@ -3317,16 +3317,19 @@ class RosterManager:
 
         return all_players
 
-    def save_results(self, players: List[Player], division: Optional[str] = None):
+    def save_results(self, players: List[Player], division: Optional[str] = None,
+                     run_label: str = ""):
         """
         Save results to JSON and CSV, plus error reports
 
         Args:
             players: List of Player objects
             division: Optional division for filename
+            run_label: Optional filename tag that keeps partial runs separate
         """
         # Determine filenames
         div_suffix = f"_{division}" if division else ""
+        div_suffix += f"_{run_label}" if run_label else ""
         json_file = self.output_dir / 'json' / f'rosters_mlax_{self.season}{div_suffix}.json'
         csv_file = self.output_dir / 'csv' / f'rosters_mlax_{self.season}{div_suffix}.csv'
 
@@ -3350,11 +3353,12 @@ class RosterManager:
             logger.info(f"✓ Saved CSV: {csv_file}")
 
         # Save error reports
-        self._save_error_reports(division)
+        self._save_error_reports(division, run_label)
 
-    def _save_error_reports(self, division: Optional[str] = None):
+    def _save_error_reports(self, division: Optional[str] = None, run_label: str = ""):
         """Save error reports for zero player and failed teams"""
         div_suffix = f"_{division}" if division else ""
+        div_suffix += f"_{run_label}" if run_label else ""
 
         # Zero player teams
         if self.zero_player_teams:
@@ -3438,28 +3442,17 @@ Examples:
 
     args = parser.parse_args()
 
-    # Determine teams CSV path if not explicitly provided
+    # Determine teams CSV path if not explicitly provided. Only men's files are
+    # candidates: the *_teams_with_urls.csv files list women's teams.
     if args.teams_csv is None:
-        if args.division:
-            # Try men's specific naming first (2025_I_mens_with_urls.csv)
-            args.teams_csv = f'teams/{args.season}_{args.division}_mens_with_urls.csv'
-            # Fallback to generic naming if men's specific doesn't exist
-            if not Path(args.teams_csv).exists():
-                args.teams_csv = f'teams/{args.season}_{args.division}_teams_with_urls.csv'
-        else:
-            # Default to Division I men's teams
-            args.teams_csv = f'teams/{args.season}_I_mens_with_urls.csv'
-            if not Path(args.teams_csv).exists():
-                args.teams_csv = f'teams/{args.season}_I_teams_with_urls.csv'
-
-        # Check if the file exists, fallback to version without _with_urls suffix
+        division = args.division or 'I'
+        args.teams_csv = f'teams/{args.season}_{division}_mens_with_urls.csv'
         if not Path(args.teams_csv).exists():
-            fallback_path = args.teams_csv.replace('_with_urls', '').replace('_mens', '')
-            if Path(fallback_path).exists():
-                args.teams_csv = fallback_path
-                logger.info(f"Using teams file: {args.teams_csv}")
-            else:
-                logger.warning(f"Teams file not found: {args.teams_csv}, will try anyway")
+            # All divisions in one file; load_teams filters by division
+            args.teams_csv = f'teams/{args.season}_all_mens_lacrosse_with_urls.csv'
+        if not Path(args.teams_csv).exists():
+            logger.error(f"Men's teams file not found: {args.teams_csv}")
+            return
     
     # Initialize manager
     manager = RosterManager(season=args.season, output_dir=args.output_dir)
@@ -3486,7 +3479,13 @@ Examples:
 
     # Save results
     if players:
-        manager.save_results(players, division=args.division)
+        # A partial run must not overwrite the files from a full run
+        run_label = ''
+        if args.team:
+            run_label = f'team{args.team}'
+        elif args.limit and args.limit < len(teams):
+            run_label = f'limit{args.limit}'
+        manager.save_results(players, division=args.division, run_label=run_label)
     else:
         logger.warning("No players scraped - no output files generated")
 
