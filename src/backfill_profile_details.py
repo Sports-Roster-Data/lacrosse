@@ -82,10 +82,10 @@ class ProfileBackfiller:
         self.snapshot = None
 
     @staticmethod
-    def _resolve_teams_csv(teams_csv) -> Path:
-        # Accepts one path; the scraper supports comma-separated lists, so split.
-        parts = [Path(part.strip()) for part in str(teams_csv).split(",") if part.strip()]
-        return parts[0] if parts else Path(teams_csv)
+    def _resolve_teams_csv(teams_csv) -> str:
+        # Accept a comma-separated list (as the scraper publishes); the
+        # manifest loader itself splits and concatenates the paths.
+        return ",".join(part.strip() for part in str(teams_csv).split(",") if part.strip())
 
     def close(self) -> None:
         self.fetcher.close()
