@@ -1,139 +1,259 @@
-# Women's Lacrosse Roster Scraper
+# Lacrosse Roster Scraper
 
-NCAA Women's Lacrosse roster scraper for Division I, II, and III teams for the 2025 season.
-
-## Overview
-
-This scraper collects roster data from NCAA Division I, II, and III women's lacrosse team websites. It's based on the women's soccer scraper architecture and adapted for lacrosse-specific data fields and positions.
+NCAA lacrosse roster scraper (women's and men's) based on the field-hockey
+scraper architecture. Both sports share one implementation in
+`src/lacrosse_scraper.py`; `src/wlacrosse_roster_scraper.py` and
+`src/mlacrosse_roster_scraper.py` are thin entry points that fix the sport's
+configuration.
 
 ## Features
 
-- Scrapes roster data from 520+ women's lacrosse teams
-  - 131 Division I teams
-  - 112 Division II teams
-  - 282 Division III teams
-- Extracts player information including:
-  - Name
-  - Jersey number
-  - Position (G, D, M, A)
-  - Height
-  - Class/Year
-  - Hometown
-  - High School
-  - Previous School
-  - Major (when available)
-- Supports multiple website formats (Sidearm Sports, custom CMS, etc.)
-- Automatic fallback URL patterns
-- Error tracking and reporting
-- JSON and CSV output formats
+- Scrapes rosters from NCAA Division I, II and III teams
+- One shared parser chain covering the layouts lacrosse team sites use:
+  - Classic Sidearm list rosters (`li.sidearm-roster-player`)
+  - Modern Sidearm list/card items (`sidearm-roster-list-item`,
+    `sidearm-list-card-item`)
+  - Sidearm card and `s-person-card` design-system layouts
+  - Sidearm tables (`table--roster`, `s-table-body__row`)
+  - PrestoSports `data-label` tables, Bridgeport-style `data-field-label`
+    tables, generic `mod-roster` divs
+  - WMT Digital (`div.roster__item`), custom WordPress (`li.person__item`)
+- Extracts name, jersey number, position (per sport), height, academic year,
+  major, hometown, high school, previous school, and profile URL
+- Season verification: a page that names the wrong season is never published;
+  bare current-roster URLs are accepted only with positive page-season evidence
+- Per-team caches with resume, plus a publication pipeline (validate, rebuild,
+  promote), a corrections log + browser editor, and a profile-detail backfiller
 
 ## Installation
 
+This project uses [uv](https://docs.astral.sh/uv/) for dependency management.
+
 ```bash
-pip install beautifulsoup4 requests tldextract
+uv sync                               # install dependencies into .venv
+uv run playwright install chromium    # one-time: browser used for fetching
 ```
+
+## Team manifests
+
+The expected teams for a season come from the NCAA season exports in
+`teams/` (`*_teams_with_urls.csv` for women's — one file per division;
+`*_mens_with_urls.csv` / `*_all_mens_lacrosse_with_urls.csv` for men's).
+The scraper resolves the default CSV per sport:
+
+- Women's: `teams/{season}_{division}_teams_with_urls.csv` (division
+  defaults to I if omitted)
+- Men's: `teams/{season}_{division}_mens_with_urls.csv` if it exists, else
+  `teams/{season}_all_mens_lacrosse_with_urls.csv` (all divisions, filtered
+  by `--division` when given). Men's must never read `*_teams_with_urls.csv`,
+  which lists women's teams.
+
+Pass `--teams-csv` to override, or a comma-separated list to publish one
+aggregate across several division files. Manifest rows identify the stable
+school by `school_id` (used for per-team configuration) and the season-scoped
+program by `team_id` (the `ncaa_id` in the output).
+
+## Fetching strategy
+
+By default the scraper renders each roster page in a real headless Chromium
+browser (via Playwright). This gets past the bot protection used by Sidearm
+Sports team sites, which return 403 to plain HTTP requests, and renders
+JavaScript rosters without a separate tool.
+
+- `--fetch auto` (default): use the browser if Playwright is available,
+  otherwise fall back to `requests`/`cloudscraper`.
+- `--fetch browser`: require the browser (error if unavailable).
+- `--fetch requests`: plain HTTP only (fast, but blocked by most team sites).
+
+The browser fetcher blocks images/fonts/media, jitters a short delay between
+requests, retries transient failures with backoff, and caps concurrency
+globally (`--concurrency`, default 6) and per site (`--per-host`, default 3).
+
+## Roster URL patterns
+
+Per-team overrides live in `TeamConfig.TEAM_CONFIGS` in
+`src/lacrosse_scraper.py`, keyed by `school_id` (stable across seasons). They
+record the URL shape a site actually uses:
+
+```python
+334: {'url_format': 'kentucky_season', 'notes': 'Kentucky - WMT Digital ...'}
+```
+
+Unlisted teams fall back to the standard Sidearm shape
+(`{base}/roster/{season}`) and then to a wave of candidates:
+`/roster/season/{season}`, `/roster/`, `/roster.aspx`, and a season-range path
+(`/sports/wlax/2025-26/roster`). Past seasons (earlier than the default season)
+are scraped from season-specific URLs only, never the current roster page.
+
+`requires_js` is kept in the configs as documentation: the browser fetcher now
+renders JavaScript for every team.
 
 ## Usage
 
-### Scrape all Division I teams:
+Paths default to the repository root, so these work from any directory.
+
+### Scrape all teams (women's D-I, men's D-I)
+
 ```bash
-python src/wlacrosse_roster_scraper.py --season 2025 --division I
+uv run src/wlacrosse_roster_scraper.py --season 2025 --division I
+uv run src/mlacrosse_roster_scraper.py --season 2025 --division I
 ```
 
-### Scrape all Division II teams:
+### Test against one team or a few
+
 ```bash
-python src/wlacrosse_roster_scraper.py --season 2025 --division II \
-  --teams-csv teams/2025_II_teams_with_urls.csv
+uv run src/wlacrosse_roster_scraper.py --season 2025 --team 593878 --output-dir /tmp/lax-test
+uv run src/mlacrosse_roster_scraper.py --season 2025 --division I --limit 5 --output-dir /tmp/lax-test
 ```
 
-### Scrape all Division III teams:
+A `--team` or `--limit` run updates only the selected teams' caches, then
+rebuilds the season aggregate from the complete manifest's caches — so a
+partial run can never replace a full-season aggregate with a subset.
+
+### Skip profile pages
+
 ```bash
-python src/wlacrosse_roster_scraper.py --season 2025 --division III \
-  --teams-csv teams/2025_III_teams_with_urls.csv
+uv run src/wlacrosse_roster_scraper.py --profiles never --season 2025
 ```
 
-### Scrape all divisions:
+`--profiles {missing,always,never}` controls fetching individual player
+profiles to fill blank hometown, high school, and previous school
+(`missing` is the default and only fetches profiles for players that are
+missing a target detail).
+
+## Caching and resume
+
+Each team's result is cached to `data/raw/teams/{sport}_{team_id}_{season}.json`
+(sport-prefixed so both sports can share the directory) as it completes. Re-runs
+skip teams that already succeeded (`ok`) or legitimately returned zero players
+(`empty`), and automatically retry everything else, so an interrupted run
+resumes without re-scraping. Caches record a schema version, season, division,
+`school_id`, UTC fetch timestamp, requested and final URLs, fetcher, platform,
+and the season-verification outcome; a cache whose identity no longer matches
+the manifest is re-scraped rather than trusted. Use `--refresh` to ignore the
+cache and re-scrape all teams. Cached players still honor the selected
+`--profiles` mode.
+
+Wrong-season pages trigger the remaining URL fallbacks and are never published
+as the requested season. A season-qualified URL with no page label is recorded
+as `url_only`.
+
+## Publication, validation, and staging
+
+Per-team caches are canonical. Aggregate JSON/CSV and reports are derived from
+**every team in the manifest**, in manifest order. Names are
+division-qualified when the manifest covers a single division
+(`rosters_wlax_2025_I.*`) and plain otherwise (`rosters_mlax_2025.*`).
+
+A full refresh is best run against a clean staging directory:
+
 ```bash
-# Division I
-python src/wlacrosse_roster_scraper.py --season 2025 --division I
-
-# Division II
-python src/wlacrosse_roster_scraper.py --season 2025 --division II \
-  --teams-csv teams/2025_II_teams_with_urls.csv
-
-# Division III
-python src/wlacrosse_roster_scraper.py --season 2025 --division III \
-  --teams-csv teams/2025_III_teams_with_urls.csv
+STAGE=data/staging/2025-wlax-I
+uv run src/wlacrosse_roster_scraper.py --season 2025 --division I \
+  --output-dir "$STAGE" --fetch browser --profiles never --refresh
+uv run src/roster_publication.py rebuild --season 2025 --sport wlax \
+  --teams-csv teams/2025_I_teams_with_urls.csv --raw-dir "$STAGE"
+uv run src/roster_publication.py rebuild --season 2025 --sport wlax \
+  --teams-csv teams/2025_I_teams_with_urls.csv --raw-dir "$STAGE"   # after profiles/backfill
+uv run src/roster_publication.py promote --season 2025 --sport wlax \
+  --teams-csv teams/2025_I_teams_with_urls.csv \
+  --source "$STAGE" --dest data/raw
 ```
 
-### Scrape a specific team by ID:
+`promote` validates the complete candidate before its first destination write,
+then atomically replaces only expected target-season files, with a per-file
+rollback journal. Staging data is ignored by Git.
+
+`roster_publication.py` subcommands:
+
+- `rebuild` — regenerate aggregates and reports from the caches in `--raw-dir`
+- `rebuild-historical` — same, tolerating older caches without full provenance
+- `validate` — check caches, aggregates, and reports agree (raises on problems)
+- `promote` — validate a staging directory and copy it into `data/raw` atomically
+
+Every discovered program must have a successful, nonempty roster by default.
+If an official site stays unavailable, document the team in a coverage
+exceptions CSV (NCAA ID, reason, attempted URL, review date, error) and add
+`--coverage-exceptions <csv> --allow-partial` to the scraper, backfiller,
+validation, and promotion commands. Exceptions are never silent; the coverage
+report lists every uncovered team and marks a season `partial`.
+
+## Profile detail backfill
+
 ```bash
-python src/wlacrosse_roster_scraper.py --team 593889 --season 2025
+uv run src/backfill_profile_details.py --season 2025 --sport wlax \
+  --teams-csv teams/2025_I_teams_with_urls.csv --fetch browser
 ```
 
-### Test with limited teams:
+Visits the stored player profile URLs, fills only blank hometown, high school
+and previous-school fields, rewrites the changed caches, and republishes. The
+enrichment report is checkpointed every batch and is resumable; identity keys
+use the NCAA team ID plus normalized profile URL (or a digest for URL-less
+rows), so roster reordering never transfers one player's status to another.
+Use `--retry-all`, `--retry-no-values`, or `--retry-field {hometown,high_school,
+previous_school}` to revisit players, and `--normalize-only` to repair cached
+school fields without fetching.
+
+## Correcting rosters
+
+Fix individual errors in the small browser editor, not in the season CSV or
+JSON (those files are regenerated; direct edits are lost):
+
 ```bash
-python src/wlacrosse_roster_scraper.py --season 2025 --division I --limit 5
+uv run editor/app.py
+# then open http://127.0.0.1:5051 and pick a sport-season
 ```
 
-## Lacrosse Positions
+- **Edit cells:** click a cell, change it, then **Save edits** (one batch).
+- **Delete selected rows** that aren't players; the editor can't add players.
+- **Undo:** reverse any batch from the side panel.
+- Column filters match text; `=` finds blanks, `!` finds filled cells.
 
-The scraper recognizes and normalizes the following lacrosse positions:
-- **G** (Goalie) - variations: GK, Goalie, Goalkeeper, Keeper
-- **D** (Defense) - variations: DEF, Defense, Defender
-- **M** (Midfield) - variations: MID, Midfield, Midfielder
-- **A** (Attack) - variations: ATT, Attack, Attacker
+Every batch needs a note and is recorded in `corrections/corrections_<season>.csv`,
+one row per change with old and new values. Saving rebuilds that season's
+CSV/JSON/reports, so commit the log and the rebuilt files together. The caches
+in `data/raw/teams` stay exactly as scraped; scraping, backfilling, rebuilds,
+validation and promotion all re-apply the log, so corrections survive a
+re-scrape. Players are matched by their scraped NCAA ID, name and jersey.
 
-## Data Structure
+## Testing
 
-### Team CSV Files
+```bash
+uv run pytest
+```
 
-**Division I:** `teams/2025_I_teams_with_urls.csv` (131 teams)
-**Division II:** `teams/2025_II_teams_with_urls.csv` (112 teams)
-**Division III:** `teams/2025_III_teams_with_urls.csv` (282 teams)
-
-CSV columns:
-- `team_id` - NCAA team ID
-- `school_name` - School name
-- `url` - Team roster base URL
-- `ncaa_division_formatted` - Division (I, II, or III)
-- `team_conference_name` - Conference name
-- `season` - Season year
+Unit tests cover both position mappings and the field extractors;
+`test_parsers.py` covers the classic Sidearm, modern list-item and PrestoSports
+layout fixtures, dispatch order, and season verification; `test_season_url.py`
+covers URL formats, candidate waves, and past-season rules; `test_publication.py`
+covers manifests, snapshots, coverage exceptions, and promotion rollback;
+`test_roster_manager.py` covers cache lifecycle and resume; `test_profile_backfill.py`
+covers enrichment states; and `test_editor.py` covers the corrections log and
+the editor's API. Parser tests never touch the network.
 
 ## Output
 
-Results are saved to `data/raw/` organized by division:
+- `data/raw/teams/{sport}_{team_id}_{season}.json` — per-team caches (canonical)
+- `data/raw/json/rosters_{sport}_{season}[_{division}].json` — all players
+- `data/raw/csv/rosters_{sport}_{season}[_{division}].csv` — all players
+- `data/raw/reports/zero_players_…json` — teams whose roster parsed to zero
+- `data/raw/reports/failed_teams_…json` — failed, unsupported, or wrong-season teams
+- `data/raw/reports/profile_enrichment_…json` — resumable profile results
+- `data/raw/reports/coverage_…json` — per-division coverage and validation problems
+- `corrections/corrections_<season>.csv` — manual corrections log
 
-**Division I:**
-- `json/rosters_wlax_2025_I.json` - JSON format
-- `csv/rosters_wlax_2025_I.csv` - CSV format
-- `csv/rosters_wlax_2025_I_zero_players.csv` - Teams with zero players found
-- `csv/rosters_wlax_2025_I_failed.csv` - Teams that failed to scrape
+## Positions
 
-**Division II:**
-- `json/rosters_wlax_2025_II.json` - JSON format
-- `csv/rosters_wlax_2025_II.csv` - CSV format
-- `csv/rosters_wlax_2025_II_zero_players.csv` - Teams with zero players found
-- `csv/rosters_wlax_2025_II_failed.csv` - Teams that failed to scrape
+- **Women's** (legacy mapping carried over when the script was adapted from the
+  soccer scraper): `GK`, `D`, `M`, `F`
+- **Men's**: `G`, `D`, `M`, `A`, plus `LSM` (long-stick midfield),
+  `SSDM` (short-stick defensive midfield), and `FO` (faceoff)
 
-**Division III:**
-- `json/rosters_wlax_2025_III.json` - JSON format
-- `csv/rosters_wlax_2025_III.csv` - CSV format
-- `csv/rosters_wlax_2025_III_zero_players.csv` - Teams with zero players found
-- `csv/rosters_wlax_2025_III_failed.csv` - Teams that failed to scrape
+## Known limitations
 
-## Architecture
-
-Based on the women's soccer scraper with adaptations for lacrosse:
-- **StandardScraper**: Handles standard Sidearm Sports sites
-- **JSScraper**: For sites requiring JavaScript rendering
-- **URLBuilder**: Constructs roster URLs for different site patterns
-- **FieldExtractors**: Parses player data fields
-- **SeasonVerifier**: Validates roster page season
-- **TeamConfig**: Team-specific configurations
-
-## Notes
-
-- Some sites may require JavaScript rendering or have anti-scraping measures
-- SSL/connection errors may occur with certain sites due to TLS configuration
-- The scraper includes automatic retry logic and fallback URL patterns
+- Headless Chromium gets past most, but not all, bot protection; a few sites
+  may need `--delay-min/--delay-max` raised, or manual collection.
+- The Kentucky (`school_id` 334) bio enhancement and the Sidearm position
+  backfill-from-bios fetch profile pages over plain HTTP as best effort; with
+  `--fetch browser` those sites may still block plain requests.
+- Division reclassifications between seasons are not tracked by the manifests.
