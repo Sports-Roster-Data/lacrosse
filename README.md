@@ -106,9 +106,12 @@ uv run src/wlacrosse_roster_scraper.py --season 2025 --team 593878 --output-dir 
 uv run src/mlacrosse_roster_scraper.py --season 2025 --division I --limit 5 --output-dir /tmp/lax-test
 ```
 
-A `--team` or `--limit` run updates only the selected teams' caches, then
-rebuilds the season aggregate from the complete manifest's caches — so a
-partial run can never replace a full-season aggregate with a subset.
+A `--team` or `--limit` run updates only the selected teams' caches; the
+derived outputs are never replaced by the run's subset. Publication only
+rewrites the aggregate once **every** team in the manifest has a cache — until
+then the run logs `Season outputs not published` and leaves the previous
+aggregate (and reports) untouched. Run without `--team`/`--limit`, or against
+a staging directory, to publish.
 
 ### Skip profile pages
 
@@ -148,21 +151,30 @@ division-qualified when the manifest covers a single division
 A full refresh is best run against a clean staging directory:
 
 ```bash
-STAGE=data/staging/2025-wlax-I
+STAGE=data/staging/2025-wlax-I   # staging/ is ignored by Git
+# 1. Scrape (caches land in $STAGE/teams/)
 uv run src/wlacrosse_roster_scraper.py --season 2025 --division I \
-  --output-dir "$STAGE" --fetch browser --profiles never --refresh
+  --output-dir "$STAGE" --fetch browser --refresh
+# 2. Publish the candidate from the caches
 uv run src/roster_publication.py rebuild --season 2025 --sport wlax \
   --teams-csv teams/2025_I_teams_with_urls.csv --raw-dir "$STAGE"
-uv run src/roster_publication.py rebuild --season 2025 --sport wlax \
-  --teams-csv teams/2025_I_teams_with_urls.csv --raw-dir "$STAGE"   # after profiles/backfill
+# 3. Fill blank profile details (hometown, high school, previous school)
+uv run src/backfill_profile_details.py --season 2025 --sport wlax \
+  --teams-csv teams/2025_I_teams_with_urls.csv --output-dir "$STAGE" \
+  --fetch browser
+# 4. Check the candidate strictly, then promote it into data/raw
+uv run src/roster_publication.py validate --season 2025 --sport wlax \
+  --teams-csv teams/2025_I_teams_with_urls.csv --raw-dir "$STAGE" --strict
 uv run src/roster_publication.py promote --season 2025 --sport wlax \
   --teams-csv teams/2025_I_teams_with_urls.csv \
-  --source "$STAGE" --dest data/raw
+  --source "$STAGE" --dest data/raw --strict
 ```
 
-`promote` validates the complete candidate before its first destination write,
-then atomically replaces only expected target-season files, with a per-file
-rollback journal. Staging data is ignored by Git.
+`promote` validates the complete candidate before its first destination write
+and refuses while the profile-enrichment report still has pending or failed
+records — finish the backfill step first. Once validation passes, it atomically
+replaces only the expected target-season files, with a per-file rollback
+journal: any mid-flight failure restores the destination.
 
 `roster_publication.py` subcommands:
 
@@ -193,6 +205,14 @@ rows), so roster reordering never transfers one player's status to another.
 Use `--retry-all`, `--retry-no-values`, or `--retry-field {hometown,high_school,
 previous_school}` to revisit players, and `--normalize-only` to repair cached
 school fields without fetching.
+
+A profile that comes back as a bot challenge or a pre-JavaScript shell parses
+to nothing and is recorded as `no_values`; the scraped detail is still in the
+cache, so rerun with `--retry-no-values` and slower pacing
+(`--concurrency 2 --per-host 1 --delay-min 1 --delay-max 2`) to recover it.
+Because `--profiles missing` fetches profiles during the scrape itself, a
+freshly scraped cache is often already complete — the backfiller then only
+reports how many sites omit those details.
 
 ## Correcting rosters
 
@@ -251,9 +271,15 @@ the editor's API. Parser tests never touch the network.
 
 ## Known limitations
 
-- Headless Chromium gets past most, but not all, bot protection; a few sites
-  may need `--delay-min/--delay-max` raised, or manual collection.
+- Headless Chromium gets past most, but not all, bot protection. A few sites
+  fail outright (HTTP 0 across every URL candidate); raise
+  `--delay-min/--delay-max`, lower `--per-host`, or collect those teams by
+  hand, then record them as coverage exceptions instead of pretending the
+  roster exists.
 - The Kentucky (`school_id` 334) bio enhancement and the Sidearm position
   backfill-from-bios fetch profile pages over plain HTTP as best effort; with
   `--fetch browser` those sites may still block plain requests.
 - Division reclassifications between seasons are not tracked by the manifests.
+- The team CSVs are NCAA season exports, not reviewed manifests, so the
+  manifests carry no resolved `roster_url`; the cache keeps whichever URL
+  candidate the scraper settled on.
