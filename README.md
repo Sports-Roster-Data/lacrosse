@@ -53,6 +53,30 @@ aggregate across several division files. Manifest rows identify the stable
 school by `school_id` (used for per-team configuration) and the season-scoped
 program by `team_id` (the `ncaa_id` in the output).
 
+### Repairing manifest URLs
+
+`src/discover_teams.py` (ported from field-hockey) replaces wrong or dead URLs
+in the team CSVs using the athletics sites in the NCAA Membership Directory,
+joined on `school_id`:
+
+```bash
+# 1. Snapshot the directory. It answers scripts with HTTP 403, so open
+#    https://web3.ncaa.org/directory/api/directory/memberList?type=12&sportCode=WLA
+#    (MLA for men's) in a browser, save the JSON, and import that file.
+uv run src/discover_teams.py import --sport wlax --from-file ~/Downloads/memberList.json
+# 2. Find the sport's page on each official site (resumable; or use --team ID)
+uv run src/discover_teams.py resolve --sport wlax --season 2025 \
+  --exceptions data/manifests/coverage_exceptions_wlax_2025.csv
+# 3. Review data/manifests/url_resolution_wlax_2025.json, then update the CSVs
+uv run src/discover_teams.py apply --sport wlax --season 2025
+```
+
+`resolve` never touches the CSVs. It accepts a link found on the official site,
+or a conventional path there whose page names the sport, and never the other
+gender's page. `--exceptions` selects rows whose reason contains `--reason`
+(default `unreachable`). Season verification stays with the scraper. The
+directory lists current sponsors only, so discontinued programs stay unresolved.
+
 ## Fetching strategy
 
 By default the scraper renders each roster page in a real headless Chromium
@@ -247,6 +271,7 @@ Unit tests cover both position mappings and the field extractors;
 layout fixtures, dispatch order, and season verification; `test_season_url.py`
 covers URL formats, candidate waves, and past-season rules; `test_publication.py`
 covers manifests, snapshots, coverage exceptions, and promotion rollback;
+`test_discover_teams.py` covers manifest URL repair;
 `test_roster_manager.py` covers cache lifecycle and resume; `test_profile_backfill.py`
 covers enrichment states; and `test_editor.py` covers the corrections log and
 the editor's API. Parser tests never touch the network.

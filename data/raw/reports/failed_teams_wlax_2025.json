@@ -1,15 +1,5 @@
 [
   {
-    "team": "Central Conn. St.",
-    "ncaa_id": 593893,
-    "division": "I",
-    "url": "https://ccsubluedevils.com/sports/wlax/index",
-    "status": "http_error",
-    "error": "HTTP 202",
-    "source_url": "https://ccsubluedevils.com/sports/wlax/roster/2025",
-    "platform": ""
-  },
-  {
     "team": "Clemson",
     "ncaa_id": 594054,
     "division": "I",
@@ -17,16 +7,6 @@
     "status": "season_mismatch",
     "error": "page does not identify the 2025 season",
     "source_url": "https://clemsontigers.com/sports/womens-lacrosse/roster/season/2025",
-    "platform": ""
-  },
-  {
-    "team": "Missouri Western",
-    "ncaa_id": 594090,
-    "division": "II",
-    "url": "https://mwgriffons.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://mwgriffons.com/sports/womens-lacrosse/roster/2025",
     "platform": ""
   },
   {
@@ -40,26 +20,6 @@
     "platform": ""
   },
   {
-    "team": "Embry-Riddle (FL)",
-    "ncaa_id": 594097,
-    "division": "II",
-    "url": "https://eruathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://eruathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Palm Beach Atl.",
-    "ncaa_id": 594098,
-    "division": "II",
-    "url": "https://pbusailfish.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://pbusailfish.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
     "team": "Mars Hill",
     "ncaa_id": 594100,
     "division": "II",
@@ -67,16 +27,6 @@
     "status": "http_error",
     "error": "HTTP 0",
     "source_url": "https://mhulions.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Assumption",
-    "ncaa_id": 594106,
-    "division": "II",
-    "url": "https://assumptionathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://assumptionathletics.com/sports/womens-lacrosse/roster/2025",
     "platform": ""
   },
   {
@@ -90,16 +40,6 @@
     "platform": "unknown"
   },
   {
-    "team": "Davis & Elkins",
-    "ncaa_id": 594113,
-    "division": "II",
-    "url": "https://decsports.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 404",
-    "source_url": "https://www.decsports.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
     "team": "Dist. Columbia",
     "ncaa_id": 594115,
     "division": "II",
@@ -107,116 +47,6 @@
     "status": "http_error",
     "error": "HTTP 0",
     "source_url": "https://dufirehawks.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Edinboro",
-    "ncaa_id": 594119,
-    "division": "II",
-    "url": "https://edinborofightingscots.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://edinborofightingscots.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Florida Tech",
-    "ncaa_id": 594120,
-    "division": "II",
-    "url": "https://fitathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 403",
-    "source_url": "https://www.hugedomains.com/domain_profile.cfm?d=fitathletics.com",
-    "platform": ""
-  },
-  {
-    "team": "Fla. Southern",
-    "ncaa_id": 594122,
-    "division": "II",
-    "url": "https://flsouthern.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://flsouthern.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Franklin Pierce",
-    "ncaa_id": 594124,
-    "division": "II",
-    "url": "https://athletics.franklinpierce.edu/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://athletics.franklinpierce.edu/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Gannon",
-    "ncaa_id": 594126,
-    "division": "II",
-    "url": "https://gannongoldenknights.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://gannongoldenknights.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Kutztown",
-    "ncaa_id": 594129,
-    "division": "II",
-    "url": "https://kutztowngoldenbears.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://kutztowngoldenbears.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Lock Haven",
-    "ncaa_id": 594131,
-    "division": "II",
-    "url": "https://lhubaldeagles.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://lhubaldeagles.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Molloy",
-    "ncaa_id": 594139,
-    "division": "II",
-    "url": "https://gomolloy.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://gomolloy.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Jefferson",
-    "ncaa_id": 594146,
-    "division": "II",
-    "url": "https://philaujefferson.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://philaujefferson.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "St. Anselm",
-    "ncaa_id": 594150,
-    "division": "II",
-    "url": "https://anselmhawks.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://anselmhawks.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Saint Leo",
-    "ncaa_id": 594152,
-    "division": "II",
-    "url": "https://saintleoathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://saintleoathletics.com/sports/womens-lacrosse/roster/2025",
     "platform": ""
   },
   {
@@ -240,16 +70,6 @@
     "platform": ""
   },
   {
-    "team": "Caldwell",
-    "ncaa_id": 594162,
-    "division": "II",
-    "url": "https://cougars.caldwell.edu/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://cougars.caldwell.edu/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
     "team": "Catawba",
     "ncaa_id": 594164,
     "division": "II",
@@ -270,26 +90,6 @@
     "platform": ""
   },
   {
-    "team": "Fort Lewis",
-    "ncaa_id": 594171,
-    "division": "II",
-    "url": "https://fortlewisathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://fortlewisathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Holy Family",
-    "ncaa_id": 594173,
-    "division": "II",
-    "url": "https://holyfamilyathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 404",
-    "source_url": "https://holyfamilyathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
     "team": "St. Thomas Aquinas",
     "ncaa_id": 594186,
     "division": "II",
@@ -297,56 +97,6 @@
     "status": "http_error",
     "error": "HTTP 0",
     "source_url": "https://staspartans.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Tiffin",
-    "ncaa_id": 594188,
-    "division": "II",
-    "url": "https://gotiffin.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 403",
-    "source_url": "https://www.hugedomains.com/domain_profile.cfm?d=gotiffin.com",
-    "platform": ""
-  },
-  {
-    "team": "Wilmington (DE)",
-    "ncaa_id": 594189,
-    "division": "II",
-    "url": "https://wilmingtonwildcats.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://wilmingtonwildcats.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Belmont Abbey",
-    "ncaa_id": 594193,
-    "division": "II",
-    "url": "https://belmontabbeycrusaders.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://belmontabbeycrusaders.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Chowan",
-    "ncaa_id": 594198,
-    "division": "II",
-    "url": "https://chowanathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://chowanathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Converse",
-    "ncaa_id": 594200,
-    "division": "II",
-    "url": "https://conversevalkyries.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://conversevalkyries.com/sports/womens-lacrosse/roster/2025",
     "platform": ""
   },
   {
@@ -360,36 +110,6 @@
     "platform": ""
   },
   {
-    "team": "North Greenville",
-    "ncaa_id": 594205,
-    "division": "II",
-    "url": "https://ngcathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://ngcathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "West Va. Wesleyan",
-    "ncaa_id": 594206,
-    "division": "II",
-    "url": "https://wvwcbobcats.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://wvwcbobcats.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Colorado Mesa",
-    "ncaa_id": 594212,
-    "division": "II",
-    "url": "https://gomavericks.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://gomavericks.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
     "team": "Tusculum",
     "ncaa_id": 594213,
     "division": "II",
@@ -397,46 +117,6 @@
     "status": "http_error",
     "error": "HTTP 202",
     "source_url": "https://tusculumpioneers.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Lees-McRae",
-    "ncaa_id": 594215,
-    "division": "II",
-    "url": "https://leesmcraeathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://leesmcraeathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Chestnut Hill",
-    "ncaa_id": 594219,
-    "division": "II",
-    "url": "https://chcgriffins.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://chcgriffins.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Felician",
-    "ncaa_id": 594221,
-    "division": "II",
-    "url": "https://feliciangoldenfalcons.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://feliciangoldenfalcons.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Lee",
-    "ncaa_id": 594223,
-    "division": "II",
-    "url": "https://leeflames.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 403",
-    "source_url": "https://leeflames.com/sports/womens-lacrosse/roster/2025",
     "platform": ""
   },
   {
@@ -450,56 +130,6 @@
     "platform": ""
   },
   {
-    "team": "Ursuline",
-    "ncaa_id": 594230,
-    "division": "II",
-    "url": "https://ursulineathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://ursulineathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Shorter",
-    "ncaa_id": 594232,
-    "division": "II",
-    "url": "https://shortersports.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://shortersports.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Young Harris",
-    "ncaa_id": 594234,
-    "division": "II",
-    "url": "https://yhcmountainlions.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://yhcmountainlions.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "UVA Wise",
-    "ncaa_id": 594236,
-    "division": "II",
-    "url": "https://uvawisecavaliers.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://uvawisecavaliers.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Emmanuel (GA)",
-    "ncaa_id": 594238,
-    "division": "II",
-    "url": "https://emmanuellions.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://emmanuellions.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
     "team": "Davenport",
     "ncaa_id": 594242,
     "division": "II",
@@ -507,36 +137,6 @@
     "status": "season_unverified",
     "error": "current-roster URL has no positive 2025 season evidence",
     "source_url": "https://davenportathletics.com/lander?oref=https%3A%2F%2Fdavenportathletics.com%2F",
-    "platform": ""
-  },
-  {
-    "team": "Quincy",
-    "ncaa_id": 594246,
-    "division": "II",
-    "url": "https://quincyhawks.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://quincyhawks.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "D'Youville",
-    "ncaa_id": 594252,
-    "division": "II",
-    "url": "https://dysaints.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://dysaints.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "William Jewell",
-    "ncaa_id": 594259,
-    "division": "II",
-    "url": "https://williamjewellcardinals.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://williamjewellcardinals.com/sports/womens-lacrosse/roster/2025",
     "platform": ""
   },
   {
@@ -550,16 +150,6 @@
     "platform": ""
   },
   {
-    "team": "Pace",
-    "ncaa_id": 594265,
-    "division": "II",
-    "url": "https://pacesetters.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://pacesetters.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
     "team": "Tampa",
     "ncaa_id": 594270,
     "division": "II",
@@ -567,16 +157,6 @@
     "status": "http_error",
     "error": "HTTP 404",
     "source_url": "https://gotampa.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "West Chester",
-    "ncaa_id": 594272,
-    "division": "II",
-    "url": "https://wcugoldenrams.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://wcugoldenrams.com/sports/womens-lacrosse/roster/2025",
     "platform": ""
   },
   {
@@ -590,16 +170,6 @@
     "platform": ""
   },
   {
-    "team": "Mount Olive",
-    "ncaa_id": 594276,
-    "division": "II",
-    "url": "https://mtathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://mtathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
     "team": "Dominican (NY)",
     "ncaa_id": 594278,
     "division": "II",
@@ -610,63 +180,13 @@
     "platform": ""
   },
   {
-    "team": "Walsh",
-    "ncaa_id": 594280,
-    "division": "II",
-    "url": "https://walshcavaliers.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://walshcavaliers.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Roberts Wesleyan",
-    "ncaa_id": 594282,
-    "division": "II",
-    "url": "https://robertswesleyanathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://robertswesleyanathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
     "team": "Frostburg St.",
     "ncaa_id": 594283,
     "division": "II",
-    "url": "https://frostburgathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://frostburgathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Flagler",
-    "ncaa_id": 594285,
-    "division": "II",
-    "url": "https://flaglersaints.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://flaglersaints.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Saginaw Valley",
-    "ncaa_id": 594852,
-    "division": "II",
-    "url": "https://svsuathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://svsuathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Wheeling",
-    "ncaa_id": 594853,
-    "division": "II",
-    "url": "https://wheelingathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://wheelingathletics.com/sports/womens-lacrosse/roster/2025",
+    "url": "https://frostburgsports.com/sports/womens-lacrosse",
+    "status": "season_mismatch",
+    "error": "page does not identify the 2025 season",
+    "source_url": "https://frostburgsports.com/sports/mens-swimming-and-diving/roster/jay-mayden/1026",
     "platform": ""
   },
   {
@@ -680,76 +200,6 @@
     "platform": ""
   },
   {
-    "team": "Dominican (CA)",
-    "ncaa_id": 601076,
-    "division": "II",
-    "url": "https://dominicanguinpenguins.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://dominicanguinpenguins.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Northwood",
-    "ncaa_id": 601145,
-    "division": "II",
-    "url": "https://northwoodtimberwolves.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://northwoodtimberwolves.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Virginia St.",
-    "ncaa_id": 601219,
-    "division": "II",
-    "url": "https://vstrojans.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://vstrojans.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Hartford",
-    "ncaa_id": 594287,
-    "division": "III",
-    "url": "https://hartfordathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://hartfordathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Saint Benedict",
-    "ncaa_id": 594289,
-    "division": "III",
-    "url": "https://csbsju.edu/women/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 404",
-    "source_url": "https://www.csbsju.edu/women/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Wis.-Stout",
-    "ncaa_id": 594291,
-    "division": "III",
-    "url": "https://uwstoutbluedevils.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://uwstoutbluedevils.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Edgewood",
-    "ncaa_id": 594294,
-    "division": "III",
-    "url": "https://edgewood.edu/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 404",
-    "source_url": "https://www.edgewood.edu/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
     "team": "La Roche",
     "ncaa_id": 594298,
     "division": "III",
@@ -760,23 +210,13 @@
     "platform": ""
   },
   {
-    "team": "Plattsburgh St.",
-    "ncaa_id": 594300,
-    "division": "III",
-    "url": "https://plattsburghcardinals.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://plattsburghcardinals.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
     "team": "Bethany (WV)",
     "ncaa_id": 594302,
     "division": "III",
-    "url": "https://battlingbisons.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://battlingbisons.com/sports/womens-lacrosse/roster/2025",
+    "url": "https://bethanybison.com/sports/womens-lacrosse",
+    "status": "season_mismatch",
+    "error": "page does not identify the 2025 season",
+    "source_url": "https://bethanybison.com/sports/womens-lacrosse/roster/season/2025",
     "platform": ""
   },
   {
@@ -790,26 +230,6 @@
     "platform": ""
   },
   {
-    "team": "William Peace",
-    "ncaa_id": 594308,
-    "division": "III",
-    "url": "https://wpuathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://wpuathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Marietta",
-    "ncaa_id": 594309,
-    "division": "III",
-    "url": "https://pioniersports.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://pioniersports.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
     "team": "Huntingdon",
     "ncaa_id": 594319,
     "division": "III",
@@ -817,26 +237,6 @@
     "status": "http_error",
     "error": "HTTP 202",
     "source_url": "https://huntingdonhawks.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Husson",
-    "ncaa_id": 594321,
-    "division": "III",
-    "url": "https://hussonathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://hussonathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Keuka",
-    "ncaa_id": 594322,
-    "division": "III",
-    "url": "https://keukastorm.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://keukastorm.com/sports/womens-lacrosse/roster/2025",
     "platform": ""
   },
   {
@@ -860,36 +260,6 @@
     "platform": ""
   },
   {
-    "team": "U New England",
-    "ncaa_id": 594327,
-    "division": "III",
-    "url": "https://unenor'easters.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://unenor'easters.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "St. Joseph's (L.I.)",
-    "ncaa_id": 594329,
-    "division": "III",
-    "url": "https://sjcnyathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://sjcnyathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Westminster (PA)",
-    "ncaa_id": 594333,
-    "division": "III",
-    "url": "https://westminstertitans.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://westminstertitans.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
     "team": "Goucher",
     "ncaa_id": 594334,
     "division": "III",
@@ -897,16 +267,6 @@
     "status": "http_error",
     "error": "HTTP 0",
     "source_url": "https://gouchergophers.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Oglethorpe",
-    "ncaa_id": 594339,
-    "division": "III",
-    "url": "https://ouspetrels.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://ouspetrels.com/sports/womens-lacrosse/roster/2025",
     "platform": ""
   },
   {
@@ -920,16 +280,6 @@
     "platform": ""
   },
   {
-    "team": "Thomas (ME)",
-    "ncaa_id": 594343,
-    "division": "III",
-    "url": "https://thomasterriers.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://thomasterriers.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
     "team": "Albertus Magnus",
     "ncaa_id": 594345,
     "division": "III",
@@ -940,23 +290,13 @@
     "platform": ""
   },
   {
-    "team": "Hood",
-    "ncaa_id": 594349,
-    "division": "III",
-    "url": "https://hoodblazers.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://hoodblazers.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
     "team": "Lasell",
     "ncaa_id": 594351,
     "division": "III",
-    "url": "https://lasellathletics.com/sports/womens-lacrosse",
+    "url": "https://laserpride.lasell.edu/sports/wlax/index",
     "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://lasellathletics.com/sports/womens-lacrosse/roster/2025",
+    "error": "HTTP 202",
+    "source_url": "https://laserpride.lasell.edu/sports/wlax/roster/2025",
     "platform": ""
   },
   {
@@ -970,53 +310,13 @@
     "platform": ""
   },
   {
-    "team": "Notre Dame (MD)",
-    "ncaa_id": 594355,
-    "division": "III",
-    "url": "https://notredameathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 404",
-    "source_url": "https://notredameathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
     "team": "Saint Joseph (CT)",
     "ncaa_id": 594356,
     "division": "III",
-    "url": "https://sjcathletics.com/sports/womens-lacrosse",
+    "url": "https://www.usjbluejays.com/sports/wlax/index",
     "status": "http_error",
-    "error": "HTTP 403",
-    "source_url": "https://sjcathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "St. Mary's (IN)",
-    "ncaa_id": 594359,
-    "division": "III",
-    "url": "https://saintmarysbelles.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://saintmarysbelles.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Eastern",
-    "ncaa_id": 594362,
-    "division": "III",
-    "url": "https://easterneagles.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 403",
-    "source_url": "https://www.hugedomains.com/domain_profile.cfm?d=easterneagles.com",
-    "platform": ""
-  },
-  {
-    "team": "SUNY Poly",
-    "ncaa_id": 594364,
-    "division": "III",
-    "url": "https://sunypolywildcats.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 404",
-    "source_url": "https://sunypolywildcats.com/sports/womens-lacrosse/roster/2025",
+    "error": "HTTP 202",
+    "source_url": "https://www.usjbluejays.com/sports/wlax/roster/2025",
     "platform": ""
   },
   {
@@ -1030,26 +330,6 @@
     "platform": ""
   },
   {
-    "team": "Gwynedd Mercy",
-    "ncaa_id": 594367,
-    "division": "III",
-    "url": "https://gmercyathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://gmercyathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Centenary (NJ)",
-    "ncaa_id": 594368,
-    "division": "III",
-    "url": "https://100centenaryathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://100centenaryathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
     "team": "Misericordia",
     "ncaa_id": 594372,
     "division": "III",
@@ -1057,36 +337,6 @@
     "status": "http_error",
     "error": "HTTP 0",
     "source_url": "https://misericordiacougars.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Stevenson",
-    "ncaa_id": 594376,
-    "division": "III",
-    "url": "https://stevensonmustangs.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://stevensonmustangs.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Purchase",
-    "ncaa_id": 594380,
-    "division": "III",
-    "url": "https://purchaseathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://purchaseathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Trine",
-    "ncaa_id": 594384,
-    "division": "III",
-    "url": "https://gostormtrine.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://gostormtrine.com/sports/womens-lacrosse/roster/2025",
     "platform": ""
   },
   {
@@ -1120,36 +370,6 @@
     "platform": ""
   },
   {
-    "team": "SUNY Morrisville",
-    "ncaa_id": 594391,
-    "division": "III",
-    "url": "https://sunymorrisvilleathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://sunymorrisvilleathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Southern Va.",
-    "ncaa_id": 594399,
-    "division": "III",
-    "url": "https://southernvirginiaknights.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://southernvirginiaknights.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "IIT",
-    "ncaa_id": 594401,
-    "division": "III",
-    "url": "https://iitscarletthawks.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://iitscarletthawks.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
     "team": "Bryn Athyn",
     "ncaa_id": 594403,
     "division": "III",
@@ -1157,16 +377,6 @@
     "status": "http_error",
     "error": "HTTP 0",
     "source_url": "https://brynathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Brevard",
-    "ncaa_id": 594405,
-    "division": "III",
-    "url": "https://brevardtornadoes.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://brevardtornadoes.com/sports/womens-lacrosse/roster/2025",
     "platform": ""
   },
   {
@@ -1190,16 +400,6 @@
     "platform": ""
   },
   {
-    "team": "N.C. Wesleyan",
-    "ncaa_id": 594412,
-    "division": "III",
-    "url": "https://ncwcbishops.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://ncwcbishops.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
     "team": "Chatham",
     "ncaa_id": 594413,
     "division": "III",
@@ -1210,233 +410,13 @@
     "platform": "unknown"
   },
   {
-    "team": "Pfeiffer",
-    "ncaa_id": 594416,
-    "division": "III",
-    "url": "https://pfeifferfalcons.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://pfeifferfalcons.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Albion",
-    "ncaa_id": 594421,
-    "division": "III",
-    "url": "https://albionbritons.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://albionbritons.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Albright",
-    "ncaa_id": 594422,
-    "division": "III",
-    "url": "https://albrightlions.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://albrightlions.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Alfred",
-    "ncaa_id": 594424,
-    "division": "III",
-    "url": "https://alfredsaxons.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://alfredsaxons.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Allegheny",
-    "ncaa_id": 594425,
-    "division": "III",
-    "url": "https://alleghenysites.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://alleghenysites.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "DeSales",
-    "ncaa_id": 594427,
-    "division": "III",
-    "url": "https://desalesbulldogs.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://desalesbulldogs.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Amherst",
-    "ncaa_id": 594430,
-    "division": "III",
-    "url": "https://amherstathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://amherstathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Augsburg",
-    "ncaa_id": 594432,
-    "division": "III",
-    "url": "https://augsburgauggies.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://augsburgauggies.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Augustana (IL)",
-    "ncaa_id": 594433,
-    "division": "III",
-    "url": "https://augustanavikings.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://augustanavikings.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Beloit",
-    "ncaa_id": 594438,
-    "division": "III",
-    "url": "https://beloitbuccaneers.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://beloitbuccaneers.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Bowdoin",
-    "ncaa_id": 594440,
-    "division": "III",
-    "url": "https://bowdoinpolarbears.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://bowdoinpolarbears.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
     "team": "Bridgewater St.",
     "ncaa_id": 594444,
     "division": "III",
-    "url": "https://bscbears.com/sports/womens-lacrosse",
+    "url": "https://www.bsubears.com/sports/wlax/index",
     "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://bscbears.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "SUNY Brockport",
-    "ncaa_id": 594446,
-    "division": "III",
-    "url": "https://brockportsports.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://brockportsports.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Carroll (WI)",
-    "ncaa_id": 594453,
-    "division": "III",
-    "url": "https://carrollpioneers.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://carrollpioneers.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Carthage",
-    "ncaa_id": 594455,
-    "division": "III",
-    "url": "https://carthageredmen.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://carthageredmen.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "VTSU Castleton",
-    "ncaa_id": 594456,
-    "division": "III",
-    "url": "https://castletonspartans.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://castletonspartans.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Catholic",
-    "ncaa_id": 594458,
-    "division": "III",
-    "url": "https://cuacardinals.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://cuacardinals.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Chapman",
-    "ncaa_id": 594461,
-    "division": "III",
-    "url": "https://chapmanpanthers.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://chapmanpanthers.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Chris. Newport",
-    "ncaa_id": 594463,
-    "division": "III",
-    "url": "https://cnuathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://cnuathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Claremont-M-S",
-    "ncaa_id": 594465,
-    "division": "III",
-    "url": "https://claremontmuddscrippsathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://claremontmuddscrippsathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Colby",
-    "ncaa_id": 594469,
-    "division": "III",
-    "url": "https://colbymules.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://colbymules.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Colorado Col.",
-    "ncaa_id": 594473,
-    "division": "III",
-    "url": "https://coloradocollegetigers.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://coloradocollegetigers.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Connecticut Col.",
-    "ncaa_id": 594476,
-    "division": "III",
-    "url": "https://conncollathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://conncollathletics.com/sports/womens-lacrosse/roster/2025",
+    "error": "HTTP 202",
+    "source_url": "https://www.bsubears.com/sports/wlax/roster/2025",
     "platform": ""
   },
   {
@@ -1470,43 +450,13 @@
     "platform": ""
   },
   {
-    "team": "Eastern Conn. St.",
-    "ncaa_id": 594489,
-    "division": "III",
-    "url": "https://ecsuwarriors.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://ecsuwarriors.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Emerson",
-    "ncaa_id": 594494,
-    "division": "III",
-    "url": "https://emersonathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://emersonathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Emmanuel (MA)",
-    "ncaa_id": 594496,
-    "division": "III",
-    "url": "https://emmanuelsaints.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://emmanuelsaints.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
     "team": "Fitchburg St.",
     "ncaa_id": 594501,
     "division": "III",
-    "url": "https://fitchburgfalcons.com/sports/womens-lacrosse",
+    "url": "https://www.fitchburgfalcons.com/sports/wlax/index",
     "status": "http_error",
     "error": "HTTP 202",
-    "source_url": "https://fitchburgfalcons.com/sports/womens-lacrosse/roster/2025",
+    "source_url": "https://www.fitchburgfalcons.com/sports/wlax/roster/2025",
     "platform": ""
   },
   {
@@ -1520,26 +470,6 @@
     "platform": "unknown"
   },
   {
-    "team": "Gettysburg",
-    "ncaa_id": 594508,
-    "division": "III",
-    "url": "https://gettysburgbullets.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://gettysburgbullets.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Greensboro",
-    "ncaa_id": 594511,
-    "division": "III",
-    "url": "https://greensboropride.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://greensboropride.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
     "team": "Hamilton",
     "ncaa_id": 594513,
     "division": "III",
@@ -1550,76 +480,6 @@
     "platform": ""
   },
   {
-    "team": "Hamline",
-    "ncaa_id": 594515,
-    "division": "III",
-    "url": "https://hamlinepipers.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://hamlinepipers.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Ill. Wesleyan",
-    "ncaa_id": 594520,
-    "division": "III",
-    "url": "https://iwutitans.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://iwutitans.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Immaculata",
-    "ncaa_id": 594522,
-    "division": "III",
-    "url": "https://immaculatamacs.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://immaculatamacs.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Kalamazoo",
-    "ncaa_id": 594525,
-    "division": "III",
-    "url": "https://kzoohornets.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://kzoohornets.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Kenyon",
-    "ncaa_id": 594532,
-    "division": "III",
-    "url": "https://kenyonlords.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://kenyonlords.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "King's (PA)",
-    "ncaa_id": 594534,
-    "division": "III",
-    "url": "https://kingseagles.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://kingseagles.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Lebanon Valley",
-    "ncaa_id": 594536,
-    "division": "III",
-    "url": "https://lvcollegesports.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://lvcollegesports.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
     "team": "Lycoming",
     "ncaa_id": 594538,
     "division": "III",
@@ -1627,46 +487,6 @@
     "status": "season_unverified",
     "error": "current-roster URL has no positive 2025 season evidence",
     "source_url": "https://lycomingwarriors.com/lander?oref=https%3A%2F%2Flycomingwarriors.com%2F",
-    "platform": ""
-  },
-  {
-    "team": "Maine Maritime",
-    "ncaa_id": 594542,
-    "division": "III",
-    "url": "https://mainemariners.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 404",
-    "source_url": "https://mainemariners.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Me.-Farmington",
-    "ncaa_id": 594544,
-    "division": "III",
-    "url": "https://umfbeavers.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://umfbeavers.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Manhattanville",
-    "ncaa_id": 594546,
-    "division": "III",
-    "url": "https://govalianathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://govalianathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Marymount (VA)",
-    "ncaa_id": 594550,
-    "division": "III",
-    "url": "https://gomarymountsaints.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://gomarymountsaints.com/sports/womens-lacrosse/roster/2025",
     "platform": ""
   },
   {
@@ -1690,43 +510,13 @@
     "platform": ""
   },
   {
-    "team": "UW-River Falls",
-    "ncaa_id": 594560,
-    "division": "III",
-    "url": "https://uwrffalcons.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://uwrffalcons.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
     "team": "Mass. Maritime",
     "ncaa_id": 594562,
     "division": "III",
-    "url": "https://massmaritimeathletics.com/sports/womens-lacrosse",
+    "url": "https://www.mmabucs.com/sports/wlax/index",
     "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://massmaritimeathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Messiah",
-    "ncaa_id": 594563,
-    "division": "III",
-    "url": "https://gomessiahfalcons.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://gomessiahfalcons.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Methodist",
-    "ncaa_id": 594565,
-    "division": "III",
-    "url": "https://gomethodistmonarchs.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://gomethodistmonarchs.com/sports/womens-lacrosse/roster/2025",
+    "error": "HTTP 202",
+    "source_url": "https://www.mmabucs.com/sports/wlax/roster/2025",
     "platform": ""
   },
   {
@@ -1750,26 +540,6 @@
     "platform": ""
   },
   {
-    "team": "UMSV",
-    "ncaa_id": 594573,
-    "division": "III",
-    "url": "https://maryvikings.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://maryvikings.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Mount Union",
-    "ncaa_id": 594576,
-    "division": "III",
-    "url": "https://mountunionraiders.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://mountunionraiders.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
     "team": "Muskingum",
     "ncaa_id": 594581,
     "division": "III",
@@ -1777,56 +547,6 @@
     "status": "http_error",
     "error": "HTTP 0",
     "source_url": "https://gomuskies.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "New England Col.",
-    "ncaa_id": 594585,
-    "division": "III",
-    "url": "https://necpilgrims.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://necpilgrims.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "SUNY New Paltz",
-    "ncaa_id": 594587,
-    "division": "III",
-    "url": "https://newpaltzhawks.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://newpaltzhawks.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "SUNY Maritime",
-    "ncaa_id": 594589,
-    "division": "III",
-    "url": "https://sunymaritimeathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://sunymaritimeathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Norwich",
-    "ncaa_id": 594596,
-    "division": "III",
-    "url": "https://norwichcadets.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 404",
-    "source_url": "https://norwichcadets.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Oberlin",
-    "ncaa_id": 594598,
-    "division": "III",
-    "url": "https://oberlinyeomen.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://oberlinyeomen.com/sports/womens-lacrosse/roster/2025",
     "platform": ""
   },
   {
@@ -1840,16 +560,6 @@
     "platform": ""
   },
   {
-    "team": "SUNY Oneonta",
-    "ncaa_id": 594606,
-    "division": "III",
-    "url": "https://oneontareddragons.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://oneontareddragons.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
     "team": "Elms",
     "ncaa_id": 594612,
     "division": "III",
@@ -1857,36 +567,6 @@
     "status": "http_error",
     "error": "HTTP 0",
     "source_url": "https://elmsathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Ramapo",
-    "ncaa_id": 594618,
-    "division": "III",
-    "url": "https://ramaporoadrunners.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://ramaporoadrunners.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Randolph-Macon",
-    "ncaa_id": 594620,
-    "division": "III",
-    "url": "https://rmyellowjackets.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://rmyellowjackets.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Redlands",
-    "ncaa_id": 594624,
-    "division": "III",
-    "url": "https://redlandsathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://redlandsathletics.com/sports/womens-lacrosse/roster/2025",
     "platform": ""
   },
   {
@@ -1900,16 +580,6 @@
     "platform": ""
   },
   {
-    "team": "Rhode Island Col.",
-    "ncaa_id": 594631,
-    "division": "III",
-    "url": "https://ricanchormen.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://ricanchormen.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
     "team": "Rochester (NY)",
     "ncaa_id": 594637,
     "division": "III",
@@ -1917,86 +587,6 @@
     "status": "http_error",
     "error": "HTTP 0",
     "source_url": "https://urofyellowjackets.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Roger Williams",
-    "ncaa_id": 594640,
-    "division": "III",
-    "url": "https://rwuathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://rwuathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "St. Joseph's (ME)",
-    "ncaa_id": 594641,
-    "division": "III",
-    "url": "https://sjcathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 403",
-    "source_url": "https://sjcathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "St. Lawrence",
-    "ncaa_id": 594643,
-    "division": "III",
-    "url": "https://stlawuathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://stlawuathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Salve Regina",
-    "ncaa_id": 594645,
-    "division": "III",
-    "url": "https://saluathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://saluathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Shenandoah",
-    "ncaa_id": 594647,
-    "division": "III",
-    "url": "https://suathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://suathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Simmons",
-    "ncaa_id": 594649,
-    "division": "III",
-    "url": "https://simmonssharks.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://simmonssharks.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Skidmore",
-    "ncaa_id": 594651,
-    "division": "III",
-    "url": "https://skidmorethoroughbreds.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://skidmorethoroughbreds.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "UMass Dartmouth",
-    "ncaa_id": 594658,
-    "division": "III",
-    "url": "https://umassdcorsairs.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://umassdcorsairs.com/sports/womens-lacrosse/roster/2025",
     "platform": ""
   },
   {
@@ -2010,16 +600,6 @@
     "platform": ""
   },
   {
-    "team": "Stockton",
-    "ncaa_id": 594664,
-    "division": "III",
-    "url": "https://stocktonospreys.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://stocktonospreys.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
     "team": "Susquehanna",
     "ncaa_id": 594666,
     "division": "III",
@@ -2027,106 +607,6 @@
     "status": "http_error",
     "error": "HTTP 403",
     "source_url": "https://www.susqu.edu/athletics/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Swarthmore",
-    "ncaa_id": 594668,
-    "division": "III",
-    "url": "https://swarthmoregarnet.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://swarthmoregarnet.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Sweet Briar",
-    "ncaa_id": 594671,
-    "division": "III",
-    "url": "https://sweetbriarathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://sweetbriarathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Thiel",
-    "ncaa_id": 594673,
-    "division": "III",
-    "url": "https://thieltomcats.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://thieltomcats.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Tufts",
-    "ncaa_id": 594676,
-    "division": "III",
-    "url": "https://tuftsjumbos.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://tuftsjumbos.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Coast Guard",
-    "ncaa_id": 594678,
-    "division": "III",
-    "url": "https://uscgabears.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://uscgabears.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Ursinus",
-    "ncaa_id": 594684,
-    "division": "III",
-    "url": "https://ursinusbears.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://ursinusbears.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Vassar",
-    "ncaa_id": 594688,
-    "division": "III",
-    "url": "https://vassarbrewers.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://vassarbrewers.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Va. Wesleyan",
-    "ncaa_id": 594691,
-    "division": "III",
-    "url": "https://vwcmarlins.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://vwcmarlins.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Wash. & Jeff.",
-    "ncaa_id": 594693,
-    "division": "III",
-    "url": "https://wjpresidents.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://wjpresidents.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Washington Col.",
-    "ncaa_id": 594695,
-    "division": "III",
-    "url": "https://washcollshoremen.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://washcollshoremen.com/sports/womens-lacrosse/roster/2025",
     "platform": ""
   },
   {
@@ -2140,26 +620,6 @@
     "platform": ""
   },
   {
-    "team": "Wesleyan (CT)",
-    "ncaa_id": 594701,
-    "division": "III",
-    "url": "https://wesleyancardinals.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://wesleyancardinals.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "WestConn",
-    "ncaa_id": 594703,
-    "division": "III",
-    "url": "https://westconncolonials.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://westconncolonials.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
     "team": "McDaniel",
     "ncaa_id": 594705,
     "division": "III",
@@ -2167,26 +627,6 @@
     "status": "http_error",
     "error": "HTTP 0",
     "source_url": "https://mcdanielgreeneterror.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Western New Eng.",
-    "ncaa_id": 594707,
-    "division": "III",
-    "url": "https://wnebearathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://wnebearathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Wheaton (MA)",
-    "ncaa_id": 594710,
-    "division": "III",
-    "url": "https://wheatonlyons.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://wheatonlyons.com/sports/womens-lacrosse/roster/2025",
     "platform": ""
   },
   {
@@ -2200,16 +640,6 @@
     "platform": ""
   },
   {
-    "team": "Wilkes",
-    "ncaa_id": 594718,
-    "division": "III",
-    "url": "https://wilkescolonels.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://wilkescolonels.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
     "team": "Wittenberg",
     "ncaa_id": 594722,
     "division": "III",
@@ -2217,16 +647,6 @@
     "status": "http_error",
     "error": "HTTP 202",
     "source_url": "https://wittenbergtigers.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Wooster",
-    "ncaa_id": 594724,
-    "division": "III",
-    "url": "https://fightingscots.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 404",
-    "source_url": "https://fightingscots.com/sports/womens-lacrosse/roster/2025",
     "platform": ""
   },
   {
@@ -2240,26 +660,6 @@
     "platform": ""
   },
   {
-    "team": "Alvernia",
-    "ncaa_id": 594727,
-    "division": "III",
-    "url": "https://alverniagoldenwolves.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://alverniagoldenwolves.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Dean",
-    "ncaa_id": 594737,
-    "division": "III",
-    "url": "https://deanathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://deanathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
     "team": "Wis.-La Crosse",
     "ncaa_id": 594740,
     "division": "III",
@@ -2267,26 +667,6 @@
     "status": "season_unverified",
     "error": "current-roster URL has no positive 2025 season evidence",
     "source_url": "https://forsale.godaddy.com/forsale/uwlax.com?utm_source=TDFS_BINNS2&utm_medium=parkedpages&utm_campaign=x_corp_tdfs-binns2_base&traffic_type=TDFS_BINNS2&traffic_id=binns2&oref=https%3A%2F%2Fuwlax.com%2F",
-    "platform": ""
-  },
-  {
-    "team": "Mount Aloysius",
-    "ncaa_id": 594741,
-    "division": "III",
-    "url": "https://mountaloysiusmountaineers.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://mountaloysiusmountaineers.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Cal Lutheran",
-    "ncaa_id": 594743,
-    "division": "III",
-    "url": "https://clukingsmen.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://clukingsmen.com/sports/womens-lacrosse/roster/2025",
     "platform": ""
   },
   {
@@ -2300,56 +680,6 @@
     "platform": ""
   },
   {
-    "team": "Warren Wilson",
-    "ncaa_id": 594746,
-    "division": "III",
-    "url": "https://wwcowls.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://wwcowls.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Wis.-Stevens Point",
-    "ncaa_id": 594748,
-    "division": "III",
-    "url": "https://uwsppointers.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://uwsppointers.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Wis.-Eau Claire",
-    "ncaa_id": 594753,
-    "division": "III",
-    "url": "https://uwecblugolds.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://uwecblugolds.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "UChicago",
-    "ncaa_id": 594754,
-    "division": "III",
-    "url": "https://uchicagoathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://uchicagoathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "George Fox",
-    "ncaa_id": 594756,
-    "division": "III",
-    "url": "https://gfubruins.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 404",
-    "source_url": "https://gfubruins.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
     "team": "Endicott",
     "ncaa_id": 594757,
     "division": "III",
@@ -2357,206 +687,6 @@
     "status": "http_error",
     "error": "HTTP 0",
     "source_url": "https://endicottathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "JWU (Providence)",
-    "ncaa_id": 594759,
-    "division": "III",
-    "url": "https://jwuwildcatsathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://jwuwildcatsathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Farmingdale St.",
-    "ncaa_id": 594761,
-    "division": "III",
-    "url": "https://farmingdalerams.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://farmingdalerams.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "SUNY Canton",
-    "ncaa_id": 594765,
-    "division": "III",
-    "url": "https://cantonathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 404",
-    "source_url": "https://www.cantonathletics.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Aurora",
-    "ncaa_id": 594767,
-    "division": "III",
-    "url": "https://auroraspartans.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://auroraspartans.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Babson",
-    "ncaa_id": 594768,
-    "division": "III",
-    "url": "https://babsonbeavers.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://babsonbeavers.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Capital",
-    "ncaa_id": 594772,
-    "division": "III",
-    "url": "https://capitalcrusaders.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://capitalcrusaders.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Denison",
-    "ncaa_id": 594774,
-    "division": "III",
-    "url": "https://denisonbigrededu/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://denisonbigrededu/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Franklin & Marshall",
-    "ncaa_id": 594775,
-    "division": "III",
-    "url": "https://fandmdiplomats.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://fandmdiplomats.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Hope",
-    "ncaa_id": 594776,
-    "division": "III",
-    "url": "https://hopeflyingdutch.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://hopeflyingdutch.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Ithaca",
-    "ncaa_id": 594777,
-    "division": "III",
-    "url": "https://ithacabombers.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://ithacabombers.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Meredith",
-    "ncaa_id": 594778,
-    "division": "III",
-    "url": "https://meredithavengersedu/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://meredithavengersedu/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Plymouth St.",
-    "ncaa_id": 594780,
-    "division": "III",
-    "url": "https://psupanthers.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://psupanthers.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Pomona-Pitzer",
-    "ncaa_id": 594781,
-    "division": "III",
-    "url": "https://pomonapitzersagehens.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://pomonapitzersagehens.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Rhodes",
-    "ncaa_id": 594782,
-    "division": "III",
-    "url": "https://rhodeslynxedu/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://rhodeslynxedu/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "St. John Fisher",
-    "ncaa_id": 594783,
-    "division": "III",
-    "url": "https://sjfcardinals.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://sjfcardinals.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "St. Mary's (MD)",
-    "ncaa_id": 594784,
-    "division": "III",
-    "url": "https://smcmseahawks.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://smcmseahawks.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Salisbury",
-    "ncaa_id": 594785,
-    "division": "III",
-    "url": "https://salisburyu.edu/athletics/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://salisburyu.edu/athletics/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Scranton",
-    "ncaa_id": 594786,
-    "division": "III",
-    "url": "https://goguiltyedu/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://goguiltyedu/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "TCNJ",
-    "ncaa_id": 594788,
-    "division": "III",
-    "url": "https://tcnjlions.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 404",
-    "source_url": "https://tcnjlions.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Wash. & Lee",
-    "ncaa_id": 594789,
-    "division": "III",
-    "url": "https://generalsathletics.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://generalsathletics.com/sports/womens-lacrosse/roster/2025",
     "platform": ""
   },
   {
@@ -2577,56 +707,6 @@
     "status": "season_mismatch",
     "error": "page does not identify the 2025 season",
     "source_url": "https://yorkathletics.com/sports/womens-track-and-field/roster/victoria-torres/2759",
-    "platform": ""
-  },
-  {
-    "team": "Grove City",
-    "ncaa_id": 594793,
-    "division": "III",
-    "url": "https://gccwolverines.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://gccwolverines.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Lake Forest",
-    "ncaa_id": 594794,
-    "division": "III",
-    "url": "https://lakeforeststforesters.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://lakeforeststforesters.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Geneva",
-    "ncaa_id": 594795,
-    "division": "III",
-    "url": "https://genevaeagles.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 404",
-    "source_url": "https://genevaeagles.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Elmira",
-    "ncaa_id": 594844,
-    "division": "III",
-    "url": "https://elmirasoaringeagles.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://elmirasoaringeagles.com/sports/womens-lacrosse/roster/2025",
-    "platform": ""
-  },
-  {
-    "team": "Lawrence",
-    "ncaa_id": 601116,
-    "division": "III",
-    "url": "https://lawrencevikings.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://lawrencevikings.com/sports/womens-lacrosse/roster/2025",
     "platform": ""
   },
   {
@@ -2657,16 +737,6 @@
     "status": "http_error",
     "error": "HTTP 403",
     "source_url": "https://www.hugedomains.com/domain_profile.cfm?d=suffolkrams.com",
-    "platform": ""
-  },
-  {
-    "team": "UMass Boston",
-    "ncaa_id": 601400,
-    "division": "III",
-    "url": "https://umassbostonbeacons.com/sports/womens-lacrosse",
-    "status": "http_error",
-    "error": "HTTP 0",
-    "source_url": "https://umassbostonbeacons.com/sports/womens-lacrosse/roster/2025",
     "platform": ""
   }
 ]
