@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "sport": "wlax",
+  "season": "2025",
+  "division": "III",
+  "fetched_at": "2026-12-23T01:15:52.256386+00:00",
+  "requested_url": "https://sunypolywildcats.com/sports/womens-lacrosse/roster/2025",
+  "source_url": "https://sunypolywildcats.com/sports/womens-lacrosse/roster/2025",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "unknown",
+  "platform": "",
+  "team": "SUNY Poly",
+  "ncaa_id": 594364,
+  "school_id": 9500,
+  "url": "https://sunypolywildcats.com/sports/womens-lacrosse",
+  "status": "http_error",
+  "detail": "HTTP 404",
+  "player_count": 0,
+  "players": []
+}

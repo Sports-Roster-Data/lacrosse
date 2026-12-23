@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "sport": "wlax",
+  "season": "2025",
+  "division": "II",
+  "fetched_at": "2026-12-23T01:07:38.052747+00:00",
+  "requested_url": "https://purpleknights.com/sports/womens-lacrosse/roster/2025",
+  "source_url": "https://purpleknights.com/sports/womens-lacrosse/2024-25/roster",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "url_only",
+  "platform": "unknown",
+  "team": "Saint Michael's",
+  "ncaa_id": 594154,
+  "school_id": 613,
+  "url": "https://purpleknights.com/sports/womens-lacrosse",
+  "status": "unsupported",
+  "detail": "no supported roster markup found for unknown",
+  "player_count": 0,
+  "players": []
+}

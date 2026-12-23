@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "sport": "wlax",
+  "season": "2025",
+  "division": "I",
+  "fetched_at": "2026-12-23T00:22:56.534077+00:00",
+  "requested_url": "https://ccsubluedevils.com/sports/wlax/roster/2025",
+  "source_url": "https://ccsubluedevils.com/sports/wlax/roster/2025",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "unknown",
+  "platform": "",
+  "team": "Central Conn. St.",
+  "ncaa_id": 593893,
+  "school_id": 127,
+  "url": "https://ccsubluedevils.com/sports/wlax/index",
+  "status": "http_error",
+  "detail": "HTTP 202",
+  "player_count": 0,
+  "players": []
+}

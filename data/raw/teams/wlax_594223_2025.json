@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "sport": "wlax",
+  "season": "2025",
+  "division": "II",
+  "fetched_at": "2026-12-23T01:11:44.754978+00:00",
+  "requested_url": "https://leeflames.com/sports/womens-lacrosse/roster/2025",
+  "source_url": "https://leeflames.com/sports/womens-lacrosse/roster/2025",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "unknown",
+  "platform": "",
+  "team": "Lee",
+  "ncaa_id": 594223,
+  "school_id": 30013,
+  "url": "https://leeflames.com/sports/womens-lacrosse",
+  "status": "http_error",
+  "detail": "HTTP 403",
+  "player_count": 0,
+  "players": []
+}

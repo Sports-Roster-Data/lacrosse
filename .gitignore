@@ -210,3 +210,4 @@ __marimo__/
 data/staging/
 data/sources/
 editor/static/.ipynb_checkpoints/
+.DS_Store

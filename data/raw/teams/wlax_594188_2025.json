@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "sport": "wlax",
+  "season": "2025",
+  "division": "II",
+  "fetched_at": "2026-12-23T01:10:08.008172+00:00",
+  "requested_url": "https://gotiffin.com/sports/womens-lacrosse/roster/2025",
+  "source_url": "https://www.hugedomains.com/domain_profile.cfm?d=gotiffin.com",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "unknown",
+  "platform": "",
+  "team": "Tiffin",
+  "ncaa_id": 594188,
+  "school_id": 1403,
+  "url": "https://gotiffin.com/sports/womens-lacrosse",
+  "status": "http_error",
+  "detail": "HTTP 403",
+  "player_count": 0,
+  "players": []
+}

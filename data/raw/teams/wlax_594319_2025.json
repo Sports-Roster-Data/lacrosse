@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "sport": "wlax",
+  "season": "2025",
+  "division": "III",
+  "fetched_at": "2026-12-23T01:14:33.520593+00:00",
+  "requested_url": "https://huntingdonhawks.com/sports/womens-lacrosse/roster/2025",
+  "source_url": "https://huntingdonhawks.com/sports/womens-lacrosse/roster/2025",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "unknown",
+  "platform": "",
+  "team": "Huntingdon",
+  "ncaa_id": 594319,
+  "school_id": 1130,
+  "url": "https://huntingdonhawks.com/sports/womens-lacrosse",
+  "status": "http_error",
+  "detail": "HTTP 202",
+  "player_count": 0,
+  "players": []
+}

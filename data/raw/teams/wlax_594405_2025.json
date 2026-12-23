@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "sport": "wlax",
+  "season": "2025",
+  "division": "III",
+  "fetched_at": "2026-12-23T01:16:46.186226+00:00",
+  "requested_url": "https://brevardtornadoes.com/sports/womens-lacrosse/roster/2025",
+  "source_url": "https://brevardtornadoes.com/sports/womens-lacrosse/roster/2025",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "unknown",
+  "platform": "",
+  "team": "Brevard",
+  "ncaa_id": 594405,
+  "school_id": 30094,
+  "url": "https://brevardtornadoes.com/sports/womens-lacrosse",
+  "status": "http_error",
+  "detail": "HTTP 0",
+  "player_count": 0,
+  "players": []
+}

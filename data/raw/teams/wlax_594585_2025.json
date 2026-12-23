@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "sport": "wlax",
+  "season": "2025",
+  "division": "III",
+  "fetched_at": "2026-12-23T01:24:50.100669+00:00",
+  "requested_url": "https://necpilgrims.com/sports/womens-lacrosse/roster/2025",
+  "source_url": "https://necpilgrims.com/sports/womens-lacrosse/roster/2025",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "unknown",
+  "platform": "",
+  "team": "New England Col.",
+  "ncaa_id": 594585,
+  "school_id": 467,
+  "url": "https://necpilgrims.com/sports/womens-lacrosse",
+  "status": "http_error",
+  "detail": "HTTP 0",
+  "player_count": 0,
+  "players": []
+}

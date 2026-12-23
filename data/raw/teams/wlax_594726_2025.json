@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "sport": "wlax",
+  "season": "2025",
+  "division": "III",
+  "fetched_at": "2026-12-23T01:29:31.808450+00:00",
+  "requested_url": "https://worcesterstateathletics.com/sports/womens-lacrosse/roster/2025",
+  "source_url": "https://worcesterstateathletics.com/sports/womens-lacrosse/roster/2025",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "unknown",
+  "platform": "",
+  "team": "Worcester St.",
+  "ncaa_id": 594726,
+  "school_id": 809,
+  "url": "https://worcesterstateathletics.com/sports/womens-lacrosse",
+  "status": "http_error",
+  "detail": "HTTP 0",
+  "player_count": 0,
+  "players": []
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "sport": "wlax",
+  "season": "2025",
+  "division": "III",
+  "fetched_at": "2026-12-23T01:17:15.147485+00:00",
+  "requested_url": "https://chathamathletics.com/sports/womens-lacrosse/roster/2025",
+  "source_url": "https://www.chathamanglers.com/sports/womens-lacrosse/2024-25/roster",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "url_only",
+  "platform": "unknown",
+  "team": "Chatham",
+  "ncaa_id": 594413,
+  "school_id": 10972,
+  "url": "https://chathamathletics.com/sports/womens-lacrosse",
+  "status": "unsupported",
+  "detail": "no supported roster markup found for unknown",
+  "player_count": 0,
+  "players": []
+}

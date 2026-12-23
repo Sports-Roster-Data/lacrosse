@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "sport": "wlax",
+  "season": "2025",
+  "division": "III",
+  "fetched_at": "2026-12-23T01:32:30.577458+00:00",
+  "requested_url": "https://salisburyu.edu/athletics/sports/womens-lacrosse/roster/2025",
+  "source_url": "https://salisburyu.edu/athletics/sports/womens-lacrosse/roster/2025",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "unknown",
+  "platform": "",
+  "team": "Salisbury",
+  "ncaa_id": 594785,
+  "school_id": 622,
+  "url": "https://salisburyu.edu/athletics/sports/womens-lacrosse",
+  "status": "http_error",
+  "detail": "HTTP 0",
+  "player_count": 0,
+  "players": []
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "sport": "wlax",
+  "season": "2025",
+  "division": "II",
+  "fetched_at": "2026-12-23T01:10:56.895307+00:00",
+  "requested_url": "https://feliciangoldenfalcons.com/sports/womens-lacrosse/roster/2025",
+  "source_url": "https://feliciangoldenfalcons.com/sports/womens-lacrosse/roster/2025",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "unknown",
+  "platform": "",
+  "team": "Felician",
+  "ncaa_id": 594221,
+  "school_id": 23157,
+  "url": "https://feliciangoldenfalcons.com/sports/womens-lacrosse",
+  "status": "http_error",
+  "detail": "HTTP 0",
+  "player_count": 0,
+  "players": []
+}

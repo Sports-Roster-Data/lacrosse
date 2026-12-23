@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "sport": "wlax",
+  "season": "2025",
+  "division": "II",
+  "fetched_at": "2026-12-23T01:12:49.915821+00:00",
+  "requested_url": "https://flaglersaints.com/sports/womens-lacrosse/roster/2025",
+  "source_url": "https://flaglersaints.com/sports/womens-lacrosse/roster/2025",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "unknown",
+  "platform": "",
+  "team": "Flagler",
+  "ncaa_id": 594285,
+  "school_id": 30092,
+  "url": "https://flaglersaints.com/sports/womens-lacrosse",
+  "status": "http_error",
+  "detail": "HTTP 0",
+  "player_count": 0,
+  "players": []
+}

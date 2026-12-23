@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "sport": "wlax",
+  "season": "2025",
+  "division": "I",
+  "fetched_at": "2026-12-23T00:56:56.958853+00:00",
+  "requested_url": "https://clemsontigers.com/sports/womens-lacrosse/roster/2025",
+  "source_url": "https://clemsontigers.com/sports/womens-lacrosse/roster/season/2025",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "mismatch",
+  "platform": "",
+  "team": "Clemson",
+  "ncaa_id": 594054,
+  "school_id": 147,
+  "url": "https://clemsontigers.com/sports/womens-lacrosse",
+  "status": "season_mismatch",
+  "detail": "page does not identify the 2025 season",
+  "player_count": 0,
+  "players": []
+}

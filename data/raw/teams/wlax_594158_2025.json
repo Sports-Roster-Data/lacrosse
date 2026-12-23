@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "sport": "wlax",
+  "season": "2025",
+  "division": "II",
+  "fetched_at": "2026-12-23T01:08:54.585378+00:00",
+  "requested_url": "https://theslipperyrock.com/sports/womens-lacrosse/roster/2025",
+  "source_url": "https://forsale.godaddy.com/forsale/theslipperyrock.com?utm_source=TDFS_BINNS2&utm_medium=parkedpages&utm_campaign=x_corp_tdfs-binns2_base&traffic_type=TDFS_BINNS2&traffic_id=binns2&oref=https%3A%2F%2Ftheslipperyrock.com%2F",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "unknown",
+  "platform": "",
+  "team": "Slippery Rock",
+  "ncaa_id": 594158,
+  "school_id": 643,
+  "url": "https://theslipperyrock.com/sports/womens-lacrosse",
+  "status": "season_unverified",
+  "detail": "current-roster URL has no positive 2025 season evidence",
+  "player_count": 0,
+  "players": []
+}

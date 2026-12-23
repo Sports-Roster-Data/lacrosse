@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "sport": "wlax",
+  "season": "2025",
+  "division": "I",
+  "fetched_at": "2026-12-22T20:07:17.904002+00:00",
+  "requested_url": "https://thesundevils.com/sports/lacrosse/roster/2025",
+  "source_url": "https://thesundevils.com/sports/lacrosse/roster/season/2025",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Arizona St.",
+  "ncaa_id": 593881,
+  "school_id": 28,
+  "url": "https://thesundevils.com/sports/lacrosse",
+  "status": "empty",
+  "detail": "no players parsed",
+  "player_count": 0,
+  "players": []
+}

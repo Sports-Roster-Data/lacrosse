@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "sport": "wlax",
+  "season": "2025",
+  "division": "II",
+  "fetched_at": "2026-12-23T01:07:43.859180+00:00",
+  "requested_url": "https://catawbaindians.com/sports/womens-lacrosse/roster/2025",
+  "source_url": "https://forsale.godaddy.com/forsale/catawbaindians.com?utm_source=TDFS_BINNS2&utm_medium=parkedpages&utm_campaign=x_corp_tdfs-binns2_base&traffic_type=TDFS_BINNS2&traffic_id=binns2&oref=https%3A%2F%2Fcatawbaindians.com%2F",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "unknown",
+  "platform": "",
+  "team": "Catawba",
+  "ncaa_id": 594164,
+  "school_id": 1001,
+  "url": "https://catawbaindians.com/sports/womens-lacrosse",
+  "status": "season_unverified",
+  "detail": "current-roster URL has no positive 2025 season evidence",
+  "player_count": 0,
+  "players": []
+}

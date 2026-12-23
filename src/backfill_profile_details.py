@@ -64,7 +64,9 @@ class ProfileBackfiller:
     def __init__(self, raw_dir: Path, season: str, sport: str = "wlax",
                  fetch_mode: str = "auto", concurrency: int = 6, per_host: int = 3,
                  delay_min: float = 0.3, delay_max: float = 0.8,
-                 teams_csv: Any = None):
+                 teams_csv: Any = None, exclusions_csv: str | Path | None = None,
+                 coverage_exceptions: str | Path | None = None,
+                 allow_partial: bool = False):
         self.raw_dir = Path(raw_dir)
         self.season = normalize_season(season)
         self.sport = sport
@@ -73,6 +75,9 @@ class ProfileBackfiller:
         set_position_mode(SPORT_CONFIGS[sport]["position_mode"])
         self.teams_csv = teams_csv if teams_csv is not None else default_teams_csv(sport, self.season)
         self.teams_csv_path = self._resolve_teams_csv(self.teams_csv)
+        self.exclusions_csv = exclusions_csv
+        self.coverage_exceptions = coverage_exceptions
+        self.allow_partial = allow_partial
         self.fetcher = build_fetcher(
             fetch_mode, max_concurrency=concurrency, max_per_host=per_host,
             min_delay=delay_min, max_delay=delay_max,
@@ -92,7 +97,8 @@ class ProfileBackfiller:
 
     def _load_caches(self) -> List[Tuple[Path, Dict[str, Any]]]:
         teams = load_team_manifest(
-            self.teams_csv_path, require_division=True, season=self.season
+            self.teams_csv_path, require_division=True, season=self.season,
+            exclusions_csv=self.exclusions_csv,
         )
         self.snapshot = load_snapshot(
             self.raw_dir, self.season, teams, self.sport
@@ -181,6 +187,20 @@ class ProfileBackfiller:
             baseline = prior_report["before_missing"]
         else:
             baseline = field_counts(players)
+            if prior_report:
+                # The identity keys are content-derived (profile URL or a
+                # digest), not positional, so per-player outcomes survive a
+                # roster change: reuse the entries whose keys still match.
+                reusable = sum(1 for key in prior_results if key in current_keys)
+                logger.info(
+                    "Profile report covers %d/%d current player(s); "
+                    "reusing matching entries and recomputing the baseline",
+                    reusable, len(current_keys),
+                )
+                prior_results = {
+                    key: value for key, value in prior_results.items()
+                    if key in current_keys
+                }
 
         deduplicated_now = 0
         reclassified_now = 0
@@ -225,11 +245,18 @@ class ProfileBackfiller:
                 continue
             if not needs_backfill(player):
                 record["status"] = "not_needed"
-            elif prior.get("status") in {"updated", "no_values"}:
+            elif prior.get("status") == "updated":
                 # A refreshed sparse roster can retain the same stable key while
                 # losing values the previous profile fetch had filled.
                 record["status"] = "pending"
                 targets.append((cache_index, player_index, key))
+            elif prior.get("status") == "no_values":
+                # Sites that provided nothing re-probe only on request
+                # (--retry-no-values); otherwise no_values is final so runs
+                # converge instead of refetching every unchanged page.
+                record["status"] = "pending" if retry_no_values else "no_values"
+                if retry_no_values:
+                    targets.append((cache_index, player_index, key))
             elif prior.get("status") == "not_needed":
                 # Reports written by an interrupted older run used
                 # "not_needed" as a placeholder for unvisited players.
@@ -330,6 +357,8 @@ def main() -> None:
                         help="Normalize cached fields and rebuild aggregates without fetching profiles")
     parser.add_argument("--coverage-exceptions",
                         help="Committed CSV of reviewed coverage exceptions for partial publication")
+    parser.add_argument("--manifest-exclusions",
+                        help="CSV of reviewed manifest exclusions (e.g. duplicate NCAA listings)")
     parser.add_argument("--allow-partial", action="store_true",
                         help="Republish a reviewed partial season instead of refusing incomplete coverage")
     parser.add_argument("--max-profiles", type=int,
@@ -340,7 +369,7 @@ def main() -> None:
         Path(args.output_dir), args.season, sport=args.sport,
         fetch_mode=args.fetch, concurrency=args.concurrency, per_host=args.per_host,
         delay_min=args.delay_min, delay_max=args.delay_max,
-        teams_csv=args.teams_csv,
+        teams_csv=args.teams_csv, exclusions_csv=args.manifest_exclusions,
     )
     try:
         report = backfiller.run(

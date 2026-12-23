@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "sport": "wlax",
+  "season": "2025",
+  "division": "III",
+  "fetched_at": "2026-12-22T20:58:06.592497+00:00",
+  "requested_url": "https://gobearcats.com/sports/womens-lacrosse/roster/2025",
+  "source_url": "https://gobearcats.com/sports/womens-lacrosse/roster/season/2025",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Willamette",
+  "ncaa_id": 594306,
+  "school_id": 785,
+  "url": "https://gobearcats.com/sports/womens-lacrosse",
+  "status": "empty",
+  "detail": "no players parsed",
+  "player_count": 0,
+  "players": []
+}

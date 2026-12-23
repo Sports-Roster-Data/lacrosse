@@ -1,0 +1,26 @@
+[
+  {
+    "team": "Arizona St.",
+    "ncaa_id": 593881,
+    "division": "I",
+    "url": "https://thesundevils.com/sports/lacrosse"
+  },
+  {
+    "team": "Cincinnati",
+    "ncaa_id": 593895,
+    "division": "I",
+    "url": "https://gobearcats.com/sports/womens-lacrosse"
+  },
+  {
+    "team": "Willamette",
+    "ncaa_id": 594306,
+    "division": "III",
+    "url": "https://gobearcats.com/sports/womens-lacrosse"
+  },
+  {
+    "team": "Smith",
+    "ncaa_id": 594653,
+    "division": "III",
+    "url": "https://smithpioneers.com/sports/womens-lacrosse"
+  }
+]

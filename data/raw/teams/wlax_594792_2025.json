@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "sport": "wlax",
+  "season": "2025",
+  "division": "III",
+  "fetched_at": "2026-12-23T01:32:37.385987+00:00",
+  "requested_url": "https://yorkathletics.com/sports/womens-lacrosse/roster/2025",
+  "source_url": "https://yorkathletics.com/sports/womens-track-and-field/roster/victoria-torres/2759",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "mismatch",
+  "platform": "",
+  "team": "York (PA)",
+  "ncaa_id": 594792,
+  "school_id": 815,
+  "url": "https://yorkathletics.com/sports/womens-lacrosse",
+  "status": "season_mismatch",
+  "detail": "page does not identify the 2025 season",
+  "player_count": 0,
+  "players": []
+}

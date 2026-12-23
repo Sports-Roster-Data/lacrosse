@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "sport": "wlax",
+  "season": "2025",
+  "division": "III",
+  "fetched_at": "2026-12-23T01:19:48.331416+00:00",
+  "requested_url": "https://bowdoinpolarbears.com/sports/womens-lacrosse/roster/2025",
+  "source_url": "https://bowdoinpolarbears.com/sports/womens-lacrosse/roster/2025",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "unknown",
+  "platform": "",
+  "team": "Bowdoin",
+  "ncaa_id": 594440,
+  "school_id": 69,
+  "url": "https://bowdoinpolarbears.com/sports/womens-lacrosse",
+  "status": "http_error",
+  "detail": "HTTP 0",
+  "player_count": 0,
+  "players": []
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "sport": "wlax",
+  "season": "2025",
+  "division": "I",
+  "fetched_at": "2026-12-22T20:11:03.060989+00:00",
+  "requested_url": "https://gobearcats.com/sports/womens-lacrosse/roster/2025",
+  "source_url": "https://gobearcats.com/sports/womens-lacrosse/roster/season/2025",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Cincinnati",
+  "ncaa_id": 593895,
+  "school_id": 140,
+  "url": "https://gobearcats.com/sports/womens-lacrosse",
+  "status": "empty",
+  "detail": "no players parsed",
+  "player_count": 0,
+  "players": []
+}

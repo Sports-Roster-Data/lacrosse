@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "sport": "wlax",
+  "season": "2025",
+  "division": "III",
+  "fetched_at": "2026-12-23T01:13:21.002249+00:00",
+  "requested_url": "https://csbsju.edu/women/womens-lacrosse/roster/2025",
+  "source_url": "https://www.csbsju.edu/women/womens-lacrosse/roster/2025",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "unknown",
+  "platform": "",
+  "team": "Saint Benedict",
+  "ncaa_id": 594289,
+  "school_id": 595,
+  "url": "https://csbsju.edu/women/womens-lacrosse",
+  "status": "http_error",
+  "detail": "HTTP 404",
+  "player_count": 0,
+  "players": []
+}

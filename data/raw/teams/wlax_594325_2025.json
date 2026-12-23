@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "sport": "wlax",
+  "season": "2025",
+  "division": "III",
+  "fetched_at": "2026-12-23T01:14:52.193447+00:00",
+  "requested_url": "https://neumannknights.com/sports/womens-lacrosse/roster/2025",
+  "source_url": "https://neumannknights.com/cgi-sys/suspendedpage.cgi",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "unknown",
+  "platform": "",
+  "team": "Neumann",
+  "ncaa_id": 594325,
+  "school_id": 1254,
+  "url": "https://neumannknights.com/sports/womens-lacrosse",
+  "status": "season_unverified",
+  "detail": "current-roster URL has no positive 2025 season evidence",
+  "player_count": 0,
+  "players": []
+}

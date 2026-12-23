@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "sport": "wlax",
+  "season": "2025",
+  "division": "III",
+  "fetched_at": "2026-12-23T01:12:47.049622+00:00",
+  "requested_url": "https://edgewood.edu/sports/womens-lacrosse/roster/2025",
+  "source_url": "https://www.edgewood.edu/sports/womens-lacrosse/roster/2025",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "unknown",
+  "platform": "",
+  "team": "Edgewood",
+  "ncaa_id": 594294,
+  "school_id": 1066,
+  "url": "https://edgewood.edu/sports/womens-lacrosse",
+  "status": "http_error",
+  "detail": "HTTP 404",
+  "player_count": 0,
+  "players": []
+}

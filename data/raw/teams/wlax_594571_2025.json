@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "sport": "wlax",
+  "season": "2025",
+  "division": "III",
+  "fetched_at": "2026-12-23T01:23:03.077864+00:00",
+  "requested_url": "https://mountholyokelycoms.com/sports/womens-lacrosse/roster/2025",
+  "source_url": "https://mountholyokelycoms.com/sports/womens-lacrosse/roster/2025",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "unknown",
+  "platform": "",
+  "team": "Mount Holyoke",
+  "ncaa_id": 594571,
+  "school_id": 449,
+  "url": "https://mountholyokelycoms.com/sports/womens-lacrosse",
+  "status": "http_error",
+  "detail": "HTTP 0",
+  "player_count": 0,
+  "players": []
+}

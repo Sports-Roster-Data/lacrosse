@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "sport": "wlax",
+  "season": "2025",
+  "division": "II",
+  "fetched_at": "2026-12-23T01:12:49.915793+00:00",
+  "requested_url": "https://dominicanchargers.com/sports/womens-lacrosse/roster/2025",
+  "source_url": "https://dominicanchargers.com/sports/womens-lacrosse/roster/2025",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "unknown",
+  "platform": "",
+  "team": "Dominican (NY)",
+  "ncaa_id": 594278,
+  "school_id": 8956,
+  "url": "https://dominicanchargers.com/sports/womens-lacrosse",
+  "status": "http_error",
+  "detail": "HTTP 0",
+  "player_count": 0,
+  "players": []
+}

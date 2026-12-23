@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "sport": "wlax",
+  "season": "2025",
+  "division": "III",
+  "fetched_at": "2026-12-23T01:32:28.446629+00:00",
+  "requested_url": "https://suffolkrams.com/sports/womens-lacrosse/roster/2025",
+  "source_url": "https://www.hugedomains.com/domain_profile.cfm?d=suffolkrams.com",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "unknown",
+  "platform": "",
+  "team": "Suffolk",
+  "ncaa_id": 601184,
+  "school_id": 684,
+  "url": "https://suffolkrams.com/sports/womens-lacrosse",
+  "status": "http_error",
+  "detail": "HTTP 403",
+  "player_count": 0,
+  "players": []
+}

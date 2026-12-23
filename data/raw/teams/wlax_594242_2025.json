@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "sport": "wlax",
+  "season": "2025",
+  "division": "II",
+  "fetched_at": "2026-12-23T01:11:09.369500+00:00",
+  "requested_url": "https://davenportathletics.com/sports/womens-lacrosse/roster/2025",
+  "source_url": "https://davenportathletics.com/lander?oref=https%3A%2F%2Fdavenportathletics.com%2F",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "unknown",
+  "platform": "",
+  "team": "Davenport",
+  "ncaa_id": 594242,
+  "school_id": 30221,
+  "url": "https://davenportathletics.com/sports/womens-lacrosse",
+  "status": "season_unverified",
+  "detail": "current-roster URL has no positive 2025 season evidence",
+  "player_count": 0,
+  "players": []
+}

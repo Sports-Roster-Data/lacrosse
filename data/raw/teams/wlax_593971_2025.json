@@ -1,0 +1,38 @@
+{
+  "schema_version": 3,
+  "sport": "wlax",
+  "season": "2025",
+  "division": "I",
+  "fetched_at": "2026-12-22T19:44:11.550132+00:00",
+  "requested_url": "https://fightingirish.com/sports/wlax/roster/2025",
+  "source_url": "https://fightingirish.com/sports/wlax/roster/season/2024-25",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "table",
+  "team": "Notre Dame",
+  "ncaa_id": 593971,
+  "school_id": 513,
+  "url": "https://fightingirish.com/sports/wlax",
+  "status": "ok",
+  "detail": "",
+  "player_count": 1,
+  "players": [
+    {
+      "team": "Notre Dame",
+      "season": "2025",
+      "division": "I",
+      "name": "Katherine Carr",
+      "jersey": "0",
+      "position": "M",
+      "height": "5-9",
+      "major": "",
+      "hometown": "Rockville, Md.",
+      "high_school": "Stone Ridge School of the Sacred Heart",
+      "previous_school": "",
+      "url": "https://fightingirish.com/sports/wlax/roster/season/2024-25/player/katherine-carr",
+      "class": "Freshman",
+      "ncaa_id": 593971
+    }
+  ]
+}

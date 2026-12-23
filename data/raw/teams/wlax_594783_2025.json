@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "sport": "wlax",
+  "season": "2025",
+  "division": "III",
+  "fetched_at": "2026-12-23T01:32:04.697980+00:00",
+  "requested_url": "https://sjfcardinals.com/sports/womens-lacrosse/roster/2025",
+  "source_url": "https://sjfcardinals.com/sports/womens-lacrosse/roster/2025",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "unknown",
+  "platform": "",
+  "team": "St. John Fisher",
+  "ncaa_id": 594783,
+  "school_id": 601,
+  "url": "https://sjfcardinals.com/sports/womens-lacrosse",
+  "status": "http_error",
+  "detail": "HTTP 0",
+  "player_count": 0,
+  "players": []
+}

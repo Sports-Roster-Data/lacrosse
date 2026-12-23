@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "sport": "wlax",
+  "season": "2025",
+  "division": "III",
+  "fetched_at": "2026-12-23T01:16:27.130217+00:00",
+  "requested_url": "https://brynathletics.com/sports/womens-lacrosse/roster/2025",
+  "source_url": "https://brynathletics.com/sports/womens-lacrosse/roster/2025",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "unknown",
+  "platform": "",
+  "team": "Bryn Athyn",
+  "ncaa_id": 594403,
+  "school_id": 30188,
+  "url": "https://brynathletics.com/sports/womens-lacrosse",
+  "status": "http_error",
+  "detail": "HTTP 0",
+  "player_count": 0,
+  "players": []
+}
