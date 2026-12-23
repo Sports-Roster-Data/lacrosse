@@ -16,7 +16,7 @@ def test_wlax_positions(wlax):
         'Goalkeeper': 'GK', 'GK': 'GK', 'Goalie': 'GK',
         'Defense': 'D', 'DEFENDER': 'D', 'Back': 'D', 'DEF': 'D',
         'Midfielder': 'M', 'MIDFIELD': 'M', 'M': 'M',
-        'Forward': 'F', 'A': 'F', 'Attack': 'F', 'ST': 'F', 'Winger': 'F',
+        'Forward': 'F', 'A': 'F', 'Attack': 'F', 'ATK': 'F', 'ST': 'F', 'Winger': 'F',
     }
     for text, expected in cases.items():
         assert wlax.extract_position(text) == expected, text
@@ -29,7 +29,7 @@ def test_mlax_positions():
         'Goalkeeper': 'G', 'GOALIE': 'G', 'G': 'G', 'GK': 'G',
         'Defense': 'D', 'DEFENDER': 'D', 'DEF': 'D',
         'Midfielder': 'M', 'MIDFIELD': 'M', 'M': 'M',
-        'Attack': 'A', 'ATTACKER': 'A', 'A': 'A',
+        'Attack': 'A', 'ATTACKER': 'A', 'A': 'A', 'ATK': 'A',
         'LSM': 'LSM', 'Long Stick Midfielder': 'LSM',
         'SSDM': 'SSDM', 'Short Stick Defensive Midfielder': 'SSDM',
         'FO': 'FO', 'FOGO': 'FO', 'Faceoff': 'FO',
@@ -139,3 +139,21 @@ def test_clean_text_strips_junk(wlax):
     assert wlax.clean_text('  Name   Full Bio ') == 'Name'
     assert wlax.clean_text('Hometown: Boston, MA') == 'Boston, MA'
     assert wlax.clean_text('') == ''
+
+
+@pytest.mark.parametrize('high_school, previous_school, kept', [
+    ('Geneva', 'Geneva HS', ''),
+    ('Penn Yan', 'Penn Yan Academy', ''),
+    ('Boston College High School', 'Boston College', 'Boston College'),
+    ('Geneva', 'Hobart', 'Hobart'),
+])
+def test_dedupe_school_fields_ignores_high_school_suffix(high_school, previous_school, kept):
+    row = {'high_school': high_school, 'previous_school': previous_school}
+    ls.FieldExtractors.dedupe_school_fields(row)
+    assert row['previous_school'] == kept
+
+
+def test_yr_suffix_is_a_class():
+    normalize = ls.FieldExtractors.normalize_academic_year
+    assert [normalize(v) for v in ('1st YR', '2nd YR', '3rd yr.', '4th Year')] == [
+        'Freshman', 'Sophomore', 'Junior', 'Senior']

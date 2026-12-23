@@ -133,3 +133,29 @@ def test_field_counts():
     players = [base_player(hometown="X"), base_player()]
     counts = field_counts(players)
     assert counts == {"hometown": 1, "high_school": 2, "previous_school": 2}
+
+
+def test_retry_field_revisits_only_finished_rows_missing_it(tmp_path, monkeypatch):
+    players = [
+        base_player(),
+        base_player(name="P Two", jersey="8", high_school="Darien HS",
+                    url="https://t.edu/roster/p-two/8"),
+    ]
+    raw_dir, cache_path, manifest = build_dataset(tmp_path, players)
+    empty = type("F", (), {
+        "fetch_many": lambda self, items, **kw: [(200, "<html></html>", i[0]) for i in items],
+        "close": lambda self: None,
+    })
+    monkeypatch.setattr(backfill, "build_fetcher", lambda mode, **kw: empty())
+    first = ProfileBackfiller(Path(raw_dir), "2025", sport="wlax", teams_csv=str(manifest)).run()
+    assert first["summary"]["no_values"] == 2
+
+    monkeypatch.setattr(backfill, "build_fetcher", lambda mode, **kw: FakeFetcher())
+    second = ProfileBackfiller(
+        Path(raw_dir), "2025", sport="wlax", teams_csv=str(manifest)
+    ).run(retry_field="high_school")
+    assert second["summary"]["updated"] == 1
+    assert second["summary"]["no_values"] == 1
+    saved = json.loads(cache_path.read_text())["players"]
+    assert [p["high_school"] for p in saved] == ["Darien HS", "Darien HS"]
+    assert saved[1]["previous_school"] == ""

@@ -250,6 +250,12 @@ class ProfileBackfiller:
                 # losing values the previous profile fetch had filled.
                 record["status"] = "pending"
                 targets.append((cache_index, player_index, key))
+            elif retry_field and prior.get("status") in FINAL_STATES:
+                # An explicit field retry revisits finished rows, no_values
+                # included, but only where that field is still blank.
+                if not (player.get(retry_field) or "").strip():
+                    record["status"] = "pending"
+                    targets.append((cache_index, player_index, key))
             elif prior.get("status") == "no_values":
                 # Sites that provided nothing re-probe only on request
                 # (--retry-no-values); otherwise no_values is final so runs
