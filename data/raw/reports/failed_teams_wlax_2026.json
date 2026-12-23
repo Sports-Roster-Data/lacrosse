@@ -1,0 +1,42 @@
+[
+  {
+    "team": "Chowan",
+    "ncaa_id": 612804,
+    "division": "II",
+    "url": "https://gocuhawks.com/sports/womens-lacrosse",
+    "status": "season_mismatch",
+    "error": "page does not identify the 2026 season",
+    "source_url": "https://gocuhawks.com/sports/womens-lacrosse/roster",
+    "platform": ""
+  },
+  {
+    "team": "Anna Maria",
+    "ncaa_id": 612987,
+    "division": "III",
+    "url": "https://amcatathletics.com/sports/womens-lacrosse",
+    "status": "http_error",
+    "error": "HTTP 0",
+    "source_url": "https://amcatathletics.com/sports/womens-lacrosse/roster/2026",
+    "platform": ""
+  },
+  {
+    "team": "Adrian",
+    "ncaa_id": 613047,
+    "division": "III",
+    "url": "https://adrianbulldogs.com/sports/womens-lacrosse",
+    "status": "season_mismatch",
+    "error": "page does not identify the 2026 season",
+    "source_url": "https://adrianbulldogs.com/sports/womens-lacrosse/roster",
+    "platform": ""
+  },
+  {
+    "team": "Trinity Washington",
+    "ncaa_id": 612855,
+    "division": "III",
+    "url": "https://trinitydc.edu/athletics/womens-lacrosse",
+    "status": "http_error",
+    "error": "HTTP 403",
+    "source_url": "https://discover.trinitydc.edu/athletics/womens-lacrosse/roster.aspx",
+    "platform": ""
+  }
+]

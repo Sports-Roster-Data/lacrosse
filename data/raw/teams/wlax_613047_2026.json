@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "sport": "wlax",
+  "season": "2026",
+  "division": "III",
+  "fetched_at": "2026-12-23T13:57:38.606606+00:00",
+  "requested_url": "https://adrianbulldogs.com/sports/womens-lacrosse/roster/2026",
+  "source_url": "https://adrianbulldogs.com/sports/womens-lacrosse/roster",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "mismatch",
+  "platform": "",
+  "team": "Adrian",
+  "ncaa_id": 613047,
+  "school_id": 4,
+  "url": "https://adrianbulldogs.com/sports/womens-lacrosse",
+  "status": "season_mismatch",
+  "detail": "page does not identify the 2026 season",
+  "player_count": 0,
+  "players": []
+}
