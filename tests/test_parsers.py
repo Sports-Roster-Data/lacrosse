@@ -148,6 +148,28 @@ def test_dispatch_order_prefers_marked_layouts():
     assert extract(PRESTO_HTML)[0].name == 'Henry Lax'
 
 
+def test_pipeline_excludes_staff_profile_rows():
+    # Coaches sit in the same modern card/list markup but link to /staff/
+    # pages; they must never be published as players.
+    html = """
+    <html><body>
+      <div class="roster-card-item">
+        <span class="roster-card-item__jersey-number">#9</span>
+        <h3 class="roster-card-item__title"><a class="roster-card-item__title-link"
+           href="/sports/lacrosse/roster/staff/coach-joe/99">Coach Joe</a></h3>
+      </div>
+      <div class="roster-card-item">
+        <span class="roster-card-item__jersey-number">#7</span>
+        <h3 class="roster-card-item__title"><a class="roster-card-item__title-link"
+           href="/sports/lacrosse/roster/al-player/77">Al Player</a></h3>
+        <div class="roster-card-item__position">A</div>
+      </div>
+    </body></html>
+    """
+    players = extract(html)
+    assert [p.name for p in players] == ['Al Player']
+
+
 def test_season_mismatch_reported_by_verifier():
     soup = BeautifulSoup("""<html><head><title>2026 Roster - Test U</title></head>
     <body><h1>2026 Lacrosse Roster</h1></body></html>""", 'html.parser')

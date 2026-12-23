@@ -161,10 +161,34 @@ def _team_row_common_problems(
     return problems
 
 
+def load_exclusions(path: "str | Path | None") -> dict[int, str]:
+    """Load reviewed manifest exclusions (org_id, reason, review_date).
+
+    Excluded rows (e.g. the same program listed twice in the NCAA export)
+    are dropped from every load of the manifest.
+    """
+    if not path:
+        return {}
+    exclusions: dict[int, str] = {}
+    with open(path, newline="", encoding="utf-8-sig") as handle:
+        for line, row in enumerate(csv.DictReader(handle), start=2):
+            try:
+                org_id = int(row.get("org_id") or "")
+            except ValueError as error:
+                raise PublicationError([f"{path}:{line}: invalid org_id"]) from error
+            if not (row.get("reason") or "").strip():
+                raise PublicationError([f"{path}:{line}: reason is required"])
+            if org_id in exclusions:
+                raise PublicationError([f"{path}:{line}: duplicate exclusion for {org_id}"])
+            exclusions[org_id] = row.get("reason", "")
+    return exclusions
+
+
 def load_team_manifest(
     csv_path: "str | Path | Sequence[str | Path]",
     require_division: bool = False,
     season: str | int | None = None,
+    exclusions_csv: "str | Path | None" = None,
 ) -> list[dict[str, Any]]:
     """Load the expected teams for ``season`` from one or more team CSVs.
 
@@ -180,13 +204,26 @@ def load_team_manifest(
     teams: list[dict[str, Any]] = []
     problems: list[str] = []
     seen_ids: set[int] = set()
+    exclusions = load_exclusions(exclusions_csv)
+    excluded_seen: set[int] = set()
+    all_ids: set[int] = set()
 
     for path in _manifest_paths(csv_path):
         with open(path, newline="", encoding="utf-8-sig") as handle:
             reader = csv.DictReader(handle)
             columns = set(reader.fieldnames or [])
             lacrosse_format = "team_id" in columns and "school_name" in columns
+            id_column = "team_id" if lacrosse_format else "org_id"
             for line, row in enumerate(reader, start=2):
+                try:
+                    row_id = int(row.get(id_column) or "")
+                except ValueError:
+                    pass  # the row loader reports the invalid ID
+                else:
+                    all_ids.add(row_id)
+                    if row_id in exclusions:
+                        excluded_seen.add(row_id)
+                        continue
                 if lacrosse_format:
                     problems.extend(
                         _load_lacrosse_row(
@@ -202,6 +239,20 @@ def load_team_manifest(
 
     if not teams:
         problems.append(f"{csv_path}: no teams found")
+    # A reviewed exclusion must name a program the manifest actually lists;
+    # season-filtered rows do not count as listed.
+    unlisted = [
+        f"manifest exclusion {org_id} does not appear in the manifest"
+        for org_id in exclusions
+        if org_id not in all_ids
+    ]
+    stale = [
+        f"manifest exclusion {org_id} is filtered out for season {season}"
+        for org_id in exclusions
+        if org_id in all_ids and org_id not in excluded_seen
+    ]
+    problems.extend(unlisted)
+    problems.extend(stale)
     if problems:
         raise PublicationError(problems)
     return teams
@@ -831,12 +882,16 @@ def _add_common(parser: argparse.ArgumentParser, raw_default: bool = True) -> No
     if raw_default:
         parser.add_argument("--raw-dir", default=str(REPO_ROOT / "data" / "raw"))
     parser.add_argument("--coverage-exceptions")
+    parser.add_argument("--manifest-exclusions",
+                        help="Committed CSV of reviewed manifest exclusions "
+                             "(e.g. duplicate NCAA listings), columns org_id/reason")
     parser.add_argument("--allow-partial", action="store_true")
 
 
 def _load(args: argparse.Namespace, historical: bool = False) -> Snapshot:
     teams = load_team_manifest(
-        args.teams_csv, require_division=not historical, season=args.season
+        args.teams_csv, require_division=not historical, season=args.season,
+        exclusions_csv=getattr(args, "manifest_exclusions", None),
     )
     raw_dir = args.raw_dir if hasattr(args, "raw_dir") else args.source
     return load_snapshot(raw_dir, args.season, teams, args.sport, historical=historical)

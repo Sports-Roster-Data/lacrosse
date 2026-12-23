@@ -1770,6 +1770,9 @@ class StandardScraper:
         players = self._extract_players(
             soup, team['ncaa_id'], team_name, season, division, source_url or team['url']
         )
+        # Staff/coaches share player markup on several layouts and carry
+        # /staff/ profile pages; none of them are players.
+        players = [p for p in players if '/staff/' not in (p.url or '')]
         platform = self._detect_platform(soup)
         if platform == 'unknown':
             platform = team.get('platform') or 'unknown'
@@ -4198,6 +4201,10 @@ class StandardScraper:
                     continue
                 name = FieldExtractors.clean_text(name_link.get_text())
                 profile_url = self._absolute_url(base_url, name_link['href'])
+                # Staff/coaches sit in the same card markup with their own
+                # /staff/ profile pages; those are not players.
+                if '/staff/' in profile_url:
+                    continue
 
                 # Jersey lives under one of several class names across variants.
                 jersey_elem = item.find(class_=['roster-card-item__jersey-number',
@@ -4381,9 +4388,12 @@ class RosterManager:
         self.failed_teams = []
         self.successful_teams = []
 
-    def load_teams(self, csv_path: str) -> List[Dict]:
+    def load_teams(self, csv_path: str, exclusions_csv: str | None = None) -> List[Dict]:
         """Load and validate the season's expected teams."""
-        teams = load_team_manifest(csv_path, require_division=True, season=self.season)
+        teams = load_team_manifest(
+            csv_path, require_division=True, season=self.season,
+            exclusions_csv=exclusions_csv,
+        )
         logger.info(f"Loaded {len(teams)} teams")
         return teams
 
@@ -4642,6 +4652,9 @@ Examples:
                         help='Max concurrent page loads per site (default: 3)')
     parser.add_argument('--coverage-exceptions',
                         help='Committed CSV of reviewed coverage exceptions for partial publication')
+    parser.add_argument('--manifest-exclusions',
+                        help='Committed CSV of reviewed manifest exclusions (e.g. duplicate '
+                             'NCAA listings), columns org_id/reason')
     parser.add_argument('--allow-partial', action='store_true',
                         help='Publish a reviewed partial season instead of refusing incomplete coverage')
     parser.add_argument('--delay-min', type=float, default=0.3,
@@ -4665,7 +4678,7 @@ def run(sport: str, args: argparse.Namespace) -> None:
 
     player_dicts: List[Dict] = []
     try:
-        all_teams = manager.load_teams(teams_csv)
+        all_teams = manager.load_teams(teams_csv, exclusions_csv=args.manifest_exclusions)
         teams = all_teams
 
         if args.team:
