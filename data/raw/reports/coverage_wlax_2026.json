@@ -1,0 +1,115 @@
+{
+  "season": "2026",
+  "generated_at": "2026-12-23T21:51:21.902896+00:00",
+  "publication_status": "partial",
+  "expected_teams": 521,
+  "successful_teams": 517,
+  "player_count": 13675,
+  "divisions": {
+    "I": {
+      "expected": 133,
+      "successful": 133,
+      "empty": 0,
+      "failed": 0,
+      "unsupported": 0,
+      "waived": 0,
+      "players": 4544
+    },
+    "II": {
+      "expected": 112,
+      "successful": 111,
+      "empty": 0,
+      "failed": 1,
+      "unsupported": 0,
+      "waived": 1,
+      "players": 2982
+    },
+    "III": {
+      "expected": 276,
+      "successful": 273,
+      "empty": 0,
+      "failed": 3,
+      "unsupported": 0,
+      "waived": 3,
+      "players": 6149
+    }
+  },
+  "uncovered_teams": [
+    {
+      "team": "Chowan",
+      "ncaa_id": 612804,
+      "division": "II",
+      "url": "https://gocuhawks.com/sports/womens-lacrosse",
+      "status": "season_mismatch",
+      "error": "page does not identify the 2026 season",
+      "source_url": "https://gocuhawks.com/sports/womens-lacrosse/roster",
+      "platform": ""
+    },
+    {
+      "team": "Anna Maria",
+      "ncaa_id": 612987,
+      "division": "III",
+      "url": "https://amcatathletics.com/sports/womens-lacrosse",
+      "status": "http_error",
+      "error": "HTTP 0",
+      "source_url": "https://amcatathletics.com/sports/womens-lacrosse/roster/2026",
+      "platform": ""
+    },
+    {
+      "team": "Adrian",
+      "ncaa_id": 613047,
+      "division": "III",
+      "url": "https://adrianbulldogs.com/sports/womens-lacrosse",
+      "status": "season_mismatch",
+      "error": "page does not identify the 2026 season",
+      "source_url": "https://adrianbulldogs.com/sports/womens-lacrosse/roster",
+      "platform": ""
+    },
+    {
+      "team": "Trinity Washington",
+      "ncaa_id": 612855,
+      "division": "III",
+      "url": "https://trinitydc.edu/athletics/womens-lacrosse",
+      "status": "http_error",
+      "error": "HTTP 403",
+      "source_url": "https://discover.trinitydc.edu/athletics/womens-lacrosse/roster.aspx",
+      "platform": ""
+    }
+  ],
+  "coverage_exceptions": [
+    {
+      "org_id": "612804",
+      "reason": "site does not identify a 2026 roster",
+      "review_date": "2026-12-23",
+      "attempted_url": "https://gocuhawks.com/sports/womens-lacrosse/roster/2026",
+      "error": "page does not identify the 2026 season"
+    },
+    {
+      "org_id": "612855",
+      "reason": "site refused the request",
+      "review_date": "2026-12-23",
+      "attempted_url": "https://trinitydc.edu/athletics/womens-lacrosse/roster/2026",
+      "error": "HTTP 403"
+    },
+    {
+      "org_id": "612987",
+      "reason": "athletics site unreachable (domain dead or blocked)",
+      "review_date": "2026-12-23",
+      "attempted_url": "https://amcatathletics.com/sports/womens-lacrosse/roster/2026",
+      "error": "HTTP 0"
+    },
+    {
+      "org_id": "613047",
+      "reason": "site does not identify a 2026 roster",
+      "review_date": "2026-12-23",
+      "attempted_url": "https://adrianbulldogs.com/sports/womens-lacrosse/roster/2026",
+      "error": "page does not identify the 2026 season"
+    }
+  ],
+  "validation_problems": [],
+  "corrections": {
+    "changes": 5,
+    "unmatched": [],
+    "stale": []
+  }
+}

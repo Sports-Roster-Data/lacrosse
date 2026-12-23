@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "sport": "wlax",
+  "season": "2026",
+  "division": "II",
+  "fetched_at": "2026-12-23T13:45:35.299070+00:00",
+  "requested_url": "https://gocuhawks.com/sports/womens-lacrosse/roster/2026",
+  "source_url": "https://gocuhawks.com/sports/womens-lacrosse/roster",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "mismatch",
+  "platform": "",
+  "team": "Chowan",
+  "ncaa_id": 612804,
+  "school_id": 8875,
+  "url": "https://gocuhawks.com/sports/womens-lacrosse",
+  "status": "season_mismatch",
+  "detail": "page does not identify the 2026 season",
+  "player_count": 0,
+  "players": []
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "sport": "wlax",
+  "season": "2026",
+  "division": "III",
+  "fetched_at": "2026-12-23T13:52:48.609522+00:00",
+  "requested_url": "https://amcatathletics.com/sports/womens-lacrosse/roster/2026",
+  "source_url": "https://amcatathletics.com/sports/womens-lacrosse/roster/2026",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "unknown",
+  "platform": "",
+  "team": "Anna Maria",
+  "ncaa_id": 612987,
+  "school_id": 26,
+  "url": "https://amcatathletics.com/sports/womens-lacrosse",
+  "status": "http_error",
+  "detail": "HTTP 0",
+  "player_count": 0,
+  "players": []
+}

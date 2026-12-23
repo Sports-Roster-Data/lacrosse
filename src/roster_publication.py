@@ -184,6 +184,31 @@ def load_exclusions(path: "str | Path | None") -> dict[int, str]:
     return exclusions
 
 
+def load_profile_exceptions(path: "str | Path | None") -> dict[str, dict[str, str]]:
+    """Load reviewed player profiles that may stay unfetched (org_id, url, reason).
+
+    Keyed like the profile report, so each row waives exactly one player page.
+    """
+    exceptions: dict[str, dict[str, str]] = {}
+    if not path:
+        return exceptions
+    with open(path, newline="", encoding="utf-8-sig") as handle:
+        for line, row in enumerate(csv.DictReader(handle), start=2):
+            try:
+                org_id = int(row.get("org_id") or "")
+            except ValueError as error:
+                raise PublicationError([f"{path}:{line}: invalid org_id"]) from error
+            if not (row.get("url") or "").strip():
+                raise PublicationError([f"{path}:{line}: url is required"])
+            if not (row.get("reason") or "").strip():
+                raise PublicationError([f"{path}:{line}: reason is required"])
+            key = player_report_key(org_id, row)
+            if key in exceptions:
+                raise PublicationError([f"{path}:{line}: duplicate profile exception"])
+            exceptions[key] = row
+    return exceptions
+
+
 def load_team_manifest(
     csv_path: "str | Path | Sequence[str | Path]",
     require_division: bool = False,
@@ -753,7 +778,9 @@ def validate_profile_report(
     snapshot: Snapshot,
     sport: str,
     required: bool = False,
+    exceptions: dict[str, dict[str, str]] | None = None,
 ) -> list[str]:
+    exceptions = exceptions or {}
     # The backfiller works on the caches, so its report describes scraped players.
     players = snapshot.scraped_players
     stem = publication_stem(sport, snapshot.season, snapshot.teams)
@@ -786,11 +813,17 @@ def validate_profile_report(
     record_states = Counter(
         str(record.get("status", "")) for record in results.values() if isinstance(record, dict)
     )
+    unfinished = {
+        key: record.get("status") for key, record in results.items()
+        if isinstance(record, dict) and record.get("status") in ("pending", "failed")
+    }
+    unwaived = Counter(state for key, state in unfinished.items() if key not in exceptions)
+    stale = exceptions.keys() - unfinished.keys()
+    if stale:
+        problems.append(f"{len(stale)} stale profile exception(s) match no unfinished profile")
     for state in ("pending", "failed"):
-        if summary.get(state, 0):
-            problems.append(f"profile report has {summary[state]} {state} profile(s)")
-        if record_states[state]:
-            problems.append(f"profile report contains {record_states[state]} {state} record(s)")
+        if unwaived[state]:
+            problems.append(f"profile report has {unwaived[state]} unwaived {state} profile(s)")
         if summary.get(state, 0) != record_states[state]:
             problems.append(f"profile summary and records disagree for {state}")
     expected_missing = {
@@ -882,6 +915,9 @@ def _add_common(parser: argparse.ArgumentParser, raw_default: bool = True) -> No
     if raw_default:
         parser.add_argument("--raw-dir", default=str(REPO_ROOT / "data" / "raw"))
     parser.add_argument("--coverage-exceptions")
+    parser.add_argument("--profile-exceptions",
+                        help="Committed CSV of reviewed player profiles that may stay "
+                             "unfetched, columns org_id/url/reason")
     parser.add_argument("--manifest-exclusions",
                         help="Committed CSV of reviewed manifest exclusions "
                              "(e.g. duplicate NCAA listings), columns org_id/reason")
@@ -917,6 +953,7 @@ def main() -> None:
     historical = args.command == "rebuild-historical" or getattr(args, "historical", False)
     snapshot = _load(args, historical=historical)
     exceptions = load_exceptions(args.coverage_exceptions, season=args.season)
+    profile_exceptions = load_profile_exceptions(args.profile_exceptions)
     raw_dir = Path(args.raw_dir if hasattr(args, "raw_dir") else args.source)
 
     if args.command in {"rebuild", "rebuild-historical"}:
@@ -935,7 +972,8 @@ def main() -> None:
     if args.command == "validate":
         problems.extend(validate_publication(raw_dir, snapshot, args.sport))
         if not historical:
-            problems.extend(validate_profile_report(raw_dir, snapshot, args.sport, required=False))
+            problems.extend(validate_profile_report(
+                raw_dir, snapshot, args.sport, required=False, exceptions=profile_exceptions))
         if not getattr(args, "historical", False):
             problems.extend(validate_coverage_report(raw_dir, coverage, args.sport, snapshot.teams))
         if problems:
@@ -943,7 +981,8 @@ def main() -> None:
         print(json.dumps(coverage, indent=2))
         return
 
-    problems.extend(validate_profile_report(raw_dir, snapshot, args.sport, required=True))
+    problems.extend(validate_profile_report(
+        raw_dir, snapshot, args.sport, required=True, exceptions=profile_exceptions))
     if problems:
         raise PublicationError(problems)
     coverage = publish_snapshot(
