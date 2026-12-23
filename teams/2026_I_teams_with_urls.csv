@@ -1,0 +1,134 @@
+season,ncaa_division,ncaa_division_formatted,team_conference_name,team_id,school_name,sport_id,school_id,url
+2026,1,I,MAC,612611,Eastern Mich.,WLA,204,https://emueagles.com/sports/wlax
+2026,1,I,MAC,612612,Youngstown St.,WLA,817,https://ysusports.com/sports/womens-lacrosse
+2026,1,I,Big South,612613,Wofford,WLA,2915,https://woffordterriers.com/sports/womens-lacrosse
+2026,1,I,Big 12,612614,Arizona St.,WLA,28,https://thesundevils.com/sports/lacrosse
+2026,1,I,MAC,612615,Kent St.,WLA,331,https://kentstatesports.com/sports/womens-lacrosse
+2026,1,I,Patriot,612616,American,WLA,23,https://aueagles.com/sports/womens-lacrosse
+2026,1,I,Patriot,612617,Boston U.,WLA,68,https://goterriers.com/sports/womens-lacrosse
+2026,1,I,Ivy League,612618,Brown,WLA,80,https://brownbears.com/sports/womens-lacrosse
+2026,1,I,America East,612619,Bryant,WLA,81,https://bryantbulldogs.com/sports/womens-lacrosse
+2026,1,I,Patriot,612620,Bucknell,WLA,83,https://bucknellbison.com/sports/womens-lacrosse
+2026,1,I,Big East,612621,Butler,WLA,87,https://butlersports.com/sports/womens-lacrosse
+2026,1,I,ACC,612622,California,WLA,107,https://calbears.com/sports/womens-lacrosse
+2026,1,I,Big 12,612623,UC Davis,WLA,108,https://ucdavisaggies.com/sports/womens-lacrosse
+2026,1,I,CAA,612624,Campbell,WLA,115,https://gocamels.com/sports/womens-lacrosse
+2026,1,I,MAAC,612625,Canisius,WLA,116,https://gogriffs.com/sports/womens-lacrosse
+2026,1,I,NEC,612626,Central Conn. St.,WLA,127,https://www.ccsubluedevils.com/sports/wlax/index
+2026,1,I,MAC,612627,Central Mich.,WLA,129,https://cmuchippewas.com/sports/womens-lacrosse
+2026,1,I,Big 12,612628,Cincinnati,WLA,140,https://gobearcats.com/sports/womens-lacrosse
+2026,1,I,Patriot,612629,Colgate,WLA,153,https://colgateathletics.com/sports/womens-lacrosse
+2026,1,I,Big 12,612630,Colorado,WLA,157,https://cubuffs.com/sports/womens-lacrosse
+2026,1,I,Ivy League,612631,Columbia,WLA,158,https://gocolumbialions.com/sports/womens-lacrosse
+2026,1,I,Big East,612632,UConn,WLA,164,https://uconnhuskies.com/sports/womens-lacrosse
+2026,1,I,Ivy League,612633,Cornell,WLA,167,https://cornellbigred.com/sports/womens-lacrosse
+2026,1,I,Ivy League,612634,Dartmouth,WLA,172,https://dartmouthsports.com/sports/womens-lacrosse
+2026,1,I,Atlantic 10,612635,Davidson,WLA,173,https://davidsonwildcats.com/sports/womens-lacrosse
+2026,1,I,NEC,612636,Delaware St.,WLA,178,https://dsuhornets.com/sports/womens-lacrosse
+2026,1,I,ASUN,612637,Delaware,WLA,180,https://bluehens.com/sports/womens-lacrosse
+2026,1,I,MAC,612638,Detroit Mercy,WLA,184,https://detroittitans.com/sports/womens-lacrosse
+2026,1,I,CAA,612639,Drexel,WLA,191,https://drexeldragons.com/sports/womens-lacrosse
+2026,1,I,ACC,612640,Duke,WLA,193,https://goduke.com/sports/womens-lacrosse
+2026,1,I,Atlantic 10,612641,Duquesne,WLA,194,https://goduquesne.com/sports/womens-lacrosse
+2026,1,I,MAAC,612642,Fairfield,WLA,220,https://fairfieldstags.com/sports/womens-lacrosse
+2026,1,I,Big South,612643,Furman,WLA,244,https://furmanpaladins.com/sports/womens-lacrosse
+2026,1,I,Atlantic 10,612644,George Mason,WLA,248,https://gomason.com/sports/womens-lacrosse
+2026,1,I,Atlantic 10,612645,George Washington,WLA,249,https://gwsports.com/sports/womens-lacrosse
+2026,1,I,Big East,612646,Georgetown,WLA,251,https://guhoyas.com/sports/womens-lacrosse
+2026,1,I,Ivy League,612647,Harvard,WLA,275,https://gocrimson.com/sports/womens-lacrosse
+2026,1,I,CAA,612648,Hofstra,WLA,283,https://gohofstra.com/sports/womens-lacrosse
+2026,1,I,Patriot,612649,Holy Cross,WLA,285,https://goholycross.com/sports/womens-lacrosse
+2026,1,I,NEC,612650,Howard,WLA,290,https://hubison.com/sports/womens-lacrosse
+2026,1,I,MAAC,612651,Iona,WLA,310,https://ionagaels.com/sports/womens-lacrosse
+2026,1,I,ASUN,612652,Jacksonville,WLA,316,https://judolphins.com/sports/womens-lacrosse
+2026,1,I,The American,612653,James Madison,WLA,317,https://jmusports.com/sports/womens-lacrosse
+2026,1,I,Big Ten,612654,Johns Hopkins,WLA,322,https://hopkinssports.com/sports/womens-lacrosse
+2026,1,I,Atlantic 10,612655,La Salle,WLA,340,https://goexplorers.com/sports/womens-lacrosse
+2026,1,I,Patriot,612656,Lafayette,WLA,342,https://goleopards.com/sports/womens-lacrosse
+2026,1,I,Patriot,612657,Lehigh,WLA,352,https://lehighsports.com/sports/womens-lacrosse
+2026,1,I,ASUN,612658,Liberty,WLA,355,https://libertyflames.com/sports/womens-lacrosse
+2026,1,I,Big South,612659,Longwood,WLA,363,https://longwoodlancers.com/sports/womens-lacrosse
+2026,1,I,ACC,612660,Louisville,WLA,367,https://gocards.com/sports/womens-lacrosse
+2026,1,I,America East,612661,UMass Lowell,WLA,368,https://goriverhawks.com/sports/womens-lacrosse
+2026,1,I,MAAC,612662,Manhattan,WLA,381,https://gojaspers.com/sports/womens-lacrosse
+2026,1,I,MAAC,612663,Marist,WLA,386,https://goredfoxes.com/sports/womens-lacrosse
+2026,1,I,Big East,612664,Marquette,WLA,387,https://gomarquette.com/sports/womens-lacrosse
+2026,1,I,America East,612665,UMBC,WLA,391,https://umbcretrievers.com/sports/womens-lacrosse
+2026,1,I,Big Ten,612666,Maryland,WLA,392,https://umterps.com/sports/womens-lacrosse
+2026,1,I,MAC,612667,Massachusetts,WLA,400,https://umassathletics.com/sports/womens-lacrosse
+2026,1,I,Big Ten,612668,Michigan,WLA,418,https://mgoblue.com/sports/womens-lacrosse
+2026,1,I,CAA,612669,Monmouth,WLA,439,https://monmouthhawks.com/sports/womens-lacrosse
+2026,1,I,MAAC,612670,Mount St. Mary's,WLA,450,https://mountathletics.com/sports/womens-lacrosse
+2026,1,I,ACC,612671,North Carolina,WLA,457,https://goheels.com/sports/womens-lacrosse
+2026,1,I,America East,612672,New Hampshire,WLA,469,https://unhwildcats.com/sports/womens-lacrosse
+2026,1,I,ACC,612673,Notre Dame,WLA,513,https://fightingirish.com/sports/wlax/
+2026,1,I,Big Ten,612674,Ohio St.,WLA,518,https://ohiostatebuckeyes.com/sports/womens-lacrosse
+2026,1,I,The American,612675,Old Dominion,WLA,523,https://odusports.com/sports/womens-lacrosse
+2026,1,I,Big Ten,612676,Oregon,WLA,529,https://goducks.com/sports/womens-lacrosse
+2026,1,I,Big Ten,612677,Penn St.,WLA,539,https://gopsusports.com/sports/womens-lacrosse
+2026,1,I,Ivy League,612678,Penn,WLA,540,https://pennathletics.com/sports/womens-lacrosse
+2026,1,I,Ivy League,612679,Princeton,WLA,554,https://goprincetontigers.com/sports/womens-lacrosse
+2026,1,I,MAAC,612680,Quinnipiac,WLA,562,https://gobobcats.com/sports/womens-lacrosse
+2026,1,I,Big South,612681,Radford,WLA,563,https://radfordathletics.com/sports/womens-lacrosse
+2026,1,I,Big Ten,612682,Rutgers,WLA,587,https://scarletknights.com/sports/womens-lacrosse
+2026,1,I,MAAC,612683,Sacred Heart,WLA,590,https://sacredheartpioneers.com/sports/womens-lacrosse
+2026,1,I,Atlantic 10,612684,St. Bonaventure,WLA,596,https://gobonnies.com/sports/womens-lacrosse
+2026,1,I,Atlantic 10,612686,Saint Joseph's,WLA,606,https://sjuhawks.com/sports/womens-lacrosse
+2026,1,I,Big 12,612687,San Diego St.,WLA,626,https://goaztecs.com/sports/womens-lacrosse
+2026,1,I,MAAC,612688,Siena,WLA,639,https://sienasaints.com/sports/womens-lacrosse
+2026,1,I,Big Ten,612689,Southern California,WLA,657,https://usctrojans.com/sports/womens-lacrosse
+2026,1,I,ASUN,612690,Stetson,WLA,678,https://gohatters.com/sports/womens-lacrosse
+2026,1,I,ACC,612691,Syracuse,WLA,688,https://cuse.com/sports/womens-lacrosse
+2026,1,I,The American,612692,Temple,WLA,690,https://owlsports.com/sports/womens-lacrosse
+2026,1,I,CAA,612693,Towson,WLA,711,https://towsontigers.com/sports/womens-lacrosse
+2026,1,I,Patriot,612694,Army West Point,WLA,725,https://goarmywestpoint.com/sports/womens-lacrosse
+2026,1,I,Patriot,612695,Navy,WLA,726,https://navysports.com/sports/womens-lacrosse
+2026,1,I,The American,612696,Vanderbilt,WLA,736,https://vucommodores.com/sports/wlax/
+2026,1,I,America East,612697,Vermont,WLA,738,https://uvmathletics.com/sports/womens-lacrosse
+2026,1,I,Big East,612698,Villanova,WLA,739,https://villanova.com/sports/womens-lacrosse
+2026,1,I,Atlantic 10,612699,VCU,WLA,740,https://vcuathletics.com/sports/womens-lacrosse
+2026,1,I,ACC,612700,Virginia Tech,WLA,742,https://hokiesports.com/sports/lacrosse
+2026,1,I,ACC,612701,Virginia,WLA,746,https://virginiasports.com/sports/wlax/
+2026,1,I,NEC,612702,Wagner,WLA,748,https://wagnerathletics.com/sports/womens-lacrosse
+2026,1,I,CAA,612703,William & Mary,WLA,786,https://tribeathletics.com/sports/womens-lacrosse
+2026,1,I,Big South,612704,Winthrop,WLA,792,https://winthropeagles.com/sports/womens-lacrosse
+2026,1,I,CAA,612705,Elon,WLA,1068,https://elonphoenix.com/sports/womens-lacrosse
+2026,1,I,Big South,612706,Gardner-Webb,WLA,1092,https://gwusports.com/sports/womens-lacrosse
+2026,1,I,ASUN,612707,Kennesaw St.,WLA,1157,https://ksuowls.com/sports/womens-lacrosse
+2026,1,I,Big South,612708,Presbyterian,WLA,1320,https://gobluehose.com/sports/womens-lacrosse
+2026,1,I,Big South,612709,High Point,WLA,19651,https://highpointpanthers.com/sports/womens-lacrosse
+2026,1,I,The American,612710,East Carolina,WLA,196,https://ecupirates.com/sports/womens-lacrosse
+2026,1,I,America East,612711,UAlbany,WLA,14,https://ualbanysports.com/sports/womens-lacrosse
+2026,1,I,MAAC,612712,Merrimack,WLA,410,https://merrimackathletics.com/sports/womens-lacrosse
+2026,1,I,MAC,612713,Akron,WLA,5,https://gozips.com/sports/womens-lacrosse
+2026,1,I,ACC,612714,Pittsburgh,WLA,545,https://pittsburghpanthers.com/sports/womens-lacrosse
+2026,1,I,NEC,612715,Stonehill,WLA,682,https://stonehillskyhawks.com/sports/wlax/index
+2026,1,I,ASUN,612716,Queens (NC),WLA,11504,https://queensathletics.com/sports/womens-lacrosse
+2026,1,I,ASUN,612717,Lindenwood,WLA,30136,https://lindenwoodlions.com/sports/womens-lacrosse
+2026,1,I,NEC,612718,FDU,WLA,222,https://fduknights.com/sports/wlax
+2026,1,I,ACC,612719,Clemson,WLA,147,https://clemsontigers.com/sports/womens-lacrosse/
+2026,1,I,Big East,612720,Xavier,WLA,812,https://goxavier.com/sports/wlax
+2026,1,I,NEC,612721,Le Moyne,WLA,349,https://lemoynedolphins.com/sports/womens-lacrosse
+2026,1,I,MAAC,612722,Rider,WLA,576,https://gobroncs.com/sports/womens-lacrosse
+2026,1,I,America East,612723,Binghamton,WLA,62,https://binghamtonbearcats.com/sports/womens-lacrosse
+2026,1,I,ACC,612724,Boston College,WLA,67,https://bceagles.com/sports/womens-lacrosse
+2026,1,I,ASUN,612725,Coastal Carolina,WLA,149,https://goccusports.com/sports/womens-lacrosse
+2026,1,I,Big East,612726,Denver,WLA,183,https://denverpioneers.com/sports/womens-lacrosse
+2026,1,I,Big 12,612727,Florida,WLA,235,https://floridagators.com/sports/womens-lacrosse
+2026,1,I,NEC,612728,LIU,WLA,361,https://www.liuathletics.com/sports/womens-lacrosse
+2026,1,I,Patriot,612729,Loyola Maryland,WLA,369,https://loyolagreyhounds.com/sports/womens-lacrosse
+2026,1,I,Big South,612730,Mercer,WLA,406,https://mercerbears.com/sports/womens-lacrosse
+2026,1,I,MAAC,612731,Niagara,WLA,482,https://purpleeagles.com/sports/womens-lacrosse
+2026,1,I,Big Ten,612732,Northwestern,WLA,509,https://nusports.com/sports/womens-lacrosse
+2026,1,I,Atlantic 10,612733,Richmond,WLA,575,https://richmondspiders.com/sports/womens-lacrosse
+2026,1,I,MAC,612734,Robert Morris,WLA,579,https://rmucolonials.com/sports/womens-lacrosse
+2026,1,I,ACC,612735,Stanford,WLA,674,https://gostanford.com/sports/womens-lacrosse
+2026,1,I,CAA,612736,Stony Brook,WLA,683,https://stonybrookathletics.com/sports/womens-lacrosse
+2026,1,I,Ivy League,612737,Yale,WLA,813,https://yalebulldogs.com/sports/womens-lacrosse
+2026,1,I,NEC,612738,Mercyhurst,WLA,408,https://hurstathletics.com/sports/womens-lacrosse
+2026,1,I,The American,612609,Charlotte,WLA,458,https://charlotte49ers.com/sports/womens-lacrosse
+2026,1,I,Atlantic 10,612608,Rhode Island,WLA,572,https://gorhody.com/sports/womens-lacrosse
+2026,1,I,The American,612610,South Fla.,WLA,651,https://gousfbulls.com/sports/womens-lacrosse
+2026,1,I,NEC,612774,New Haven,WLA,470,https://newhavenchargers.com/sports/womens-lacrosse
+2026,1,I,ACC,615545,Florida St.,WLA,234,https://seminoles.com/sports/womens-lacrosse
+2026,1,I,ASUN,618790,Austin Peay,WLA,43,https://letsgopeay.com/sports/womens-lacrosse

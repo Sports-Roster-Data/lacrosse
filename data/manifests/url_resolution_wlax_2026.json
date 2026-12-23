@@ -1,0 +1,1977 @@
+{
+  "schema_version": 1,
+  "sport": "wlax",
+  "season": "2026",
+  "generated_at": "2026-12-23T12:48:55.909845+00:00",
+  "team_count": 80,
+  "resolution_counts": {
+    "resolved": 46,
+    "unresolved": 34
+  },
+  "teams": [
+    {
+      "team_id": 612614,
+      "school_id": 28,
+      "team": "Arizona St.",
+      "directory_name": "Arizona State University",
+      "division": "I",
+      "old_url": "https://thesundevils.com/sports/lacrosse",
+      "athletics_url": "https://sundevils.com",
+      "url": "",
+      "status": "unresolved",
+      "method": "",
+      "detail": "page does not identify the sport: https://sundevils.com/sports/womens/lacrosse",
+      "evidence": [
+        {
+          "url": "https://sundevils.com",
+          "final_url": "https://sundevils.com/",
+          "status": 200
+        },
+        {
+          "url": "https://sundevils.com/sports/womens-lacrosse",
+          "final_url": "https://sundevils.com/sports/womens-lacrosse",
+          "status": 404
+        },
+        {
+          "url": "https://sundevils.com/sports/wlax/index",
+          "final_url": "https://sundevils.com/sports/wlax/index",
+          "status": 404
+        },
+        {
+          "url": "https://sundevils.com/sports/lacrosse",
+          "final_url": "https://sundevils.com/sports/womens/lacrosse",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.836983+00:00"
+    },
+    {
+      "team_id": 612628,
+      "school_id": 140,
+      "team": "Cincinnati",
+      "directory_name": "University of Cincinnati",
+      "division": "I",
+      "old_url": "https://gobearcats.com/sports/womens-lacrosse",
+      "athletics_url": "https://gobearcats.com",
+      "url": "https://gobearcats.com/sports/womens-lacrosse",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://gobearcats.com",
+          "final_url": "https://gobearcats.com/",
+          "status": 200
+        },
+        {
+          "url": "https://gobearcats.com/sports/womens-lacrosse",
+          "final_url": "https://gobearcats.com/sports/womens-lacrosse",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837145+00:00"
+    },
+    {
+      "team_id": 612719,
+      "school_id": 147,
+      "team": "Clemson",
+      "directory_name": "Clemson University",
+      "division": "I",
+      "old_url": "https://clemsontigers.com/sports/womens-lacrosse",
+      "athletics_url": "https://clemsontigers.com",
+      "url": "https://clemsontigers.com/sports/womens-lacrosse",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://clemsontigers.com",
+          "final_url": "https://clemsontigers.com/",
+          "status": 200
+        },
+        {
+          "url": "https://clemsontigers.com/sports/womens-lacrosse",
+          "final_url": "https://clemsontigers.com/sports/womens-lacrosse",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837147+00:00"
+    },
+    {
+      "team_id": 612852,
+      "school_id": 22235,
+      "team": "Lewis & Clark",
+      "directory_name": "Lewis & Clark College",
+      "division": "III",
+      "old_url": "https://lclarkpioneers.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.golcathletics.com",
+      "url": "",
+      "status": "unresolved",
+      "method": "",
+      "detail": "athletics site returned HTTP 0",
+      "evidence": [
+        {
+          "url": "https://www.golcathletics.com",
+          "final_url": "https://www.golcathletics.com",
+          "status": 0
+        }
+      ],
+      "resolved_at": "2026-12-23T12:21:24.985750+00:00"
+    },
+    {
+      "team_id": 612855,
+      "school_id": 23413,
+      "team": "Trinity Washington",
+      "directory_name": "",
+      "division": "III",
+      "old_url": "https://trinitydc.edu/athletics/womens-lacrosse",
+      "athletics_url": "",
+      "url": "",
+      "status": "unresolved",
+      "method": "",
+      "detail": "school is not in the NCAA directory for this sport",
+      "evidence": [],
+      "resolved_at": "2026-12-23T12:21:24.985752+00:00"
+    },
+    {
+      "team_id": 612857,
+      "school_id": 684,
+      "team": "Suffolk",
+      "directory_name": "Suffolk University",
+      "division": "III",
+      "old_url": "https://suffolkrams.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.gosuffolkrams.com",
+      "url": "https://www.gosuffolkrams.com/sports/wlax/index",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://www.gosuffolkrams.com",
+          "final_url": "https://www.gosuffolkrams.com/landing/index",
+          "status": 200
+        },
+        {
+          "url": "https://www.gosuffolkrams.com/sports/wlax/index",
+          "final_url": "https://www.gosuffolkrams.com/sports/wlax/index",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:21:24.985753+00:00"
+    },
+    {
+      "team_id": 612859,
+      "school_id": 455,
+      "team": "Muskingum",
+      "directory_name": "Muskingum University",
+      "division": "III",
+      "old_url": "https://gomuskies.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.fightingmuskies.com/landing/index",
+      "url": "",
+      "status": "unresolved",
+      "method": "",
+      "detail": "athletics site returned HTTP 202",
+      "evidence": [
+        {
+          "url": "https://www.fightingmuskies.com/landing/index",
+          "final_url": "https://www.fightingmuskies.com/landing/index",
+          "status": 202
+        }
+      ],
+      "resolved_at": "2026-12-23T12:21:24.985706+00:00"
+    },
+    {
+      "team_id": 612869,
+      "school_id": 517,
+      "team": "Ohio Northern",
+      "directory_name": "Ohio Northern University",
+      "division": "III",
+      "old_url": "https://onupolarbears.com/sports/womens-lacrosse",
+      "athletics_url": "https://onusports.com/landing/index",
+      "url": "https://onusports.com/sports/wlax/index",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://onusports.com/landing/index",
+          "final_url": "https://onusports.com/landing/index",
+          "status": 200
+        },
+        {
+          "url": "https://onusports.com/sports/wlax/index",
+          "final_url": "https://onusports.com/sports/wlax/index",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:21:24.985708+00:00"
+    },
+    {
+      "team_id": 612875,
+      "school_id": 532,
+      "team": "Elms",
+      "directory_name": "Elms College",
+      "division": "III",
+      "old_url": "https://elmsathletics.com/sports/womens-lacrosse",
+      "athletics_url": "https://ecblazers.com",
+      "url": "",
+      "status": "unresolved",
+      "method": "",
+      "detail": "athletics site returned HTTP 202",
+      "evidence": [
+        {
+          "url": "https://ecblazers.com",
+          "final_url": "https://ecblazers.com/landing/index",
+          "status": 202
+        }
+      ],
+      "resolved_at": "2026-12-23T12:21:24.985712+00:00"
+    },
+    {
+      "team_id": 612882,
+      "school_id": 569,
+      "team": "Regis (MA)",
+      "directory_name": "Regis College (Massachusetts)",
+      "division": "III",
+      "old_url": "https://regisprideathletics.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.goregispride.com",
+      "url": "https://www.goregispride.com/sports/wlax/index",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://www.goregispride.com",
+          "final_url": "https://www.goregispride.com/landing/index",
+          "status": 200
+        },
+        {
+          "url": "https://www.goregispride.com/sports/wlax/index",
+          "final_url": "https://www.goregispride.com/sports/wlax/index",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:21:24.985714+00:00"
+    },
+    {
+      "team_id": 612887,
+      "school_id": 581,
+      "team": "Rochester (NY)",
+      "directory_name": "University of Rochester",
+      "division": "III",
+      "old_url": "https://urofyellowjackets.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.rochester.edu/athletics",
+      "url": "",
+      "status": "unresolved",
+      "method": "",
+      "detail": "sport page returned HTTP 404",
+      "evidence": [
+        {
+          "url": "https://www.rochester.edu/athletics",
+          "final_url": "https://www.rochester.edu/athletics/",
+          "status": 200
+        },
+        {
+          "url": "https://www.rochester.edu/sports/womens-lacrosse",
+          "final_url": "https://www.rochester.edu/sports/womens-lacrosse",
+          "status": 404
+        },
+        {
+          "url": "https://www.rochester.edu/sports/wlax/index",
+          "final_url": "https://www.rochester.edu/sports/wlax/index",
+          "status": 404
+        },
+        {
+          "url": "https://www.rochester.edu/sports/lacrosse",
+          "final_url": "https://www.rochester.edu/sports/lacrosse",
+          "status": 404
+        }
+      ],
+      "resolved_at": "2026-12-23T12:21:24.985727+00:00"
+    },
+    {
+      "team_id": 612895,
+      "school_id": 644,
+      "team": "Smith",
+      "directory_name": "Smith College",
+      "division": "III",
+      "old_url": "https://smithpioneers.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.gosmithbears.com",
+      "url": "https://gosmithbears.com/sports/womens-lacrosse",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://www.gosmithbears.com",
+          "final_url": "https://gosmithbears.com/",
+          "status": 200
+        },
+        {
+          "url": "https://gosmithbears.com/sports/womens-lacrosse",
+          "final_url": "https://gosmithbears.com/sports/womens-lacrosse",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:21:24.985730+00:00"
+    },
+    {
+      "team_id": 612899,
+      "school_id": 673,
+      "team": "Springfield",
+      "directory_name": "Springfield College",
+      "division": "III",
+      "old_url": "https://springfieldpride.com/sports/womens-lacrosse",
+      "athletics_url": "https://springfield.edu/directory/athletics",
+      "url": "",
+      "status": "unresolved",
+      "method": "",
+      "detail": "sport page returned HTTP 404",
+      "evidence": [
+        {
+          "url": "https://springfield.edu/directory/athletics",
+          "final_url": "https://springfield.edu/directory/athletics",
+          "status": 200
+        },
+        {
+          "url": "https://springfield.edu/sports/womens-lacrosse",
+          "final_url": "https://springfield.edu/sports/womens-lacrosse",
+          "status": 404
+        },
+        {
+          "url": "https://springfield.edu/sports/wlax/index",
+          "final_url": "https://springfield.edu/sports/wlax/index",
+          "status": 404
+        },
+        {
+          "url": "https://springfield.edu/sports/lacrosse",
+          "final_url": "https://springfield.edu/sports/lacrosse",
+          "status": 404
+        }
+      ],
+      "resolved_at": "2026-12-23T12:21:24.985731+00:00"
+    },
+    {
+      "team_id": 612901,
+      "school_id": 685,
+      "team": "Susquehanna",
+      "directory_name": "Susquehanna University",
+      "division": "III",
+      "old_url": "https://susqu.edu/athletics/sports/womens-lacrosse",
+      "athletics_url": "https://www.gosusqu.com",
+      "url": "",
+      "status": "unresolved",
+      "method": "",
+      "detail": "athletics site returned HTTP 0",
+      "evidence": [
+        {
+          "url": "https://www.gosusqu.com",
+          "final_url": "https://www.gosusqu.com",
+          "status": 0
+        }
+      ],
+      "resolved_at": "2026-12-23T12:21:24.985733+00:00"
+    },
+    {
+      "team_id": 612917,
+      "school_id": 762,
+      "team": "Wentworth",
+      "directory_name": "Wentworth Institute of Technology",
+      "division": "III",
+      "old_url": "https://wentworthathletics.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.wentworthathletics.com",
+      "url": "https://www.wentworthathletics.com/sports/wlax/index",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://www.wentworthathletics.com",
+          "final_url": "https://www.wentworthathletics.com/landing/index",
+          "status": 200
+        },
+        {
+          "url": "https://www.wentworthathletics.com/sports/wlax/index",
+          "final_url": "https://www.wentworthathletics.com/sports/wlax/index",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:21:24.985735+00:00"
+    },
+    {
+      "team_id": 612920,
+      "school_id": 773,
+      "team": "McDaniel",
+      "directory_name": "McDaniel College",
+      "division": "III",
+      "old_url": "https://mcdanielgreeneterror.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.mcdaniel.edu/athletics",
+      "url": "",
+      "status": "unresolved",
+      "method": "",
+      "detail": "sport page returned HTTP 404",
+      "evidence": [
+        {
+          "url": "https://www.mcdaniel.edu/athletics",
+          "final_url": "https://www.mcdaniel.edu/athletics",
+          "status": 200
+        },
+        {
+          "url": "https://www.mcdaniel.edu/sports/womens-lacrosse",
+          "final_url": "https://www.mcdaniel.edu/sports/womens-lacrosse",
+          "status": 404
+        },
+        {
+          "url": "https://www.mcdaniel.edu/sports/wlax/index",
+          "final_url": "https://www.mcdaniel.edu/sports/wlax/index",
+          "status": 404
+        },
+        {
+          "url": "https://www.mcdaniel.edu/sports/lacrosse",
+          "final_url": "https://www.mcdaniel.edu/sports/lacrosse",
+          "status": 404
+        }
+      ],
+      "resolved_at": "2026-12-23T12:21:24.985736+00:00"
+    },
+    {
+      "team_id": 612928,
+      "school_id": 806,
+      "team": "Wittenberg",
+      "directory_name": "Wittenberg University",
+      "division": "III",
+      "old_url": "https://wittenbergtigers.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.wittenbergtigers.com",
+      "url": "",
+      "status": "unresolved",
+      "method": "",
+      "detail": "athletics site returned HTTP 202",
+      "evidence": [
+        {
+          "url": "https://www.wittenbergtigers.com",
+          "final_url": "https://www.wittenbergtigers.com/landing/index",
+          "status": 202
+        }
+      ],
+      "resolved_at": "2026-12-23T12:21:24.985739+00:00"
+    },
+    {
+      "team_id": 612930,
+      "school_id": 809,
+      "team": "Worcester St.",
+      "directory_name": "Worcester State University",
+      "division": "III",
+      "old_url": "https://worcesterstateathletics.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.wsulancers.com",
+      "url": "https://www.wsulancers.com/sports/wlax/index",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://www.wsulancers.com",
+          "final_url": "https://www.wsulancers.com/landing/index",
+          "status": 200
+        },
+        {
+          "url": "https://www.wsulancers.com/sports/wlax/index",
+          "final_url": "https://www.wsulancers.com/sports/wlax/index",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:21:24.985740+00:00"
+    },
+    {
+      "team_id": 612938,
+      "school_id": 795,
+      "team": "Wis.-La Crosse",
+      "directory_name": "University of Wisconsin-La Crosse",
+      "division": "III",
+      "old_url": "https://uwlax.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.uwlathletics.com",
+      "url": "https://uwlathletics.com/sports/womens-lacrosse",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://www.uwlathletics.com",
+          "final_url": "https://uwlathletics.com/",
+          "status": 200
+        },
+        {
+          "url": "https://uwlathletics.com/sports/womens-lacrosse",
+          "final_url": "https://uwlathletics.com/sports/womens-lacrosse",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:21:24.985742+00:00"
+    },
+    {
+      "team_id": 612941,
+      "school_id": 23260,
+      "team": "Spalding",
+      "directory_name": "",
+      "division": "III",
+      "old_url": "https://spaldingeagles.com/sports/womens-lacrosse",
+      "athletics_url": "",
+      "url": "",
+      "status": "unresolved",
+      "method": "",
+      "detail": "school is not in the NCAA directory for this sport",
+      "evidence": [],
+      "resolved_at": "2026-12-23T12:21:24.985744+00:00"
+    },
+    {
+      "team_id": 612948,
+      "school_id": 8981,
+      "team": "Endicott",
+      "directory_name": "Endicott College",
+      "division": "III",
+      "old_url": "https://endicottathletics.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.ecgulls.com",
+      "url": "https://www.ecgulls.com/sports/wlax/index",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://www.ecgulls.com",
+          "final_url": "https://www.ecgulls.com/landing/index",
+          "status": 200
+        },
+        {
+          "url": "https://www.ecgulls.com/sports/wlax/index",
+          "final_url": "https://www.ecgulls.com/sports/wlax/index",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:21:24.985746+00:00"
+    },
+    {
+      "team_id": 612973,
+      "school_id": 777,
+      "team": "Westfield St.",
+      "directory_name": "Westfield State University",
+      "division": "III",
+      "old_url": "https://westfieldstateathletics.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.WestfieldStateOwls.com",
+      "url": "",
+      "status": "unresolved",
+      "method": "",
+      "detail": "athletics site returned HTTP 202",
+      "evidence": [
+        {
+          "url": "https://www.WestfieldStateOwls.com",
+          "final_url": "https://www.westfieldstateowls.com/landing/index",
+          "status": 202
+        }
+      ],
+      "resolved_at": "2026-12-23T12:21:24.985747+00:00"
+    },
+    {
+      "team_id": 612974,
+      "school_id": 815,
+      "team": "York (PA)",
+      "directory_name": "York College (Pennsylvania)",
+      "division": "III",
+      "old_url": "https://yorkathletics.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.ycpspartans.com",
+      "url": "https://ycpspartans.com/sports/womens-lacrosse",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://www.ycpspartans.com",
+          "final_url": "https://ycpspartans.com/",
+          "status": 200
+        },
+        {
+          "url": "https://ycpspartans.com/sports/womens-lacrosse",
+          "final_url": "https://ycpspartans.com/sports/womens-lacrosse",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:21:24.985749+00:00"
+    },
+    {
+      "team_id": 612984,
+      "school_id": 1163,
+      "team": "La Roche",
+      "directory_name": "La Roche University",
+      "division": "III",
+      "old_url": "https://lruredhawks.com/sports/womens-lacrosse",
+      "athletics_url": "https://larochesports.com",
+      "url": "https://larochesports.com/sports/wlax/index",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://larochesports.com",
+          "final_url": "https://larochesports.com/landing/index",
+          "status": 200
+        },
+        {
+          "url": "https://larochesports.com/sports/wlax/index",
+          "final_url": "https://larochesports.com/sports/wlax/index",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837199+00:00"
+    },
+    {
+      "team_id": 612986,
+      "school_id": 59,
+      "team": "Bethany (WV)",
+      "directory_name": "Bethany College (West Virginia)",
+      "division": "III",
+      "old_url": "https://bethanybison.com/sports/womens-lacrosse",
+      "athletics_url": "https://bethanybison.com",
+      "url": "https://bethanybison.com/sports/womens-lacrosse",
+      "status": "resolved",
+      "method": "probe",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://bethanybison.com",
+          "final_url": "https://bethanybison.com/splash.aspx?id=splash_3",
+          "status": 200
+        },
+        {
+          "url": "https://bethanybison.com/sports/womens-lacrosse",
+          "final_url": "https://bethanybison.com/sports/womens-lacrosse",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837201+00:00"
+    },
+    {
+      "team_id": 612987,
+      "school_id": 26,
+      "team": "Anna Maria",
+      "directory_name": "",
+      "division": "III",
+      "old_url": "https://amcatathletics.com/sports/womens-lacrosse",
+      "athletics_url": "",
+      "url": "",
+      "status": "unresolved",
+      "method": "",
+      "detail": "school is not in the NCAA directory for this sport",
+      "evidence": [],
+      "resolved_at": "2026-12-23T12:20:26.837202+00:00"
+    },
+    {
+      "team_id": 612988,
+      "school_id": 785,
+      "team": "Willamette",
+      "directory_name": "Willamette University",
+      "division": "III",
+      "old_url": "https://gobearcats.com/sports/womens-lacrosse",
+      "athletics_url": "https://willamette.prestosports.com/landing/index",
+      "url": "https://willamette.prestosports.com/sports/wlax/index",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://willamette.prestosports.com/landing/index",
+          "final_url": "https://willamette.prestosports.com/landing/index",
+          "status": 200
+        },
+        {
+          "url": "https://willamette.prestosports.com/sports/wlax/index",
+          "final_url": "https://willamette.prestosports.com/sports/wlax/index",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837204+00:00"
+    },
+    {
+      "team_id": 612996,
+      "school_id": 1130,
+      "team": "Huntingdon",
+      "directory_name": "Huntingdon College",
+      "division": "III",
+      "old_url": "https://huntingdonhawks.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.huntingdonhawks.com",
+      "url": "https://www.huntingdonhawks.com/sports/wlax/index",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://www.huntingdonhawks.com",
+          "final_url": "https://www.huntingdonhawks.com/landing/index",
+          "status": 200
+        },
+        {
+          "url": "https://www.huntingdonhawks.com/sports/wlax/index",
+          "final_url": "https://www.huntingdonhawks.com/sports/wlax/index",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837205+00:00"
+    },
+    {
+      "team_id": 612999,
+      "school_id": 1179,
+      "team": "Linfield",
+      "directory_name": "",
+      "division": "III",
+      "old_url": "https://linfieldwildcats.com/sports/womens-lacrosse",
+      "athletics_url": "",
+      "url": "",
+      "status": "unresolved",
+      "method": "",
+      "detail": "school is not in the NCAA directory for this sport",
+      "evidence": [],
+      "resolved_at": "2026-12-23T12:20:26.837207+00:00"
+    },
+    {
+      "team_id": 613000,
+      "school_id": 1254,
+      "team": "Neumann",
+      "directory_name": "Neumann University",
+      "division": "III",
+      "old_url": "https://neumannknights.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.neumannathletics.com",
+      "url": "https://www.neumannathletics.com/sports/womens-lacrosse",
+      "status": "resolved",
+      "method": "probe",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://www.neumannathletics.com",
+          "final_url": "https://www.neumannathletics.com/splash.aspx?id=splash_69",
+          "status": 200
+        },
+        {
+          "url": "https://www.neumannathletics.com/sports/womens-lacrosse",
+          "final_url": "https://www.neumannathletics.com/sports/womens-lacrosse",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837208+00:00"
+    },
+    {
+      "team_id": 613004,
+      "school_id": 1467,
+      "team": "Goucher",
+      "directory_name": "Goucher College",
+      "division": "III",
+      "old_url": "https://gouchergophers.com/sports/womens-lacrosse",
+      "athletics_url": "https://athletics.goucher.edu/landing/index",
+      "url": "",
+      "status": "unresolved",
+      "method": "",
+      "detail": "athletics site returned HTTP 202",
+      "evidence": [
+        {
+          "url": "https://athletics.goucher.edu/landing/index",
+          "final_url": "https://athletics.goucher.edu/landing/index",
+          "status": 202
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837210+00:00"
+    },
+    {
+      "team_id": 613005,
+      "school_id": 1468,
+      "team": "Mt. St. Mary (NY)",
+      "directory_name": "Mount Saint Mary College (New York)",
+      "division": "III",
+      "old_url": "https://www.msmcknights.com",
+      "athletics_url": "https://www.msmcknights.com",
+      "url": "https://msmcknights.com/sports/womens-lacrosse",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://www.msmcknights.com",
+          "final_url": "https://msmcknights.com/",
+          "status": 200
+        },
+        {
+          "url": "https://msmcknights.com/sports/womens-lacrosse",
+          "final_url": "https://msmcknights.com/sports/womens-lacrosse",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:43:44.934710+00:00"
+    },
+    {
+      "team_id": 613008,
+      "school_id": 2751,
+      "team": "Pacific (OR)",
+      "directory_name": "Pacific University (Oregon)",
+      "division": "III",
+      "old_url": "https://pacificboxers.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.goboxers.com",
+      "url": "https://goboxers.com/sports/womens-lacrosse",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://www.goboxers.com",
+          "final_url": "https://goboxers.com/",
+          "status": 200
+        },
+        {
+          "url": "https://goboxers.com/sports/womens-lacrosse",
+          "final_url": "https://goboxers.com/sports/womens-lacrosse",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837212+00:00"
+    },
+    {
+      "team_id": 613010,
+      "school_id": 2798,
+      "team": "Albertus Magnus",
+      "directory_name": "Albertus Magnus College",
+      "division": "III",
+      "old_url": "https://albertusfalcons.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.albertusfalcons.com",
+      "url": "",
+      "status": "unresolved",
+      "method": "",
+      "detail": "athletics site returned HTTP 202",
+      "evidence": [
+        {
+          "url": "https://www.albertusfalcons.com",
+          "final_url": "https://www.albertusfalcons.com/landing/index",
+          "status": 202
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837213+00:00"
+    },
+    {
+      "team_id": 613013,
+      "school_id": 8486,
+      "team": "Lasell",
+      "directory_name": "Lasell University",
+      "division": "III",
+      "old_url": "https://laserpride.lasell.edu/sports/wlax/index",
+      "athletics_url": "https://laserpride.lasell.edu",
+      "url": "",
+      "status": "unresolved",
+      "method": "",
+      "detail": "athletics site returned HTTP 202",
+      "evidence": [
+        {
+          "url": "https://laserpride.lasell.edu",
+          "final_url": "https://laserpride.lasell.edu/landing/index",
+          "status": 202
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837215+00:00"
+    },
+    {
+      "team_id": 613016,
+      "school_id": 8687,
+      "team": "Saint Joseph (CT)",
+      "directory_name": "University of Saint Joseph (Connecticut)",
+      "division": "III",
+      "old_url": "https://www.usjbluejays.com/sports/wlax/index",
+      "athletics_url": "https://www.usjbluejays.com",
+      "url": "https://www.usjbluejays.com/sports/wlax/index",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://www.usjbluejays.com",
+          "final_url": "https://www.usjbluejays.com/landing/index",
+          "status": 200
+        },
+        {
+          "url": "https://www.usjbluejays.com/sports/wlax/index",
+          "final_url": "https://www.usjbluejays.com/sports/wlax/index",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837218+00:00"
+    },
+    {
+      "team_id": 613021,
+      "school_id": 11036,
+      "team": "Russell Sage",
+      "directory_name": "Russell Sage College",
+      "division": "III",
+      "old_url": "https://rscgators.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.sagegators.com",
+      "url": "https://www.sagegators.com/sports/wlax/index",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://www.sagegators.com",
+          "final_url": "https://www.sagegators.com/landing/index",
+          "status": 200
+        },
+        {
+          "url": "https://www.sagegators.com/sports/wlax/index",
+          "final_url": "https://www.sagegators.com/sports/wlax/index",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837219+00:00"
+    },
+    {
+      "team_id": 613025,
+      "school_id": 16142,
+      "team": "Misericordia",
+      "directory_name": "Misericordia University",
+      "division": "III",
+      "old_url": "https://misericordiacougars.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.misericordia.edu/athletics",
+      "url": "",
+      "status": "unresolved",
+      "method": "",
+      "detail": "athletics site returned HTTP 404",
+      "evidence": [
+        {
+          "url": "https://www.misericordia.edu/athletics",
+          "final_url": "https://www.misericordia.edu/athletics",
+          "status": 404
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837220+00:00"
+    },
+    {
+      "team_id": 613031,
+      "school_id": 30042,
+      "team": "Mitchell",
+      "directory_name": "Mitchell College",
+      "division": "III",
+      "old_url": "https://mitchellathletics.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.mitchellathletics.com",
+      "url": "https://www.mitchellathletics.com/sports/wlax/index",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://www.mitchellathletics.com",
+          "final_url": "https://www.mitchellathletics.com/landing/index",
+          "status": 200
+        },
+        {
+          "url": "https://www.mitchellathletics.com/sports/wlax/index",
+          "final_url": "https://www.mitchellathletics.com/sports/wlax/index",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837222+00:00"
+    },
+    {
+      "team_id": 613032,
+      "school_id": 30064,
+      "team": "Saint Vincent",
+      "directory_name": "Saint Vincent College",
+      "division": "III",
+      "old_url": "https://saintvincentbearcats.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.athletics.stvincent.edu",
+      "url": "",
+      "status": "unresolved",
+      "method": "",
+      "detail": "athletics site returned HTTP 0",
+      "evidence": [
+        {
+          "url": "https://www.athletics.stvincent.edu",
+          "final_url": "https://www.athletics.stvincent.edu",
+          "status": 0
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837223+00:00"
+    },
+    {
+      "team_id": 613041,
+      "school_id": 621,
+      "team": "Salem St.",
+      "directory_name": "Salem State University",
+      "division": "III",
+      "old_url": "https://salemstateathletics.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.salemstatevikings.com",
+      "url": "",
+      "status": "unresolved",
+      "method": "",
+      "detail": "athletics site returned HTTP 202",
+      "evidence": [
+        {
+          "url": "https://www.salemstatevikings.com",
+          "final_url": "https://www.salemstatevikings.com/landing/index",
+          "status": 202
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837229+00:00"
+    },
+    {
+      "team_id": 613042,
+      "school_id": 325,
+      "team": "Juniata",
+      "directory_name": "Juniata College",
+      "division": "III",
+      "old_url": "https://juniataathletics.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.juniatasports.net",
+      "url": "https://www.juniatasports.net/sports/wlax/index",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://www.juniatasports.net",
+          "final_url": "https://www.juniatasports.net/landing/index",
+          "status": 200
+        },
+        {
+          "url": "https://www.juniatasports.net/sports/wlax/index",
+          "final_url": "https://www.juniatasports.net/sports/wlax/index",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837232+00:00"
+    },
+    {
+      "team_id": 613044,
+      "school_id": 10972,
+      "team": "Chatham",
+      "directory_name": "Chatham University",
+      "division": "III",
+      "old_url": "https://chathamathletics.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.gochathamcougars.com",
+      "url": "https://gochathamcougars.com/sports/womens-lacrosse",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://www.gochathamcougars.com",
+          "final_url": "https://gochathamcougars.com/",
+          "status": 200
+        },
+        {
+          "url": "https://gochathamcougars.com/sports/womens-lacrosse",
+          "final_url": "https://gochathamcougars.com/sports/womens-lacrosse",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837233+00:00"
+    },
+    {
+      "team_id": 613062,
+      "school_id": 76,
+      "team": "Bridgewater St.",
+      "directory_name": "Bridgewater State University",
+      "division": "III",
+      "old_url": "https://www.bsubears.com/sports/wlax/index",
+      "athletics_url": "https://www.bsubears.com",
+      "url": "",
+      "status": "unresolved",
+      "method": "",
+      "detail": "athletics site returned HTTP 202",
+      "evidence": [
+        {
+          "url": "https://www.bsubears.com",
+          "final_url": "https://www.bsubears.com/landing/index",
+          "status": 202
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837236+00:00"
+    },
+    {
+      "team_id": 613064,
+      "school_id": 82,
+      "team": "Bryn Mawr",
+      "directory_name": "Bryn Mawr College",
+      "division": "III",
+      "old_url": "https://www.brynmawr.edu/athletics",
+      "athletics_url": "https://www.brynmawr.edu/athletics",
+      "url": "",
+      "status": "unresolved",
+      "method": "",
+      "detail": "athletics site returned HTTP 403",
+      "evidence": [
+        {
+          "url": "https://www.brynmawr.edu/athletics",
+          "final_url": "https://www.brynmawr.edu/inside/offices-services/athletics-physical-education",
+          "status": 403
+        }
+      ],
+      "resolved_at": "2026-12-23T12:43:44.934846+00:00"
+    },
+    {
+      "team_id": 613081,
+      "school_id": 170,
+      "team": "Curry",
+      "directory_name": "Curry College",
+      "division": "III",
+      "old_url": "https://curryathletics.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.curryathletics.com",
+      "url": "",
+      "status": "unresolved",
+      "method": "",
+      "detail": "athletics site returned HTTP 202",
+      "evidence": [
+        {
+          "url": "https://www.curryathletics.com",
+          "final_url": "https://www.curryathletics.com/landing/index",
+          "status": 202
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837238+00:00"
+    },
+    {
+      "team_id": 613083,
+      "school_id": 179,
+      "team": "Delaware Valley",
+      "directory_name": "Delaware Valley University",
+      "division": "III",
+      "old_url": "https://dvcaggies.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.delval.edu/athletics",
+      "url": "",
+      "status": "unresolved",
+      "method": "",
+      "detail": "sport page returned HTTP 403",
+      "evidence": [
+        {
+          "url": "https://www.delval.edu/athletics",
+          "final_url": "https://delval.edu/life-at-delval/athletics-intramurals",
+          "status": 200
+        },
+        {
+          "url": "https://delval.edu/sports/womens-lacrosse",
+          "final_url": "https://delval.edu/sports/womens-lacrosse",
+          "status": 403
+        },
+        {
+          "url": "https://delval.edu/sports/wlax/index",
+          "final_url": "https://delval.edu/sports/wlax/index",
+          "status": 403
+        },
+        {
+          "url": "https://delval.edu/sports/lacrosse",
+          "final_url": "https://delval.edu/sports/lacrosse",
+          "status": 403
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837240+00:00"
+    },
+    {
+      "team_id": 613084,
+      "school_id": 185,
+      "team": "Dickinson",
+      "directory_name": "Dickinson College",
+      "division": "III",
+      "old_url": "https://dickinsonsports.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.dickinsonathletics.com",
+      "url": "https://dickinsonathletics.com/sports/womens-lacrosse",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://www.dickinsonathletics.com",
+          "final_url": "https://dickinsonathletics.com/",
+          "status": 200
+        },
+        {
+          "url": "https://dickinsonathletics.com/sports/womens-lacrosse",
+          "final_url": "https://dickinsonathletics.com/sports/womens-lacrosse",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837241+00:00"
+    },
+    {
+      "team_id": 613093,
+      "school_id": 227,
+      "team": "Fitchburg St.",
+      "directory_name": "Fitchburg State University",
+      "division": "III",
+      "old_url": "https://www.fitchburgfalcons.com/sports/wlax/index",
+      "athletics_url": "https://www.fitchburgfalcons.com",
+      "url": "https://www.fitchburgfalcons.com/sports/wlax/index",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://www.fitchburgfalcons.com",
+          "final_url": "https://www.fitchburgfalcons.com/landing/index",
+          "status": 200
+        },
+        {
+          "url": "https://www.fitchburgfalcons.com/sports/wlax/index",
+          "final_url": "https://www.fitchburgfalcons.com/sports/wlax/index",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:21:24.985677+00:00"
+    },
+    {
+      "team_id": 613094,
+      "school_id": 238,
+      "team": "Framingham St.",
+      "directory_name": "Framingham State University",
+      "division": "III",
+      "old_url": "https://framinghamstate.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.fsurams.com",
+      "url": "https://www.fsurams.com/sports/wlax/index",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://www.fsurams.com",
+          "final_url": "https://www.fsurams.com/landing/index",
+          "status": 200
+        },
+        {
+          "url": "https://www.fsurams.com/sports/wlax/index",
+          "final_url": "https://www.fsurams.com/sports/wlax/index",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:21:24.985686+00:00"
+    },
+    {
+      "team_id": 613100,
+      "school_id": 267,
+      "team": "Hamilton",
+      "directory_name": "Hamilton College",
+      "division": "III",
+      "old_url": "https://hamiltoncontinentals.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.hamilton.edu/athletics",
+      "url": "",
+      "status": "unresolved",
+      "method": "",
+      "detail": "athletics site returned HTTP 202",
+      "evidence": [
+        {
+          "url": "https://www.hamilton.edu/athletics",
+          "final_url": "https://athletics.hamilton.edu/",
+          "status": 202
+        }
+      ],
+      "resolved_at": "2026-12-23T12:21:24.985690+00:00"
+    },
+    {
+      "team_id": 613113,
+      "school_id": 373,
+      "team": "Lycoming",
+      "directory_name": "Lycoming College",
+      "division": "III",
+      "old_url": "https://lycomingwarriors.com/sports/womens-lacrosse",
+      "athletics_url": "https://lycomingathletics.com",
+      "url": "https://lycomingathletics.com/sports/womens-lacrosse",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://lycomingathletics.com",
+          "final_url": "https://lycomingathletics.com/",
+          "status": 200
+        },
+        {
+          "url": "https://lycomingathletics.com/sports/womens-lacrosse",
+          "final_url": "https://lycomingathletics.com/sports/womens-lacrosse",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:21:24.985693+00:00"
+    },
+    {
+      "team_id": 613122,
+      "school_id": 1196,
+      "team": "Marian (WI)",
+      "directory_name": "",
+      "division": "III",
+      "old_url": "https://mariansabres.com/sports/womens-lacrosse",
+      "athletics_url": "",
+      "url": "",
+      "status": "unresolved",
+      "method": "",
+      "detail": "school is not in the NCAA directory for this sport",
+      "evidence": [],
+      "resolved_at": "2026-12-23T12:21:24.985695+00:00"
+    },
+    {
+      "team_id": 613125,
+      "school_id": 399,
+      "team": "Mass. Maritime",
+      "directory_name": "Massachusetts Maritime Academy",
+      "division": "III",
+      "old_url": "https://www.mmabucs.com/sports/wlax/index",
+      "athletics_url": "https://www.mmabucs.com",
+      "url": "https://www.mmabucs.com/sports/wlax/index",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://www.mmabucs.com",
+          "final_url": "https://www.mmabucs.com/landing/index",
+          "status": 200
+        },
+        {
+          "url": "https://www.mmabucs.com/sports/wlax/index",
+          "final_url": "https://www.mmabucs.com/sports/wlax/index",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:21:24.985700+00:00"
+    },
+    {
+      "team_id": 613129,
+      "school_id": 443,
+      "team": "Moravian",
+      "directory_name": "Moravian University",
+      "division": "III",
+      "old_url": "https://moraviangreyhounds.com/sports/womens-lacrosse",
+      "athletics_url": "https://moraviansports.com/landing/index",
+      "url": "",
+      "status": "unresolved",
+      "method": "",
+      "detail": "athletics site returned HTTP 202",
+      "evidence": [
+        {
+          "url": "https://moraviansports.com/landing/index",
+          "final_url": "https://moraviansports.com/landing/index",
+          "status": 202
+        }
+      ],
+      "resolved_at": "2026-12-23T12:21:24.985703+00:00"
+    },
+    {
+      "team_id": 613130,
+      "school_id": 449,
+      "team": "Mount Holyoke",
+      "directory_name": "Mount Holyoke College",
+      "division": "III",
+      "old_url": "https://mountholyokelycoms.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.mtholyoke.edu/athletics",
+      "url": "",
+      "status": "unresolved",
+      "method": "",
+      "detail": "athletics site returned HTTP 404",
+      "evidence": [
+        {
+          "url": "https://www.mtholyoke.edu/athletics",
+          "final_url": "https://www.mtholyoke.edu/athletics",
+          "status": 404
+        }
+      ],
+      "resolved_at": "2026-12-23T12:21:24.985705+00:00"
+    },
+    {
+      "team_id": 615545,
+      "school_id": 234,
+      "team": "Florida St.",
+      "directory_name": "Florida State University",
+      "division": "I",
+      "old_url": "https://www.seminoles.com",
+      "athletics_url": "https://www.seminoles.com",
+      "url": "https://seminoles.com/sports/womens-lacrosse",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://www.seminoles.com",
+          "final_url": "https://seminoles.com/",
+          "status": 200
+        },
+        {
+          "url": "https://seminoles.com/sports/womens-lacrosse",
+          "final_url": "https://seminoles.com/sports/womens-lacrosse",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:37:29.036899+00:00"
+    },
+    {
+      "team_id": 618790,
+      "school_id": 43,
+      "team": "Austin Peay",
+      "directory_name": "Austin Peay State University",
+      "division": "I",
+      "old_url": "https://www.letsgopeay.com",
+      "athletics_url": "https://www.letsgopeay.com",
+      "url": "https://letsgopeay.com/sports/womens-lacrosse",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://www.letsgopeay.com",
+          "final_url": "https://letsgopeay.com/",
+          "status": 200
+        },
+        {
+          "url": "https://letsgopeay.com/sports/womens-lacrosse",
+          "final_url": "https://letsgopeay.com/sports/womens-lacrosse",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:37:29.042512+00:00"
+    },
+    {
+      "team_id": 621263,
+      "school_id": 1315,
+      "team": "Pitt.-Bradford",
+      "directory_name": "University of Pittsburgh, Bradford",
+      "division": "III",
+      "old_url": "https://athletics.pittbradford.org/landing/index",
+      "athletics_url": "https://athletics.pittbradford.org/landing/index",
+      "url": "",
+      "status": "unresolved",
+      "method": "",
+      "detail": "athletics site returned HTTP 202",
+      "evidence": [
+        {
+          "url": "https://athletics.pittbradford.org/landing/index",
+          "final_url": "https://athletics.pittbradford.org/landing/index",
+          "status": 202
+        }
+      ],
+      "resolved_at": "2026-12-23T12:43:44.934850+00:00"
+    },
+    {
+      "team_id": 621600,
+      "school_id": 281,
+      "team": "Hiram",
+      "directory_name": "Hiram College",
+      "division": "III",
+      "old_url": "https://www.hiramterriers.com",
+      "athletics_url": "https://www.hiramterriers.com",
+      "url": "https://hiramterriers.com/sports/womens-lacrosse",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://www.hiramterriers.com",
+          "final_url": "https://hiramterriers.com/",
+          "status": 200
+        },
+        {
+          "url": "https://hiramterriers.com/sports/womens-lacrosse",
+          "final_url": "https://hiramterriers.com/sports/womens-lacrosse",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:43:44.934855+00:00"
+    },
+    {
+      "team_id": 2026100035,
+      "school_id": 35,
+      "team": "Ashland",
+      "directory_name": "Ashland University",
+      "division": "II",
+      "old_url": "https://goeagles.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.goashlandeagles.com",
+      "url": "https://goashlandeagles.com/sports/womens-lacrosse",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://www.goashlandeagles.com",
+          "final_url": "https://goashlandeagles.com/",
+          "status": 200
+        },
+        {
+          "url": "https://goashlandeagles.com/sports/womens-lacrosse",
+          "final_url": "https://goashlandeagles.com/sports/womens-lacrosse",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837149+00:00"
+    },
+    {
+      "team_id": 2026100074,
+      "school_id": 74,
+      "team": "Bridgeport",
+      "directory_name": "University of Bridgeport",
+      "division": "II",
+      "old_url": "https://bridgeportathletics.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.ubknights.com",
+      "url": "https://www.ubknights.com/sports/wlax/index",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://www.ubknights.com",
+          "final_url": "https://www.ubknights.com/landing/index",
+          "status": 200
+        },
+        {
+          "url": "https://www.ubknights.com/sports/wlax/index",
+          "final_url": "https://www.ubknights.com/sports/wlax/index",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837157+00:00"
+    },
+    {
+      "team_id": 2026100186,
+      "school_id": 186,
+      "team": "Dist. Columbia",
+      "directory_name": "University of the District of Columbia",
+      "division": "II",
+      "old_url": "https://dufirehawks.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.udcfirebirds.com",
+      "url": "https://www.udcfirebirds.com/sports/wlax/index",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://www.udcfirebirds.com",
+          "final_url": "https://www.udcfirebirds.com/landing/index",
+          "status": 200
+        },
+        {
+          "url": "https://www.udcfirebirds.com/sports/wlax/index",
+          "final_url": "https://www.udcfirebirds.com/sports/wlax/index",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837160+00:00"
+    },
+    {
+      "team_id": 2026100216,
+      "school_id": 216,
+      "team": "Emory & Henry",
+      "directory_name": "Emory & Henry University",
+      "division": "II",
+      "old_url": "https://ehwasps.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.gowasps.com",
+      "url": "https://www.gowasps.com/sports/wlax/index",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://www.gowasps.com",
+          "final_url": "https://www.gowasps.com/landing/index",
+          "status": 200
+        },
+        {
+          "url": "https://www.gowasps.com/sports/wlax/index",
+          "final_url": "https://www.gowasps.com/sports/wlax/index",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837197+00:00"
+    },
+    {
+      "team_id": 2026100243,
+      "school_id": 243,
+      "team": "Frostburg St.",
+      "directory_name": "Frostburg State University",
+      "division": "II",
+      "old_url": "https://frostburgsports.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.frostburgsports.com",
+      "url": "https://frostburgsports.com/sports/womens-lacrosse",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://www.frostburgsports.com",
+          "final_url": "https://frostburgsports.com/",
+          "status": 200
+        },
+        {
+          "url": "https://frostburgsports.com/sports/womens-lacrosse",
+          "final_url": "https://frostburgsports.com/sports/womens-lacrosse",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837195+00:00"
+    },
+    {
+      "team_id": 2026100309,
+      "school_id": 309,
+      "team": "UIndy",
+      "directory_name": "University of Indianapolis",
+      "division": "II",
+      "old_url": "https://uindygreyhounds.com/sports/womens-lacrosse",
+      "athletics_url": "https://uindyathletics.com",
+      "url": "",
+      "status": "unresolved",
+      "method": "",
+      "detail": "athletics site returned HTTP 0",
+      "evidence": [
+        {
+          "url": "https://uindyathletics.com",
+          "final_url": "https://uindyathletics.com",
+          "status": 0
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837188+00:00"
+    },
+    {
+      "team_id": 2026100613,
+      "school_id": 613,
+      "team": "Saint Michael's",
+      "directory_name": "Saint Michael's College",
+      "division": "II",
+      "old_url": "https://purpleknights.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.smcathletics.com",
+      "url": "https://smcathletics.com/sports/womens-lacrosse",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://www.smcathletics.com",
+          "final_url": "https://smcathletics.com/",
+          "status": 200
+        },
+        {
+          "url": "https://smcathletics.com/sports/womens-lacrosse",
+          "final_url": "https://smcathletics.com/sports/womens-lacrosse",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837165+00:00"
+    },
+    {
+      "team_id": 2026100643,
+      "school_id": 643,
+      "team": "Slippery Rock",
+      "directory_name": "Slippery Rock University of Pennsylvania",
+      "division": "II",
+      "old_url": "https://theslipperyrock.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.rockathletics.com",
+      "url": "https://rockathletics.com/sports/womens-lacrosse",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://www.rockathletics.com",
+          "final_url": "https://rockathletics.com/",
+          "status": 200
+        },
+        {
+          "url": "https://rockathletics.com/sports/womens-lacrosse",
+          "final_url": "https://rockathletics.com/sports/womens-lacrosse",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837169+00:00"
+    },
+    {
+      "team_id": 2026100689,
+      "school_id": 689,
+      "team": "Tampa",
+      "directory_name": "University of Tampa",
+      "division": "II",
+      "old_url": "https://gotampa.com/sports/womens-lacrosse",
+      "athletics_url": "https://tampaspartans.com/landing/index",
+      "url": "",
+      "status": "unresolved",
+      "method": "",
+      "detail": "athletics site returned HTTP 202",
+      "evidence": [
+        {
+          "url": "https://tampaspartans.com/landing/index",
+          "final_url": "https://tampaspartans.com/landing/index",
+          "status": 202
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837190+00:00"
+    },
+    {
+      "team_id": 2026101001,
+      "school_id": 1001,
+      "team": "Catawba",
+      "directory_name": "Catawba College",
+      "division": "II",
+      "old_url": "https://catawbaindians.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.catawbaathletics.com",
+      "url": "https://catawbaathletics.com/sports/womens-lacrosse",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://www.catawbaathletics.com",
+          "final_url": "https://catawbaathletics.com/",
+          "status": 200
+        },
+        {
+          "url": "https://catawbaathletics.com/sports/womens-lacrosse",
+          "final_url": "https://catawbaathletics.com/sports/womens-lacrosse",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837172+00:00"
+    },
+    {
+      "team_id": 2026101023,
+      "school_id": 1023,
+      "team": "Coker",
+      "directory_name": "Coker University",
+      "division": "II",
+      "old_url": "https://gocobras.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.cokercobras.com",
+      "url": "https://www.cokercobras.com/sports/wlax/index",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://www.cokercobras.com",
+          "final_url": "https://www.cokercobras.com/landing/index",
+          "status": 200
+        },
+        {
+          "url": "https://www.cokercobras.com/sports/wlax/index",
+          "final_url": "https://www.cokercobras.com/sports/wlax/index",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837174+00:00"
+    },
+    {
+      "team_id": 2026101174,
+      "school_id": 1174,
+      "team": "Limestone",
+      "directory_name": "",
+      "division": "II",
+      "old_url": "https://limestonesaints.com/sports/womens-lacrosse",
+      "athletics_url": "",
+      "url": "",
+      "status": "unresolved",
+      "method": "",
+      "detail": "school is not in the NCAA directory for this sport",
+      "evidence": [],
+      "resolved_at": "2026-12-23T12:20:26.837191+00:00"
+    },
+    {
+      "team_id": 2026101199,
+      "school_id": 1199,
+      "team": "Mars Hill",
+      "directory_name": "Mars Hill University",
+      "division": "II",
+      "old_url": "https://mhulions.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.marshilllions.com",
+      "url": "https://www.marshilllions.com/sports/wlax/index",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://www.marshilllions.com",
+          "final_url": "https://www.marshilllions.com/landing/index",
+          "status": 200
+        },
+        {
+          "url": "https://www.marshilllions.com/sports/wlax/index",
+          "final_url": "https://www.marshilllions.com/sports/wlax/index",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837155+00:00"
+    },
+    {
+      "team_id": 2026101348,
+      "school_id": 1348,
+      "team": "St. Thomas Aquinas",
+      "directory_name": "St. Thomas Aquinas College",
+      "division": "II",
+      "old_url": "https://staspartans.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.stacathletics.com/landing/index",
+      "url": "https://www.stacathletics.com/sports/wlax/index",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://www.stacathletics.com/landing/index",
+          "final_url": "https://www.stacathletics.com/landing/index",
+          "status": 200
+        },
+        {
+          "url": "https://www.stacathletics.com/sports/wlax/index",
+          "final_url": "https://www.stacathletics.com/sports/wlax/index",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837176+00:00"
+    },
+    {
+      "team_id": 2026108956,
+      "school_id": 8956,
+      "team": "Dominican (NY)",
+      "directory_name": "Dominican University New York",
+      "division": "II",
+      "old_url": "https://dominicanchargers.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.chargerathletics.com",
+      "url": "https://www.chargerathletics.com/sports/wlax/index",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://www.chargerathletics.com",
+          "final_url": "https://www.chargerathletics.com/landing/index",
+          "status": 200
+        },
+        {
+          "url": "https://www.chargerathletics.com/sports/wlax/index",
+          "final_url": "https://www.chargerathletics.com/sports/wlax/index",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837193+00:00"
+    },
+    {
+      "team_id": 2026109081,
+      "school_id": 9081,
+      "team": "Concordia-St. Paul",
+      "directory_name": "Concordia University, St. Paul",
+      "division": "II",
+      "old_url": "https://cspathletics.com/sports/womens-lacrosse",
+      "athletics_url": "https://cspbears.com/index.aspx",
+      "url": "https://cspbears.com/sports/womens-lacrosse",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://cspbears.com/index.aspx",
+          "final_url": "https://cspbears.com/index.aspx",
+          "status": 200
+        },
+        {
+          "url": "https://cspbears.com/sports/womens-lacrosse",
+          "final_url": "https://cspbears.com/sports/womens-lacrosse",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837178+00:00"
+    },
+    {
+      "team_id": 2026112830,
+      "school_id": 12830,
+      "team": "Tusculum",
+      "directory_name": "Tusculum University",
+      "division": "II",
+      "old_url": "https://tusculumpioneers.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.tusculumpioneers.com",
+      "url": "",
+      "status": "unresolved",
+      "method": "",
+      "detail": "athletics site returned HTTP 202",
+      "evidence": [
+        {
+          "url": "https://www.tusculumpioneers.com",
+          "final_url": "https://www.tusculumpioneers.com/landing/index",
+          "status": 202
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837180+00:00"
+    },
+    {
+      "team_id": 2026130063,
+      "school_id": 30063,
+      "team": "Seton Hill",
+      "directory_name": "Seton Hill University",
+      "division": "II",
+      "old_url": "https://shugriffins.com/sports/womens-lacrosse",
+      "athletics_url": "https://www.setonhill.edu/athletics",
+      "url": "",
+      "status": "unresolved",
+      "method": "",
+      "detail": "page does not identify the sport: https://athletics.setonhill.edu/",
+      "evidence": [
+        {
+          "url": "https://www.setonhill.edu/athletics",
+          "final_url": "https://www.setonhill.edu/student-life/athletics-life/index.html",
+          "status": 200
+        },
+        {
+          "url": "https://www.setonhill.edu/sports/womens-lacrosse",
+          "final_url": "https://athletics.setonhill.edu/splash.aspx?id=splash_17",
+          "status": 200
+        },
+        {
+          "url": "https://www.setonhill.edu/sports/wlax/index",
+          "final_url": "https://athletics.setonhill.edu/",
+          "status": 200
+        },
+        {
+          "url": "https://www.setonhill.edu/sports/lacrosse",
+          "final_url": "https://athletics.setonhill.edu/",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837182+00:00"
+    },
+    {
+      "team_id": 2026130221,
+      "school_id": 30221,
+      "team": "Davenport",
+      "directory_name": "Davenport University",
+      "division": "II",
+      "old_url": "https://davenportathletics.com/sports/womens-lacrosse",
+      "athletics_url": "https://dupanthers.com",
+      "url": "https://dupanthers.com/sports/womens-lacrosse",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://dupanthers.com",
+          "final_url": "https://dupanthers.com/",
+          "status": 200
+        },
+        {
+          "url": "https://dupanthers.com/sports/womens-lacrosse",
+          "final_url": "https://dupanthers.com/sports/womens-lacrosse",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:20:26.837184+00:00"
+    },
+    {
+      "team_id": 2026130268,
+      "school_id": 30268,
+      "team": "Point Park",
+      "directory_name": "Point Park University",
+      "division": "II",
+      "old_url": "https://pointparksports.com",
+      "athletics_url": "https://pointparksports.com",
+      "url": "https://pointparksports.com/sports/womens-lacrosse",
+      "status": "resolved",
+      "method": "link",
+      "detail": "",
+      "evidence": [
+        {
+          "url": "https://pointparksports.com",
+          "final_url": "https://pointparksports.com/",
+          "status": 200
+        },
+        {
+          "url": "https://pointparksports.com/sports/womens-lacrosse",
+          "final_url": "https://pointparksports.com/sports/womens-lacrosse",
+          "status": 200
+        }
+      ],
+      "resolved_at": "2026-12-23T12:48:47.579522+00:00"
+    }
+  ]
+}
