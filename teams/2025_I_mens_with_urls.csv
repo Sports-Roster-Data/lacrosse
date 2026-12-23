@@ -1,14 +1,14 @@
 season,ncaa_division,ncaa_division_formatted,team_conference_name,team_id,school_name,sport_id,school_id,url
 2025,1,I,NEC,593904,LIU,MLA,361,https://www.liuathletics.com/sports/mens-lacrosse
 2025,1,I,Atlantic 10,593908,St. Bonaventure,MLA,596,https://gobonnies.com/sports/mens-lacrosse
-2025,1,I,ASUN,593910,Bellarmine,MLA,52,https://bellarmineknights.com/sports/mens-lacrosse
+2025,1,I,ASUN,593910,Bellarmine,MLA,52,https://athletics.bellarmine.edu/sports/mens-lacrosse
 2025,1,I,America East,593912,Binghamton,MLA,62,https://binghamtonbearcats.com/sports/mens-lacrosse
 2025,1,I,Patriot,593915,Boston U.,MLA,68,https://goterriers.com/sports/mens-lacrosse
 2025,1,I,Ivy League,593918,Brown,MLA,80,https://brownbears.com/sports/mens-lacrosse
 2025,1,I,America East,593920,Bryant,MLA,81,https://bryantbulldogs.com/sports/mens-lacrosse
 2025,1,I,Patriot,593922,Bucknell,MLA,83,https://bucknellbison.com/sports/mens-lacrosse
 2025,1,I,MAAC,593925,Canisius,MLA,116,https://gogriffs.com/sports/mens-lacrosse
-2025,1,I,NEC,593927,Cleveland St.,MLA,148,https://clevelandstatevikings.com/sports/mens-lacrosse
+2025,1,I,NEC,593927,Cleveland St.,MLA,148,https://csuvikings.com/sports/mens-lacrosse
 2025,1,I,Patriot,593929,Colgate,MLA,153,https://colgateathletics.com/sports/mens-lacrosse
 2025,1,I,Ivy League,593931,Cornell,MLA,167,https://cornellbigred.com/sports/mens-lacrosse
 2025,1,I,Ivy League,593933,Dartmouth,MLA,172,https://dartmouthsports.com/sports/mens-lacrosse
@@ -56,7 +56,7 @@ season,ncaa_division,ncaa_division_formatted,team_conference_name,team_id,school
 2025,1,I,Patriot,594025,Navy,MLA,726,https://navysports.com/sports/mens-lacrosse
 2025,1,I,America East,594027,Vermont,MLA,738,https://uvmathletics.com/sports/mens-lacrosse
 2025,1,I,Big East,594029,Villanova,MLA,739,https://villanova.com/sports/mens-lacrosse
-2025,1,I,NEC,594032,VMI,MLA,741,https://vmikeydets.com/sports/mens-lacrosse
+2025,1,I,NEC,594032,VMI,MLA,741,https://vmikeydets.com/sports/lacrosse
 2025,1,I,ACC,594033,Virginia,MLA,746,https://virginiasports.com/sports/mlax/
 2025,1,I,NEC,594036,Wagner,MLA,748,https://wagnerathletics.com/sports/mens-lacrosse
 2025,1,I,Ivy League,594037,Yale,MLA,813,https://yalebulldogs.com/sports/mens-lacrosse
