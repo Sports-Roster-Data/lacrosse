@@ -16,7 +16,7 @@
   "url": "https://berryvikings.com/sports/womens-lacrosse",
   "status": "ok",
   "detail": "",
-  "player_count": 30,
+  "player_count": 28,
   "players": [
     {
       "team": "Berry",
@@ -464,38 +464,6 @@
       "previous_school": "",
       "url": "https://berryvikings.com/sports/womens-lacrosse/roster/destynie-huynh/9071",
       "class": "5'1\" Fr. Pre-Med",
-      "ncaa_id": 594733
-    },
-    {
-      "team": "Berry",
-      "season": "2025",
-      "division": "III",
-      "name": "Brittni Hall",
-      "jersey": "",
-      "position": "",
-      "height": "",
-      "major": "",
-      "hometown": "",
-      "high_school": "",
-      "previous_school": "",
-      "url": "https://berryvikings.com/sports/womens-lacrosse/roster/coaches/brittni-hall/535",
-      "class": "",
-      "ncaa_id": 594733
-    },
-    {
-      "team": "Berry",
-      "season": "2025",
-      "division": "III",
-      "name": "Ginnabeth Sheppard",
-      "jersey": "",
-      "position": "",
-      "height": "",
-      "major": "",
-      "hometown": "",
-      "high_school": "",
-      "previous_school": "",
-      "url": "https://berryvikings.com/sports/womens-lacrosse/roster/coaches/ginnabeth-sheppard/536",
-      "class": "",
       "ncaa_id": 594733
     }
   ]

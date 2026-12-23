@@ -16,7 +16,7 @@
   "url": "https://shipraiders.com/sports/womens-lacrosse",
   "status": "ok",
   "detail": "",
-  "player_count": 27,
+  "player_count": 25,
   "players": [
     {
       "team": "Shippensburg",
@@ -416,38 +416,6 @@
       "previous_school": "",
       "url": "https://shipraiders.com/sports/womens-lacrosse/roster/avery-meeks/13326",
       "class": "5'3\" Fr. Exercise Science (Human Performance and Fitness)",
-      "ncaa_id": 594156
-    },
-    {
-      "team": "Shippensburg",
-      "season": "2025",
-      "division": "II",
-      "name": "Brooke DellaValle",
-      "jersey": "",
-      "position": "",
-      "height": "",
-      "major": "",
-      "hometown": "",
-      "high_school": "",
-      "previous_school": "",
-      "url": "https://shipraiders.com/sports/womens-lacrosse/roster/coaches/brooke-dellavalle/3128",
-      "class": "",
-      "ncaa_id": 594156
-    },
-    {
-      "team": "Shippensburg",
-      "season": "2025",
-      "division": "II",
-      "name": "Stacy Needle",
-      "jersey": "",
-      "position": "",
-      "height": "",
-      "major": "",
-      "hometown": "",
-      "high_school": "",
-      "previous_school": "",
-      "url": "https://shipraiders.com/sports/womens-lacrosse/roster/coaches/stacy-needle/3130",
-      "class": "",
       "ncaa_id": 594156
     }
   ]

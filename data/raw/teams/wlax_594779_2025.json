@@ -16,7 +16,7 @@
   "url": "https://athletics.middlebury.edu/sports/womens-lacrosse",
   "status": "ok",
   "detail": "",
-  "player_count": 39,
+  "player_count": 36,
   "players": [
     {
       "team": "Middlebury",
@@ -592,54 +592,6 @@
       "previous_school": "Guerin Catholic",
       "url": "https://athletics.middlebury.edu/sports/womens-lacrosse/roster/ruth-abdalla/18706",
       "class": "5'5\" Fy.",
-      "ncaa_id": 594779
-    },
-    {
-      "team": "Middlebury",
-      "season": "2025",
-      "division": "III",
-      "name": "Kate Livesay",
-      "jersey": "",
-      "position": "",
-      "height": "",
-      "major": "",
-      "hometown": "",
-      "high_school": "",
-      "previous_school": "",
-      "url": "https://athletics.middlebury.edu/sports/womens-lacrosse/roster/coaches/kate-livesay/1093",
-      "class": "",
-      "ncaa_id": 594779
-    },
-    {
-      "team": "Middlebury",
-      "season": "2025",
-      "division": "III",
-      "name": "Olivia Seymour",
-      "jersey": "",
-      "position": "",
-      "height": "",
-      "major": "",
-      "hometown": "",
-      "high_school": "",
-      "previous_school": "",
-      "url": "https://athletics.middlebury.edu/sports/womens-lacrosse/roster/coaches/olivia-seymour/1095",
-      "class": "",
-      "ncaa_id": 594779
-    },
-    {
-      "team": "Middlebury",
-      "season": "2025",
-      "division": "III",
-      "name": "Amy Patton",
-      "jersey": "",
-      "position": "",
-      "height": "",
-      "major": "",
-      "hometown": "",
-      "high_school": "",
-      "previous_school": "",
-      "url": "https://athletics.middlebury.edu/sports/womens-lacrosse/roster/coaches/amy-patton/1094",
-      "class": "",
       "ncaa_id": 594779
     }
   ]

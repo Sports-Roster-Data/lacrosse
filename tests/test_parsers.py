@@ -170,6 +170,20 @@ def test_pipeline_excludes_staff_profile_rows():
     assert [p.name for p in players] == ['Al Player']
 
 
+@pytest.mark.parametrize('section', ['staff', 'coaches'])
+def test_roster_result_drops_staff_and_coach_profiles(section):
+    html = CLASSIC_HTML.replace('</ul>', f"""
+      <li class="sidearm-roster-player">
+        <h3><a href="/sports/lacrosse/roster/{section}/coach-joe/99">Coach Joe</a></h3>
+      </li></ul>""", 1)
+    assert 'Coach Joe' in [p.name for p in extract(html)]
+    result = make_scraper()._parse_roster_result(
+        {'team': 'Test U', 'ncaa_id': 1, 'url': 'https://t.test/sports/lacrosse'},
+        '2025', 'I', 200, html, '', 'https://t.test/sports/lacrosse/roster/2025')
+    names = [p.name for p in result.players]
+    assert 'Jane Doe' in names and 'Coach Joe' not in names
+
+
 def test_season_mismatch_reported_by_verifier():
     soup = BeautifulSoup("""<html><head><title>2026 Roster - Test U</title></head>
     <body><h1>2026 Lacrosse Roster</h1></body></html>""", 'html.parser')

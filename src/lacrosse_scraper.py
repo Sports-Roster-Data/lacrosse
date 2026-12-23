@@ -1771,8 +1771,11 @@ class StandardScraper:
             soup, team['ncaa_id'], team_name, season, division, source_url or team['url']
         )
         # Staff/coaches share player markup on several layouts and carry
-        # /staff/ profile pages; none of them are players.
-        players = [p for p in players if '/staff/' not in (p.url or '')]
+        # /staff/ or /roster/coaches/ profile pages; none of them are players.
+        players = [
+            p for p in players
+            if not any(part in (p.url or '') for part in ('/staff/', '/coaches/'))
+        ]
         platform = self._detect_platform(soup)
         if platform == 'unknown':
             platform = team.get('platform') or 'unknown'
@@ -4202,8 +4205,8 @@ class StandardScraper:
                 name = FieldExtractors.clean_text(name_link.get_text())
                 profile_url = self._absolute_url(base_url, name_link['href'])
                 # Staff/coaches sit in the same card markup with their own
-                # /staff/ profile pages; those are not players.
-                if '/staff/' in profile_url:
+                # /staff/ or /coaches/ profile pages; those are not players.
+                if '/staff/' in profile_url or '/coaches/' in profile_url:
                     continue
 
                 # Jersey lives under one of several class names across variants.

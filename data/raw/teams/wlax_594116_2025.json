@@ -16,7 +16,7 @@
   "url": "https://esuwarriors.com/sports/womens-lacrosse",
   "status": "ok",
   "detail": "",
-  "player_count": 35,
+  "player_count": 33,
   "players": [
     {
       "team": "East Stroudsburg",
@@ -544,38 +544,6 @@
       "previous_school": "",
       "url": "https://esuwarriors.com/sports/womens-lacrosse/roster/mac-maloney/11332",
       "class": "5'5\" Sr. Sport Management",
-      "ncaa_id": 594116
-    },
-    {
-      "team": "East Stroudsburg",
-      "season": "2025",
-      "division": "II",
-      "name": "Xeni Barakos-Yoder",
-      "jersey": "",
-      "position": "",
-      "height": "",
-      "major": "",
-      "hometown": "",
-      "high_school": "",
-      "previous_school": "",
-      "url": "https://esuwarriors.com/sports/womens-lacrosse/roster/coaches/xeni-barakos-yoder/1540",
-      "class": "",
-      "ncaa_id": 594116
-    },
-    {
-      "team": "East Stroudsburg",
-      "season": "2025",
-      "division": "II",
-      "name": "Rachel Ward",
-      "jersey": "",
-      "position": "",
-      "height": "",
-      "major": "",
-      "hometown": "",
-      "high_school": "",
-      "previous_school": "",
-      "url": "https://esuwarriors.com/sports/womens-lacrosse/roster/coaches/rachel-ward/1541",
-      "class": "",
       "ncaa_id": 594116
     }
   ]

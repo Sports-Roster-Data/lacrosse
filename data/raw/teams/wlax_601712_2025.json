@@ -16,7 +16,7 @@
   "url": "https://alfredstateathletics.com/sports/womens-lacrosse",
   "status": "ok",
   "detail": "",
-  "player_count": 22,
+  "player_count": 20,
   "players": [
     {
       "team": "Alfred St.",
@@ -336,38 +336,6 @@
       "previous_school": "",
       "url": "https://alfredstateathletics.com/sports/womens-lacrosse/roster/shaelee-smail/5716",
       "class": "5'7\" Jr. Business Administration",
-      "ncaa_id": 601712
-    },
-    {
-      "team": "Alfred St.",
-      "season": "2025",
-      "division": "III",
-      "name": "Caroline Kuhn",
-      "jersey": "",
-      "position": "",
-      "height": "",
-      "major": "",
-      "hometown": "",
-      "high_school": "",
-      "previous_school": "",
-      "url": "https://alfredstateathletics.com/sports/womens-lacrosse/roster/coaches/caroline-kuhn/237",
-      "class": "",
-      "ncaa_id": 601712
-    },
-    {
-      "team": "Alfred St.",
-      "season": "2025",
-      "division": "III",
-      "name": "Zach Healy",
-      "jersey": "",
-      "position": "",
-      "height": "",
-      "major": "",
-      "hometown": "",
-      "high_school": "",
-      "previous_school": "",
-      "url": "https://alfredstateathletics.com/sports/womens-lacrosse/roster/coaches/zach-healy/249",
-      "class": "",
       "ncaa_id": 601712
     }
   ]

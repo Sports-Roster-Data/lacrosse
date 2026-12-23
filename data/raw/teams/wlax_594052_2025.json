@@ -16,7 +16,7 @@
   "url": "https://fduknights.com/sports/wlax",
   "status": "ok",
   "detail": "",
-  "player_count": 30,
+  "player_count": 27,
   "players": [
     {
       "team": "FDU",
@@ -448,54 +448,6 @@
       "previous_school": "",
       "url": "https://fduknights.com/sports/wlax/roster/isabella-gismondi/7713",
       "class": "5'6\" Gr. General Theoretical Psychology",
-      "ncaa_id": 594052
-    },
-    {
-      "team": "FDU",
-      "season": "2025",
-      "division": "I",
-      "name": "Jessica Pandolf",
-      "jersey": "",
-      "position": "",
-      "height": "",
-      "major": "",
-      "hometown": "",
-      "high_school": "",
-      "previous_school": "",
-      "url": "https://fduknights.com/sports/wlax/roster/coaches/jessica-pandolf/2426",
-      "class": "",
-      "ncaa_id": 594052
-    },
-    {
-      "team": "FDU",
-      "season": "2025",
-      "division": "I",
-      "name": "Caitlin Morrow",
-      "jersey": "",
-      "position": "",
-      "height": "",
-      "major": "",
-      "hometown": "",
-      "high_school": "",
-      "previous_school": "",
-      "url": "https://fduknights.com/sports/wlax/roster/coaches/caitlin-morrow/2432",
-      "class": "",
-      "ncaa_id": 594052
-    },
-    {
-      "team": "FDU",
-      "season": "2025",
-      "division": "I",
-      "name": "Anna Horne",
-      "jersey": "",
-      "position": "",
-      "height": "",
-      "major": "",
-      "hometown": "",
-      "high_school": "",
-      "previous_school": "",
-      "url": "https://fduknights.com/sports/wlax/roster/coaches/anna-horne/2433",
-      "class": "",
       "ncaa_id": 594052
     }
   ]

@@ -44,4 +44,5 @@ Behavior that is easy to miss:
 - The men's script must never fall back to `*_teams_with_urls.csv` (women's); `default_teams_csv('mlax', ...)` implements that rule.
 - A season mismatch on the page is no longer a warning: the result is `season_mismatch` and retries the next URL candidate.
 - Kentucky (school_id 334) bio enhancement and Sidearm position-backfill-from-bios still run over plain requests as best effort, even in browser fetch mode.
+- `src/discover_teams.py` (`import`/`resolve`/`apply`) repairs `url` values in `teams/*_with_urls.csv` from the NCAA directory, joined on `school_id`; `resolve` writes only `data/manifests/url_resolution_{sport}_{season}.json`. The original URLs were often guesses, so an HTTP 0 usually means a wrong domain, not a blocked one.
 - `backfill_profile_details.py` fills blank hometown/high_school/previous_school from stored profile URLs without re-scraping rosters; its report is resumable and keyed by `player_report_key`.
