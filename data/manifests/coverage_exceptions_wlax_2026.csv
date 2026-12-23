@@ -1,0 +1,5 @@
+org_id,reason,review_date,attempted_url,error
+612804,site does not identify a 2026 roster,2026-12-23,https://gocuhawks.com/sports/womens-lacrosse/roster/2026,page does not identify the 2026 season
+612855,site refused the request,2026-12-23,https://trinitydc.edu/athletics/womens-lacrosse/roster/2026,HTTP 403
+612987,athletics site unreachable (domain dead or blocked),2026-12-23,https://amcatathletics.com/sports/womens-lacrosse/roster/2026,HTTP 0
+613047,site does not identify a 2026 roster,2026-12-23,https://adrianbulldogs.com/sports/womens-lacrosse/roster/2026,page does not identify the 2026 season

@@ -1,0 +1,6 @@
+season,ncaa_id,team,name,jersey,column,old_value,new_value,action,batch_id,note,edited_at
+2026,612759,Davis & Elkins,Avelyn Anderson,,,,,delete_row,20261223-095739-d724,"duplicate: 2025 freshman, so the sophomore entry (#34) is right for 2026",2026-12-23T09:57:39
+2026,613023,Centenary (NJ),Holly O'Donnell,8,hometown,,"Levittown, PA",set,20261223-135623-9b10,roster page lists the hometown in its previous-school field,2026-12-23T13:56:23
+2026,613023,Centenary (NJ),Holly O'Donnell,8,previous_school,"Levittown, PA",,set,20261223-135623-9b10,roster page lists the hometown in its previous-school field,2026-12-23T13:56:23
+2026,612931,Alvernia,#17 Izabella Rivera,,name,#17 Izabella Rivera,Izabella Rivera,set,20261223-135710-3a0a,roster page puts the jersey number in the name,2026-12-23T13:57:10
+2026,612931,Alvernia,#17 Izabella Rivera,,jersey,,17,set,20261223-135710-3a0a,roster page puts the jersey number in the name,2026-12-23T13:57:10

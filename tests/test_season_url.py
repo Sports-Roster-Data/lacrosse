@@ -1,5 +1,7 @@
 """URL building: sport formats, season-qualified candidates, past-season waves."""
 
+import datetime
+
 import pytest
 
 import lacrosse_scraper as ls
@@ -34,7 +36,7 @@ def test_academic_and_table_formats():
     assert URLBuilder.build_roster_url(url, '2024-25', 'kentucky_season') == \
         'https://example.com/sports/wlax/roster/season/2025/'
     assert URLBuilder.build_roster_url(url, '2024-25', 'clemson_roster') == \
-        'https://example.com/sports/wlax/roster/season/2025/?view=table'
+        'https://example.com/sports/wlax/roster/season/2024/?view=table'
     assert URLBuilder.build_roster_url(url, '2025', 'lax_season_range') == \
         'https://example.com/sports/wlax/2025-26/roster'
     assert URLBuilder.build_roster_url(url, '2025', 'ucf_table') == \
@@ -96,3 +98,10 @@ def test_default_teams_csv_rules():
     # Women's teams CSVs must never resolve for men's runs
     with pytest.raises(FileNotFoundError):
         ls.default_teams_csv('mlax', '1999')
+
+
+def test_season_completed_after_spring():
+    done = URLBuilder.season_completed
+    assert not done('2026', datetime.date(2026, 4, 1))
+    assert done('2026', datetime.date(2026, 7, 1))
+    assert not done('2027', datetime.date(2026, 12, 23))
