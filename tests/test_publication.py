@@ -259,3 +259,52 @@ def test_load_exceptions(tmp_path):
     assert list(exceptions) == [1001]
     with pytest.raises(PublicationError):
         load_exceptions(path)  # multi-season file requires a season
+
+
+def _profile_report(tmp_path, statuses):
+    row = team(1)
+    players = [player(1, f'P {i}', str(i), url=f'https://testu.edu/roster/p-{i}')
+               for i in range(len(statuses))]
+    cache(tmp_path, row, players)
+    snapshot = publication.load_snapshot(tmp_path, '2025', [row], 'wlax', corrections=[])
+    results = {publication.player_report_key(1, p): {'status': s} for p, s in zip(players, statuses)}
+    path = publication.profile_report_path(tmp_path, '2025', publication.publication_stem('wlax', '2025', [row]))
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps({
+        'season': '2025', 'generated_at': '2025-06-01T00:00:00+00:00',
+        'player_count': len(players), 'player_results': results,
+        'summary': {s: statuses.count(s) for s in ('pending', 'failed')},
+        'after_missing': {f: sum(not (p.get(f) or '').strip() for p in snapshot.scraped_players)
+                          for f in ('hometown', 'high_school', 'previous_school')},
+    }))
+    return snapshot
+
+
+def _exceptions(tmp_path, *indexes):
+    path = tmp_path / 'profile_exceptions.csv'
+    write_csv(path, [{'org_id': 1, 'url': f'https://testu.edu/roster/p-{i}', 'reason': 'reviewed'}
+                     for i in indexes])
+    return publication.load_profile_exceptions(path)
+
+
+def test_profile_exceptions_waive_only_listed_pages(tmp_path):
+    snapshot = _profile_report(tmp_path, ['no_values', 'pending', 'failed'])
+
+    def problems(*indexes):
+        return publication.validate_profile_report(
+            tmp_path, snapshot, 'wlax', required=True,
+            exceptions=_exceptions(tmp_path, *indexes) if indexes else None)
+
+    assert problems() == ['profile report has 1 unwaived pending profile(s)',
+                          'profile report has 1 unwaived failed profile(s)']
+    assert problems(1) == ['profile report has 1 unwaived failed profile(s)']
+    assert problems(1, 2) == []
+    assert problems(0, 1, 2) == ['1 stale profile exception(s) match no unfinished profile']
+
+
+@pytest.mark.parametrize('bad', [{'org_id': 'x'}, {'url': ''}, {'reason': ''}])
+def test_load_profile_exceptions_rejects_incomplete_rows(tmp_path, bad):
+    path = tmp_path / 'bad.csv'
+    write_csv(path, [{'org_id': 1, 'url': 'https://testu.edu/p', 'reason': 'reviewed', **bad}])
+    with pytest.raises(publication.PublicationError):
+        publication.load_profile_exceptions(path)
