@@ -6,23 +6,23 @@
     "high_school",
     "previous_school"
   ],
-  "player_count": 11782,
+  "player_count": 11731,
   "before_missing": {
-    "hometown": 73,
-    "high_school": 841,
-    "previous_school": 11221
+    "hometown": 22,
+    "high_school": 790,
+    "previous_school": 11170
   },
   "after_missing": {
-    "hometown": 73,
-    "high_school": 841,
-    "previous_school": 11221
+    "hometown": 22,
+    "high_school": 790,
+    "previous_school": 11170
   },
   "deduplicated_school_fields": 0,
   "reclassified_high_schools": 73,
   "summary": {
-    "attempted": 11322,
+    "attempted": 11271,
     "updated": 0,
-    "no_values": 11322,
+    "no_values": 11271,
     "failed": 0,
     "not_needed": 460,
     "pending": 0
@@ -9533,46 +9533,6 @@
       "status": "no_values",
       "filled_fields": []
     },
-    "593923:url:https://gohofstra.com/sports/womens-lacrosse/roster/coaches/shannon-smith/2425": {
-      "team": "Hofstra",
-      "ncaa_id": 593923,
-      "name": "Shannon Smith",
-      "url": "https://gohofstra.com/sports/womens-lacrosse/roster/coaches/shannon-smith/2425",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "593923:url:https://gohofstra.com/sports/womens-lacrosse/roster/coaches/alexa-mattera/2426": {
-      "team": "Hofstra",
-      "ncaa_id": 593923,
-      "name": "Alexa Mattera",
-      "url": "https://gohofstra.com/sports/womens-lacrosse/roster/coaches/alexa-mattera/2426",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "593923:url:https://gohofstra.com/sports/womens-lacrosse/roster/coaches/greg-miceli/2432": {
-      "team": "Hofstra",
-      "ncaa_id": 593923,
-      "name": "Greg Miceli",
-      "url": "https://gohofstra.com/sports/womens-lacrosse/roster/coaches/greg-miceli/2432",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "593923:url:https://gohofstra.com/sports/womens-lacrosse/roster/coaches/pj-bjorneby/2582": {
-      "team": "Hofstra",
-      "ncaa_id": 593923,
-      "name": "PJ Bjorneby",
-      "url": "https://gohofstra.com/sports/womens-lacrosse/roster/coaches/pj-bjorneby/2582",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "593923:url:https://gohofstra.com/sports/womens-lacrosse/roster/coaches/graham-radcliffe/2430": {
-      "team": "Hofstra",
-      "ncaa_id": 593923,
-      "name": "Graham Radcliffe",
-      "url": "https://gohofstra.com/sports/womens-lacrosse/roster/coaches/graham-radcliffe/2430",
-      "status": "no_values",
-      "filled_fields": []
-    },
     "593924:url:https://goholycross.com/sports/womens-lacrosse/roster/kate-avitabile/15682": {
       "team": "Holy Cross",
       "ncaa_id": 593924,
@@ -10646,46 +10606,6 @@
       "ncaa_id": 593930,
       "name": "Julia Nicholson",
       "url": "https://judolphins.com/sports/womens-lacrosse/roster/julia-nicholson/6960",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "593930:url:https://judolphins.com/sports/womens-lacrosse/roster/coaches/tara-singleton/1206": {
-      "team": "Jacksonville",
-      "ncaa_id": 593930,
-      "name": "Tara Singleton",
-      "url": "https://judolphins.com/sports/womens-lacrosse/roster/coaches/tara-singleton/1206",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "593930:url:https://judolphins.com/sports/womens-lacrosse/roster/coaches/haley-warden/1257": {
-      "team": "Jacksonville",
-      "ncaa_id": 593930,
-      "name": "Haley Warden",
-      "url": "https://judolphins.com/sports/womens-lacrosse/roster/coaches/haley-warden/1257",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "593930:url:https://judolphins.com/sports/womens-lacrosse/roster/coaches/kacey-knobloch/1217": {
-      "team": "Jacksonville",
-      "ncaa_id": 593930,
-      "name": "Kacey Knobloch",
-      "url": "https://judolphins.com/sports/womens-lacrosse/roster/coaches/kacey-knobloch/1217",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "593930:url:https://judolphins.com/sports/womens-lacrosse/roster/coaches/maxine-string/1220": {
-      "team": "Jacksonville",
-      "ncaa_id": 593930,
-      "name": "Maxine String",
-      "url": "https://judolphins.com/sports/womens-lacrosse/roster/coaches/maxine-string/1220",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "593930:url:https://judolphins.com/sports/womens-lacrosse/roster/coaches/brianna-samuels/1218": {
-      "team": "Jacksonville",
-      "ncaa_id": 593930,
-      "name": "Brianna Samuels",
-      "url": "https://judolphins.com/sports/womens-lacrosse/roster/coaches/brianna-samuels/1218",
       "status": "no_values",
       "filled_fields": []
     },
@@ -28115,30 +28035,6 @@
       "status": "no_values",
       "filled_fields": []
     },
-    "594052:url:https://fduknights.com/sports/wlax/roster/coaches/jessica-pandolf/2426": {
-      "team": "FDU",
-      "ncaa_id": 594052,
-      "name": "Jessica Pandolf",
-      "url": "https://fduknights.com/sports/wlax/roster/coaches/jessica-pandolf/2426",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "594052:url:https://fduknights.com/sports/wlax/roster/coaches/caitlin-morrow/2432": {
-      "team": "FDU",
-      "ncaa_id": 594052,
-      "name": "Caitlin Morrow",
-      "url": "https://fduknights.com/sports/wlax/roster/coaches/caitlin-morrow/2432",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "594052:url:https://fduknights.com/sports/wlax/roster/coaches/anna-horne/2433": {
-      "team": "FDU",
-      "ncaa_id": 594052,
-      "name": "Anna Horne",
-      "url": "https://fduknights.com/sports/wlax/roster/coaches/anna-horne/2433",
-      "status": "no_values",
-      "filled_fields": []
-    },
     "594055:url:https://goxavier.com/sports/wlax/roster/ava-tallchief/11993": {
       "team": "Xavier",
       "ncaa_id": 594055,
@@ -37065,22 +36961,6 @@
       "status": "no_values",
       "filled_fields": []
     },
-    "594116:url:https://esuwarriors.com/sports/womens-lacrosse/roster/coaches/xeni-barakos-yoder/1540": {
-      "team": "East Stroudsburg",
-      "ncaa_id": 594116,
-      "name": "Xeni Barakos-Yoder",
-      "url": "https://esuwarriors.com/sports/womens-lacrosse/roster/coaches/xeni-barakos-yoder/1540",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "594116:url:https://esuwarriors.com/sports/womens-lacrosse/roster/coaches/rachel-ward/1541": {
-      "team": "East Stroudsburg",
-      "ncaa_id": 594116,
-      "name": "Rachel Ward",
-      "url": "https://esuwarriors.com/sports/womens-lacrosse/roster/coaches/rachel-ward/1541",
-      "status": "no_values",
-      "filled_fields": []
-    },
     "594119:url:https://gofightingscots.com/sports/womens-lacrosse/roster/ellie-marak/7222": {
       "team": "Edinboro",
       "ncaa_id": 594119,
@@ -39074,38 +38954,6 @@
       "ncaa_id": 594133,
       "name": "Olivia Bradley",
       "url": "https://mercyathletics.com/sports/womens-lacrosse/roster/olivia-bradley/4278",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "594133:url:https://mercyathletics.com/sports/womens-lacrosse/roster/coaches/dawn-sachs/749": {
-      "team": "Mercy",
-      "ncaa_id": 594133,
-      "name": "Dawn Sachs",
-      "url": "https://mercyathletics.com/sports/womens-lacrosse/roster/coaches/dawn-sachs/749",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "594133:url:https://mercyathletics.com/sports/womens-lacrosse/roster/coaches/joe-corace/748": {
-      "team": "Mercy",
-      "ncaa_id": 594133,
-      "name": "Joe Corace",
-      "url": "https://mercyathletics.com/sports/womens-lacrosse/roster/coaches/joe-corace/748",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "594133:url:https://mercyathletics.com/sports/womens-lacrosse/roster/coaches/briana-corace/750": {
-      "team": "Mercy",
-      "ncaa_id": 594133,
-      "name": "Briana Corace",
-      "url": "https://mercyathletics.com/sports/womens-lacrosse/roster/coaches/briana-corace/750",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "594133:url:https://mercyathletics.com/sports/womens-lacrosse/roster/coaches/olivia-maute/794": {
-      "team": "Mercy",
-      "ncaa_id": 594133,
-      "name": "Olivia Maute",
-      "url": "https://mercyathletics.com/sports/womens-lacrosse/roster/coaches/olivia-maute/794",
       "status": "no_values",
       "filled_fields": []
     },
@@ -41478,22 +41326,6 @@
       "status": "no_values",
       "filled_fields": []
     },
-    "594156:url:https://shipraiders.com/sports/womens-lacrosse/roster/coaches/brooke-dellavalle/3128": {
-      "team": "Shippensburg",
-      "ncaa_id": 594156,
-      "name": "Brooke DellaValle",
-      "url": "https://shipraiders.com/sports/womens-lacrosse/roster/coaches/brooke-dellavalle/3128",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "594156:url:https://shipraiders.com/sports/womens-lacrosse/roster/coaches/stacy-needle/3130": {
-      "team": "Shippensburg",
-      "ncaa_id": 594156,
-      "name": "Stacy Needle",
-      "url": "https://shipraiders.com/sports/womens-lacrosse/roster/coaches/stacy-needle/3130",
-      "status": "no_values",
-      "filled_fields": []
-    },
     "594160:url:https://scsuowls.com/sports/womens-lacrosse/roster/amelia-mansfield/10921": {
       "team": "Southern Conn. St.",
       "ncaa_id": 594160,
@@ -41699,30 +41531,6 @@
       "ncaa_id": 594160,
       "name": "Abigail Nolan",
       "url": "https://scsuowls.com/sports/womens-lacrosse/roster/abigail-nolan/10925",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "594160:url:https://scsuowls.com/sports/womens-lacrosse/roster/coaches/kevin-siedlecki/1537": {
-      "team": "Southern Conn. St.",
-      "ncaa_id": 594160,
-      "name": "Kevin Siedlecki",
-      "url": "https://scsuowls.com/sports/womens-lacrosse/roster/coaches/kevin-siedlecki/1537",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "594160:url:https://scsuowls.com/sports/womens-lacrosse/roster/coaches/shawn-gavin/1538": {
-      "team": "Southern Conn. St.",
-      "ncaa_id": 594160,
-      "name": "Shawn Gavin",
-      "url": "https://scsuowls.com/sports/womens-lacrosse/roster/coaches/shawn-gavin/1538",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "594160:url:https://scsuowls.com/sports/womens-lacrosse/roster/coaches/jill-temple/1539": {
-      "team": "Southern Conn. St.",
-      "ncaa_id": 594160,
-      "name": "Jill Temple",
-      "url": "https://scsuowls.com/sports/womens-lacrosse/roster/coaches/jill-temple/1539",
       "status": "no_values",
       "filled_fields": []
     },
@@ -43531,22 +43339,6 @@
       "ncaa_id": 594181,
       "name": "Presley Green",
       "url": "https://newberrywolves.com/sports/womens-lacrosse/roster/presley-green/10112",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "594181:url:https://newberrywolves.com/sports/womens-lacrosse/roster/coaches/kace-sternkopf/1004": {
-      "team": "Newberry",
-      "ncaa_id": 594181,
-      "name": "Kace Sternkopf",
-      "url": "https://newberrywolves.com/sports/womens-lacrosse/roster/coaches/kace-sternkopf/1004",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "594181:url:https://newberrywolves.com/sports/womens-lacrosse/roster/coaches/tony-mathis/1050": {
-      "team": "Newberry",
-      "ncaa_id": 594181,
-      "name": "Tony Mathis",
-      "url": "https://newberrywolves.com/sports/womens-lacrosse/roster/coaches/tony-mathis/1050",
       "status": "no_values",
       "filled_fields": []
     },
@@ -49696,38 +49488,6 @@
       "status": "no_values",
       "filled_fields": []
     },
-    "594254:url:https://daemenwildcats.com/sports/womens-lacrosse/roster/coaches/emily-bitka/1059": {
-      "team": "Daemen",
-      "ncaa_id": 594254,
-      "name": "Emily Bitka",
-      "url": "https://daemenwildcats.com/sports/womens-lacrosse/roster/coaches/emily-bitka/1059",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "594254:url:https://daemenwildcats.com/sports/womens-lacrosse/roster/coaches/megan-mikolajek/1026": {
-      "team": "Daemen",
-      "ncaa_id": 594254,
-      "name": "Megan Mikolajek",
-      "url": "https://daemenwildcats.com/sports/womens-lacrosse/roster/coaches/megan-mikolajek/1026",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "594254:url:https://daemenwildcats.com/sports/womens-lacrosse/roster/coaches/dana-bacher/1048": {
-      "team": "Daemen",
-      "ncaa_id": 594254,
-      "name": "Dana Bacher",
-      "url": "https://daemenwildcats.com/sports/womens-lacrosse/roster/coaches/dana-bacher/1048",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "594254:url:https://daemenwildcats.com/sports/womens-lacrosse/roster/coaches/aaliyah-deaton/1027": {
-      "team": "Daemen",
-      "ncaa_id": 594254,
-      "name": "Aaliyah Deaton",
-      "url": "https://daemenwildcats.com/sports/womens-lacrosse/roster/coaches/aaliyah-deaton/1027",
-      "status": "no_values",
-      "filled_fields": []
-    },
     "594256:url:https://malonepioneers.com/sports/womens-lacrosse/roster/alice-lett/8594": {
       "team": "Malone",
       "ncaa_id": 594256,
@@ -54180,22 +53940,6 @@
       "status": "no_values",
       "filled_fields": []
     },
-    "594296:url:https://emuroyals.com/sports/womens-lacrosse/roster/coaches/mikaela-brooks-fauver/369": {
-      "team": "East. Mennonite",
-      "ncaa_id": 594296,
-      "name": "Mikaela Brooks-Fauver",
-      "url": "https://emuroyals.com/sports/womens-lacrosse/roster/coaches/mikaela-brooks-fauver/369",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "594296:url:https://emuroyals.com/sports/womens-lacrosse/roster/coaches/kirby-morris/371": {
-      "team": "East. Mennonite",
-      "ncaa_id": 594296,
-      "name": "Kirby Morris",
-      "url": "https://emuroyals.com/sports/womens-lacrosse/roster/coaches/kirby-morris/371",
-      "status": "no_values",
-      "filled_fields": []
-    },
     "594300:url:https://gocardinalsports.com/sports/womens-lacrosse/roster/ashley-o-hara/12800": {
       "team": "Plattsburgh St.",
       "ncaa_id": 594300,
@@ -56712,22 +56456,6 @@
       "ncaa_id": 594347,
       "name": "Courtney Geier",
       "url": "https://hilberthawks.com/sports/womens-lacrosse/roster/courtney-geier/4380",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "594347:url:https://hilberthawks.com/sports/womens-lacrosse/roster/coaches/brandon-bitka/715": {
-      "team": "Hilbert",
-      "ncaa_id": 594347,
-      "name": "Brandon Bitka",
-      "url": "https://hilberthawks.com/sports/womens-lacrosse/roster/coaches/brandon-bitka/715",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "594347:url:https://hilberthawks.com/sports/womens-lacrosse/roster/coaches/charleigh-rondeau/716": {
-      "team": "Hilbert",
-      "ncaa_id": 594347,
-      "name": "Charleigh Rondeau",
-      "url": "https://hilberthawks.com/sports/womens-lacrosse/roster/coaches/charleigh-rondeau/716",
       "status": "no_values",
       "filled_fields": []
     },
@@ -59432,46 +59160,6 @@
       "ncaa_id": 594395,
       "name": "Samantha Edwards",
       "url": "https://hwsathletics.com/sports/womens-lacrosse/roster/samantha-edwards/22416",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "594395:url:https://hwsathletics.com/sports/womens-lacrosse/roster/coaches/anne-phillips/2289": {
-      "team": "William Smith",
-      "ncaa_id": 594395,
-      "name": "Anne Phillips",
-      "url": "https://hwsathletics.com/sports/womens-lacrosse/roster/coaches/anne-phillips/2289",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "594395:url:https://hwsathletics.com/sports/womens-lacrosse/roster/coaches/lindsay-magro/2290": {
-      "team": "William Smith",
-      "ncaa_id": 594395,
-      "name": "Lindsay Magro",
-      "url": "https://hwsathletics.com/sports/womens-lacrosse/roster/coaches/lindsay-magro/2290",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "594395:url:https://hwsathletics.com/sports/womens-lacrosse/roster/coaches/erica-geremia/2292": {
-      "team": "William Smith",
-      "ncaa_id": 594395,
-      "name": "Erica Geremia",
-      "url": "https://hwsathletics.com/sports/womens-lacrosse/roster/coaches/erica-geremia/2292",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "594395:url:https://hwsathletics.com/sports/womens-lacrosse/roster/coaches/jason-lashomb/2291": {
-      "team": "William Smith",
-      "ncaa_id": 594395,
-      "name": "Jason LaShomb",
-      "url": "https://hwsathletics.com/sports/womens-lacrosse/roster/coaches/jason-lashomb/2291",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "594395:url:https://hwsathletics.com/sports/womens-lacrosse/roster/coaches/ashlyn-mcpartlon-26/2394": {
-      "team": "William Smith",
-      "ncaa_id": 594395,
-      "name": "Ashlyn McPartlon '26",
-      "url": "https://hwsathletics.com/sports/womens-lacrosse/roster/coaches/ashlyn-mcpartlon-26/2394",
       "status": "no_values",
       "filled_fields": []
     },
@@ -63139,22 +62827,6 @@
       "ncaa_id": 594449,
       "name": "Moira Penot",
       "url": "https://buffalostateathletics.com/sports/womens-lacrosse/roster/moira-penot/8303",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "594449:url:https://buffalostateathletics.com/sports/womens-lacrosse/roster/coaches/ashley-holdridge/1556": {
-      "team": "Buffalo St.",
-      "ncaa_id": 594449,
-      "name": "Ashley Holdridge",
-      "url": "https://buffalostateathletics.com/sports/womens-lacrosse/roster/coaches/ashley-holdridge/1556",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "594449:url:https://buffalostateathletics.com/sports/womens-lacrosse/roster/coaches/bean-minerd/1487": {
-      "team": "Buffalo St.",
-      "ncaa_id": 594449,
-      "name": "Bean Minerd",
-      "url": "https://buffalostateathletics.com/sports/womens-lacrosse/roster/coaches/bean-minerd/1487",
       "status": "no_values",
       "filled_fields": []
     },
@@ -85209,30 +84881,6 @@
       "status": "no_values",
       "filled_fields": []
     },
-    "594730:url:https://bardathletics.com/sports/womens-lacrosse/roster/coaches/mike-galantich/849": {
-      "team": "Bard",
-      "ncaa_id": 594730,
-      "name": "Mike Galantich",
-      "url": "https://bardathletics.com/sports/womens-lacrosse/roster/coaches/mike-galantich/849",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "594730:url:https://bardathletics.com/sports/womens-lacrosse/roster/coaches/bess-greenberg/859": {
-      "team": "Bard",
-      "ncaa_id": 594730,
-      "name": "Bess Greenberg",
-      "url": "https://bardathletics.com/sports/womens-lacrosse/roster/coaches/bess-greenberg/859",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "594730:url:https://bardathletics.com/sports/womens-lacrosse/roster/coaches/madeline-butta/850": {
-      "team": "Bard",
-      "ncaa_id": 594730,
-      "name": "Madeline Butta",
-      "url": "https://bardathletics.com/sports/womens-lacrosse/roster/coaches/madeline-butta/850",
-      "status": "no_values",
-      "filled_fields": []
-    },
     "594731:url:https://arcadiaknights.com/sports/womens-lacrosse/roster/elizabeth-zanca/7728": {
       "team": "Arcadia",
       "ncaa_id": 594731,
@@ -85614,22 +85262,6 @@
       "ncaa_id": 594733,
       "name": "Destynie Huynh",
       "url": "https://berryvikings.com/sports/womens-lacrosse/roster/destynie-huynh/9071",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "594733:url:https://berryvikings.com/sports/womens-lacrosse/roster/coaches/brittni-hall/535": {
-      "team": "Berry",
-      "ncaa_id": 594733,
-      "name": "Brittni Hall",
-      "url": "https://berryvikings.com/sports/womens-lacrosse/roster/coaches/brittni-hall/535",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "594733:url:https://berryvikings.com/sports/womens-lacrosse/roster/coaches/ginnabeth-sheppard/536": {
-      "team": "Berry",
-      "ncaa_id": 594733,
-      "name": "Ginnabeth Sheppard",
-      "url": "https://berryvikings.com/sports/womens-lacrosse/roster/coaches/ginnabeth-sheppard/536",
       "status": "no_values",
       "filled_fields": []
     },
@@ -90231,30 +89863,6 @@
       "status": "no_values",
       "filled_fields": []
     },
-    "594779:url:https://athletics.middlebury.edu/sports/womens-lacrosse/roster/coaches/kate-livesay/1093": {
-      "team": "Middlebury",
-      "ncaa_id": 594779,
-      "name": "Kate Livesay",
-      "url": "https://athletics.middlebury.edu/sports/womens-lacrosse/roster/coaches/kate-livesay/1093",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "594779:url:https://athletics.middlebury.edu/sports/womens-lacrosse/roster/coaches/olivia-seymour/1095": {
-      "team": "Middlebury",
-      "ncaa_id": 594779,
-      "name": "Olivia Seymour",
-      "url": "https://athletics.middlebury.edu/sports/womens-lacrosse/roster/coaches/olivia-seymour/1095",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "594779:url:https://athletics.middlebury.edu/sports/womens-lacrosse/roster/coaches/amy-patton/1094": {
-      "team": "Middlebury",
-      "ncaa_id": 594779,
-      "name": "Amy Patton",
-      "url": "https://athletics.middlebury.edu/sports/womens-lacrosse/roster/coaches/amy-patton/1094",
-      "status": "no_values",
-      "filled_fields": []
-    },
     "594780:url:https://athletics.plymouth.edu/sports/womens-lacrosse/roster/julia-donovan/17534": {
       "team": "Plymouth St.",
       "ncaa_id": 594780,
@@ -93838,22 +93446,6 @@
       "ncaa_id": 601712,
       "name": "Shaelee Smail",
       "url": "https://alfredstateathletics.com/sports/womens-lacrosse/roster/shaelee-smail/5716",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "601712:url:https://alfredstateathletics.com/sports/womens-lacrosse/roster/coaches/caroline-kuhn/237": {
-      "team": "Alfred St.",
-      "ncaa_id": 601712,
-      "name": "Caroline Kuhn",
-      "url": "https://alfredstateathletics.com/sports/womens-lacrosse/roster/coaches/caroline-kuhn/237",
-      "status": "no_values",
-      "filled_fields": []
-    },
-    "601712:url:https://alfredstateathletics.com/sports/womens-lacrosse/roster/coaches/zach-healy/249": {
-      "team": "Alfred St.",
-      "ncaa_id": 601712,
-      "name": "Zach Healy",
-      "url": "https://alfredstateathletics.com/sports/womens-lacrosse/roster/coaches/zach-healy/249",
       "status": "no_values",
       "filled_fields": []
     }

@@ -16,7 +16,7 @@
   "url": "https://southernctowls.com/sports/womens-lacrosse",
   "status": "ok",
   "detail": "",
-  "player_count": 29,
+  "player_count": 26,
   "players": [
     {
       "team": "Southern Conn. St.",
@@ -432,54 +432,6 @@
       "previous_school": "",
       "url": "https://scsuowls.com/sports/womens-lacrosse/roster/abigail-nolan/10925",
       "class": "5'7\" Jr.",
-      "ncaa_id": 594160
-    },
-    {
-      "team": "Southern Conn. St.",
-      "season": "2025",
-      "division": "II",
-      "name": "Kevin Siedlecki",
-      "jersey": "",
-      "position": "",
-      "height": "",
-      "major": "",
-      "hometown": "",
-      "high_school": "",
-      "previous_school": "",
-      "url": "https://scsuowls.com/sports/womens-lacrosse/roster/coaches/kevin-siedlecki/1537",
-      "class": "",
-      "ncaa_id": 594160
-    },
-    {
-      "team": "Southern Conn. St.",
-      "season": "2025",
-      "division": "II",
-      "name": "Shawn Gavin",
-      "jersey": "",
-      "position": "",
-      "height": "",
-      "major": "",
-      "hometown": "",
-      "high_school": "",
-      "previous_school": "",
-      "url": "https://scsuowls.com/sports/womens-lacrosse/roster/coaches/shawn-gavin/1538",
-      "class": "",
-      "ncaa_id": 594160
-    },
-    {
-      "team": "Southern Conn. St.",
-      "season": "2025",
-      "division": "II",
-      "name": "Jill Temple",
-      "jersey": "",
-      "position": "",
-      "height": "",
-      "major": "",
-      "hometown": "",
-      "high_school": "",
-      "previous_school": "",
-      "url": "https://scsuowls.com/sports/womens-lacrosse/roster/coaches/jill-temple/1539",
-      "class": "",
       "ncaa_id": 594160
     }
   ]

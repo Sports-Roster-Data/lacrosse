@@ -16,7 +16,7 @@
   "url": "https://bardathletics.com/sports/womens-lacrosse",
   "status": "ok",
   "detail": "",
-  "player_count": 18,
+  "player_count": 15,
   "players": [
     {
       "team": "Bard",
@@ -256,54 +256,6 @@
       "previous_school": "",
       "url": "https://bardathletics.com/sports/womens-lacrosse/roster/lexie-blackburn/7142",
       "class": "Jr. Biology",
-      "ncaa_id": 594730
-    },
-    {
-      "team": "Bard",
-      "season": "2025",
-      "division": "III",
-      "name": "Mike Galantich",
-      "jersey": "",
-      "position": "",
-      "height": "",
-      "major": "",
-      "hometown": "",
-      "high_school": "",
-      "previous_school": "",
-      "url": "https://bardathletics.com/sports/womens-lacrosse/roster/coaches/mike-galantich/849",
-      "class": "",
-      "ncaa_id": 594730
-    },
-    {
-      "team": "Bard",
-      "season": "2025",
-      "division": "III",
-      "name": "Bess Greenberg",
-      "jersey": "",
-      "position": "",
-      "height": "",
-      "major": "",
-      "hometown": "",
-      "high_school": "",
-      "previous_school": "",
-      "url": "https://bardathletics.com/sports/womens-lacrosse/roster/coaches/bess-greenberg/859",
-      "class": "",
-      "ncaa_id": 594730
-    },
-    {
-      "team": "Bard",
-      "season": "2025",
-      "division": "III",
-      "name": "Madeline Butta",
-      "jersey": "",
-      "position": "",
-      "height": "",
-      "major": "",
-      "hometown": "",
-      "high_school": "",
-      "previous_school": "",
-      "url": "https://bardathletics.com/sports/womens-lacrosse/roster/coaches/madeline-butta/850",
-      "class": "",
       "ncaa_id": 594730
     }
   ]

@@ -16,7 +16,7 @@
   "url": "https://buffalostateathletics.com/sports/womens-lacrosse",
   "status": "ok",
   "detail": "",
-  "player_count": 28,
+  "player_count": 26,
   "players": [
     {
       "team": "Buffalo St.",
@@ -432,38 +432,6 @@
       "previous_school": "",
       "url": "https://buffalostateathletics.com/sports/womens-lacrosse/roster/moira-penot/8303",
       "class": "5'2\" Jr. Business Administration",
-      "ncaa_id": 594449
-    },
-    {
-      "team": "Buffalo St.",
-      "season": "2025",
-      "division": "III",
-      "name": "Ashley Holdridge",
-      "jersey": "",
-      "position": "",
-      "height": "",
-      "major": "",
-      "hometown": "",
-      "high_school": "",
-      "previous_school": "",
-      "url": "https://buffalostateathletics.com/sports/womens-lacrosse/roster/coaches/ashley-holdridge/1556",
-      "class": "",
-      "ncaa_id": 594449
-    },
-    {
-      "team": "Buffalo St.",
-      "season": "2025",
-      "division": "III",
-      "name": "Bean Minerd",
-      "jersey": "",
-      "position": "",
-      "height": "",
-      "major": "",
-      "hometown": "",
-      "high_school": "",
-      "previous_school": "",
-      "url": "https://buffalostateathletics.com/sports/womens-lacrosse/roster/coaches/bean-minerd/1487",
-      "class": "",
       "ncaa_id": 594449
     }
   ]

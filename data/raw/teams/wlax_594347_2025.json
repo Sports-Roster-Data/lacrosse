@@ -16,7 +16,7 @@
   "url": "https://hilberthawks.com/sports/womens-lacrosse",
   "status": "ok",
   "detail": "",
-  "player_count": 24,
+  "player_count": 22,
   "players": [
     {
       "team": "Hilbert",
@@ -368,38 +368,6 @@
       "previous_school": "",
       "url": "https://hilberthawks.com/sports/womens-lacrosse/roster/courtney-geier/4380",
       "class": "Jr. Forensic Science",
-      "ncaa_id": 594347
-    },
-    {
-      "team": "Hilbert",
-      "season": "2025",
-      "division": "III",
-      "name": "Brandon Bitka",
-      "jersey": "",
-      "position": "",
-      "height": "",
-      "major": "",
-      "hometown": "",
-      "high_school": "",
-      "previous_school": "",
-      "url": "https://hilberthawks.com/sports/womens-lacrosse/roster/coaches/brandon-bitka/715",
-      "class": "",
-      "ncaa_id": 594347
-    },
-    {
-      "team": "Hilbert",
-      "season": "2025",
-      "division": "III",
-      "name": "Charleigh Rondeau",
-      "jersey": "",
-      "position": "",
-      "height": "",
-      "major": "",
-      "hometown": "",
-      "high_school": "",
-      "previous_school": "",
-      "url": "https://hilberthawks.com/sports/womens-lacrosse/roster/coaches/charleigh-rondeau/716",
-      "class": "",
       "ncaa_id": 594347
     }
   ]

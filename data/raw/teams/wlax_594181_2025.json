@@ -16,7 +16,7 @@
   "url": "https://newberrywolves.com/sports/womens-lacrosse",
   "status": "ok",
   "detail": "",
-  "player_count": 35,
+  "player_count": 33,
   "players": [
     {
       "team": "Newberry",
@@ -544,38 +544,6 @@
       "previous_school": "",
       "url": "https://newberrywolves.com/sports/womens-lacrosse/roster/presley-green/10112",
       "class": "5'11\" Fr. Health Science",
-      "ncaa_id": 594181
-    },
-    {
-      "team": "Newberry",
-      "season": "2025",
-      "division": "II",
-      "name": "Kace Sternkopf",
-      "jersey": "",
-      "position": "",
-      "height": "",
-      "major": "",
-      "hometown": "",
-      "high_school": "",
-      "previous_school": "",
-      "url": "https://newberrywolves.com/sports/womens-lacrosse/roster/coaches/kace-sternkopf/1004",
-      "class": "",
-      "ncaa_id": 594181
-    },
-    {
-      "team": "Newberry",
-      "season": "2025",
-      "division": "II",
-      "name": "Tony Mathis",
-      "jersey": "",
-      "position": "",
-      "height": "",
-      "major": "",
-      "hometown": "",
-      "high_school": "",
-      "previous_school": "",
-      "url": "https://newberrywolves.com/sports/womens-lacrosse/roster/coaches/tony-mathis/1050",
-      "class": "",
       "ncaa_id": 594181
     }
   ]
